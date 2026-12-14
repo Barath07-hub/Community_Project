@@ -1,0 +1,579 @@
+{
+  "vendors": [
+    {
+      "vendorId": "VC-BLR-2026-1001",
+      "fullName": "Lakshmi Devi",
+      "mobile": "9845011223",
+      "email": "lakshmi@vendor.demo",
+      "passwordHash": "a1625a2c27d4938da677507ec8afec80:e28a43ce31d9caf877aae866ceb4cdcf75a6280d988b18564e7394abbe92ca831e9274d2b1777ae4d87d17f7e28e4e66a111d11a760088982ea9d6f85cab1439",
+      "businessName": "Malleshwaram Fresh Greens",
+      "category": "Fresh Produce & Vegetables",
+      "address": "8th Cross, Sampige Road, Near Bus Stop",
+      "city": "Bengaluru",
+      "locality": "Malleshwaram",
+      "description": "Farm-fresh leafy greens, organic country vegetables, curry leaves, and seasonal gourds sourced daily from Doddaballapur farmers.",
+      "operatingHours": "6:30 AM - 1:30 PM, 4:30 PM - 8:30 PM",
+      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230F3D2E%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231F6E52%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%230F3D2E%22%3ELD%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%230F3D2E%22%3EFresh%20Produce%20%26%20Greens%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "documents": [
+        {
+          "name": "Aadhaar_Identity_Sample.svg",
+          "type": "Identity Proof",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EIdentity%20Proof%20(Demo%20Copy)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Lakshmi%20Devi%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1001%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-11-23T15:34:42.866Z",
+          "verified": true
+        },
+        {
+          "name": "Ward_Vending_Zone_Slip.svg",
+          "type": "Zone Allocation Slip",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EMunicipal%20Zone%20Slip%20(Demo)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Lakshmi%20Devi%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1001%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-11-23T15:34:42.866Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": true,
+      "coordinates": {
+        "lat": 13.0068,
+        "lng": 77.5699,
+        "mapX": 34,
+        "mapY": 28
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-11-26T15:34:42.866Z",
+      "createdAt": "2026-11-23T15:34:42.866Z",
+      "updatedAt": "2026-11-26T15:34:42.866Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1002",
+      "fullName": "Ramesh Gowda",
+      "mobile": "9880122334",
+      "email": "ramesh@vendor.demo",
+      "passwordHash": "a1625a2c27d4938da677507ec8afec80:e28a43ce31d9caf877aae866ceb4cdcf75a6280d988b18564e7394abbe92ca831e9274d2b1777ae4d87d17f7e28e4e66a111d11a760088982ea9d6f85cab1439",
+      "businessName": "Namma Filter Kaapi & Tiffin Cart",
+      "category": "Street Food & Beverages",
+      "address": "4th Block Complex Outer Lane, Near BDA Park",
+      "city": "Bengaluru",
+      "locality": "Jayanagar",
+      "description": "Hygienic stainless-steel food cart serving authentic Chikmagalur filter coffee, hot idli-vada, and masala dosa with eco-friendly plates.",
+      "operatingHours": "6:00 AM - 11:30 AM, 4:00 PM - 8:00 PM",
+      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%232E7D5B%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3ERG%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EFilter%20Kaapi%20%26%20Tiffin%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "documents": [
+        {
+          "name": "FSSAI_Registration_Demo.svg",
+          "type": "Food Hygiene Certificate",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EFSSAI%20Hygiene%20Certificate%20(Demo)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Ramesh%20Gowda%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1002%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-11-27T15:34:42.866Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": true,
+      "coordinates": {
+        "lat": 12.9299,
+        "lng": 77.5824,
+        "mapX": 46,
+        "mapY": 74
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-11-29T15:34:42.866Z",
+      "createdAt": "2026-11-27T15:34:42.866Z",
+      "updatedAt": "2026-11-29T15:34:42.866Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1003",
+      "fullName": "Savithramma",
+      "mobile": "9900233445",
+      "email": "savithramma@vendor.demo",
+      "passwordHash": "a1625a2c27d4938da677507ec8afec80:e28a43ce31d9caf877aae866ceb4cdcf75a6280d988b18564e7394abbe92ca831e9274d2b1777ae4d87d17f7e28e4e66a111d11a760088982ea9d6f85cab1439",
+      "businessName": "K.R. Market Jasmine & Garland Stall",
+      "category": "Flowers & Pooja Items",
+      "address": "Flower Market Pedestrian Arcade, Avenue Road Side",
+      "city": "Bengaluru",
+      "locality": "K.R. Market",
+      "description": "Traditional hand-woven jasmine, marigold, and rose garlands along with fresh tulsi, betel leaves, and festival pooja bundles.",
+      "operatingHours": "5:00 AM - 7:30 PM",
+      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231B4D3E%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%238C6239%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%231B4D3E%22%3ESV%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%231B4D3E%22%3EFlowers%20%26%20Pooja%20Stall%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "documents": [
+        {
+          "name": "Voter_ID_Demo.svg",
+          "type": "Identity Proof",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EIdentity%20Proof%20(Demo%20Copy)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Savithramma%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1003%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-11-21T15:34:42.866Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": true,
+      "coordinates": {
+        "lat": 12.9635,
+        "lng": 77.5759,
+        "mapX": 43,
+        "mapY": 54
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-11-23T15:34:42.866Z",
+      "createdAt": "2026-11-21T15:34:42.866Z",
+      "updatedAt": "2026-11-23T15:34:42.866Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1004",
+      "fullName": "Abdul Khader",
+      "mobile": "9741344556",
+      "email": "abdul@vendor.demo",
+      "passwordHash": "a1625a2c27d4938da677507ec8afec80:e28a43ce31d9caf877aae866ceb4cdcf75a6280d988b18564e7394abbe92ca831e9274d2b1777ae4d87d17f7e28e4e66a111d11a760088982ea9d6f85cab1439",
+      "businessName": "Indiranagar Quick Stitch & Cobbler",
+      "category": "Tailoring & Repair Services",
+      "address": "100 Feet Road Service Lane, Near Metro Pillar 68",
+      "city": "Bengaluru",
+      "locality": "Indiranagar",
+      "description": "Same-day shoe sole repair, bag zipper replacement, umbrella fixing, and quick garment hemming at transparent municipal rates.",
+      "operatingHours": "9:00 AM - 8:30 PM",
+      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230F3D2E%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%233A6B5C%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%230F3D2E%22%3EAK%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%230F3D2E%22%3ERepair%20%26%20Tailoring%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "documents": [
+        {
+          "name": "Identity_Proof_Demo.svg",
+          "type": "Identity Proof",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EIdentity%20Proof%20(Demo%20Copy)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Abdul%20Khader%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1004%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-11-30T15:34:42.866Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": true,
+      "coordinates": {
+        "lat": 12.9784,
+        "lng": 77.6408,
+        "mapX": 76,
+        "mapY": 44
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-12-02T15:34:42.866Z",
+      "createdAt": "2026-11-30T15:34:42.866Z",
+      "updatedAt": "2026-12-02T15:34:42.866Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1005",
+      "fullName": "Manjunath Naik",
+      "mobile": "9611455667",
+      "email": "manjunath@vendor.demo",
+      "passwordHash": "a1625a2c27d4938da677507ec8afec80:e28a43ce31d9caf877aae866ceb4cdcf75a6280d988b18564e7394abbe92ca831e9274d2b1777ae4d87d17f7e28e4e66a111d11a760088982ea9d6f85cab1439",
+      "businessName": "Basavanagudi Seasonal Fruit Corner",
+      "category": "Fruits & Juices",
+      "address": "Gandhi Bazaar Main Road, Near Vidyarthi Bhavan Cross",
+      "city": "Bengaluru",
+      "locality": "Basavanagudi",
+      "description": "Freshly cut tropical fruit bowls, tender coconut, pomegranate juice, and seasonal Ratnagiri & Badami mangoes.",
+      "operatingHours": "7:30 AM - 9:00 PM",
+      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23164A37%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%234B7F52%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%23164A37%22%3EMN%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%23164A37%22%3EFresh%20Fruits%20%26%20Juices%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "documents": [
+        {
+          "name": "Vendor_ID_Doc_Demo.svg",
+          "type": "Identity Proof",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EIdentity%20Proof%20(Demo%20Copy)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Manjunath%20Naik%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1005%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-12-02T15:34:42.866Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": false,
+      "coordinates": {
+        "lat": 12.9447,
+        "lng": 77.5718,
+        "mapX": 38,
+        "mapY": 64
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-12-04T15:34:42.866Z",
+      "createdAt": "2026-12-02T15:34:42.866Z",
+      "updatedAt": "2026-12-04T15:34:42.866Z"
+    },
+    {
+      "vendorId": "VC-MYS-2026-1006",
+      "fullName": "Geetha Kulkarni",
+      "mobile": "9448566778",
+      "email": "geetha@vendor.demo",
+      "passwordHash": "a1625a2c27d4938da677507ec8afec80:e28a43ce31d9caf877aae866ceb4cdcf75a6280d988b18564e7394abbe92ca831e9274d2b1777ae4d87d17f7e28e4e66a111d11a760088982ea9d6f85cab1439",
+      "businessName": "Devaraja Terracotta & Handicrafts",
+      "category": "Handicrafts & Pottery",
+      "address": "Sayyaji Rao Road Walkway, Near Clock Tower Zone",
+      "city": "Mysuru",
+      "locality": "Devaraja Market",
+      "description": "Eco-friendly clay water pots, hand-painted diyas, bamboo baskets, and traditional Channapatna wooden toys crafted by local artisans.",
+      "operatingHours": "9:30 AM - 8:00 PM",
+      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231D4D3D%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%237A5C3E%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%231D4D3D%22%3EGK%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%231D4D3D%22%3ETerracotta%20%26%20Crafts%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "documents": [
+        {
+          "name": "Artisan_Card_Demo.svg",
+          "type": "Artisan Registration",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EArtisan%20Card%20(Demo%20Copy)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Geetha%20Kulkarni%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-MYS-2026-1006%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-12-03T15:34:42.866Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": false,
+      "coordinates": {
+        "lat": 12.3085,
+        "lng": 76.6524,
+        "mapX": 20,
+        "mapY": 82
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-12-05T15:34:42.866Z",
+      "createdAt": "2026-12-03T15:34:42.866Z",
+      "updatedAt": "2026-12-05T15:34:42.866Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1007",
+      "fullName": "Prakash Shetty",
+      "mobile": "9980677889",
+      "email": "prakash@vendor.demo",
+      "passwordHash": "a1625a2c27d4938da677507ec8afec80:e28a43ce31d9caf877aae866ceb4cdcf75a6280d988b18564e7394abbe92ca831e9274d2b1777ae4d87d17f7e28e4e66a111d11a760088982ea9d6f85cab1439",
+      "businessName": "Rajajinagar Hot Mirchi & Bajji",
+      "category": "Street Food & Beverages",
+      "address": "1st Block, Dr. Rajkumar Road Evening Vending Zone",
+      "city": "Bengaluru",
+      "locality": "Rajajinagar",
+      "description": "Evening snacks cart offering Mangaluru buns, mirchi bajji, Maddur vada, and hot ginger tea using food-grade packaging.",
+      "operatingHours": "4:00 PM - 9:30 PM",
+      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23114232%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%236B5B35%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EPS%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EEvening%20Snacks%20Cart%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "documents": [
+        {
+          "name": "Identity_Proof_Prakash.svg",
+          "type": "Identity Proof",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EIdentity%20Proof%20(Demo%20Copy)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Prakash%20Shetty%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1007%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-12-09T15:34:42.866Z",
+          "verified": false
+        }
+      ],
+      "status": "Pending",
+      "rejectionReason": "",
+      "missingDocumentNote": "Please upload a clean drinking-water & hygiene declaration if available.",
+      "isVisible": true,
+      "isActive": true,
+      "featured": false,
+      "coordinates": {
+        "lat": 12.9982,
+        "lng": 77.553,
+        "mapX": 24,
+        "mapY": 36
+      },
+      "reviewedBy": "",
+      "reviewedAt": null,
+      "createdAt": "2026-12-09T15:34:42.866Z",
+      "updatedAt": "2026-12-09T15:34:42.866Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1008",
+      "fullName": "Suresh Babu",
+      "mobile": "9739788990",
+      "email": "suresh@vendor.demo",
+      "passwordHash": "a1625a2c27d4938da677507ec8afec80:e28a43ce31d9caf877aae866ceb4cdcf75a6280d988b18564e7394abbe92ca831e9274d2b1777ae4d87d17f7e28e4e66a111d11a760088982ea9d6f85cab1439",
+      "businessName": "Shivajinagar Quick Mobile Care",
+      "category": "Electronics & Accessories",
+      "address": "Russell Market Square, East Pedestal",
+      "city": "Bengaluru",
+      "locality": "Shivajinagar",
+      "description": "Tempered glass installation, charging cables, earphones, and minor phone battery/port assistance for daily commuters.",
+      "operatingHours": "10:00 AM - 8:30 PM",
+      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230D3528%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%233F5E5A%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%230D3528%22%3ESB%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%230D3528%22%3EMobile%20Accessories%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "documents": [
+        {
+          "name": "Address_Doc_Blurred.svg",
+          "type": "Identity Proof",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EIncomplete%20Address%20Proof%20(Demo)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Suresh%20Babu%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1008%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-12-06T15:34:42.866Z",
+          "verified": false
+        }
+      ],
+      "status": "Rejected",
+      "rejectionReason": "Uploaded locality proof was unreadable. Please re-upload a clear identity/locality document and resubmit for inspection.",
+      "missingDocumentNote": "Clear copy of locality residence or Ward Vending Survey slip required.",
+      "isVisible": true,
+      "isActive": true,
+      "featured": false,
+      "coordinates": {
+        "lat": 12.9857,
+        "lng": 77.6057,
+        "mapX": 59,
+        "mapY": 41
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-12-08T15:34:42.866Z",
+      "createdAt": "2026-12-06T15:34:42.866Z",
+      "updatedAt": "2026-12-08T15:34:42.866Z"
+    }
+  ],
+  "admins": [
+    {
+      "adminId": "ADM-MC-001",
+      "fullName": "Kavitha Rao",
+      "email": "admin@vendorconnect.gov.in",
+      "designation": "Senior Municipal Licensing Officer",
+      "department": "Urban Street Vending & Livelihood Cell",
+      "passwordHash": "648052547249aa3ede765ff69847ff88:8c071aeec2a4f26c2ae527bff0a0d0bc249299b9a524f8bb5776a396c98c552cf5fcd578f43884a82337673c8ebc6e64a6a135ddf2e530aa66f363d33522f7e2"
+    }
+  ],
+  "announcements": [
+    {
+      "announcementId": "ANN-2026-01",
+      "title": "Designated Pedestrian Vending Zones Extended in 6 Wards",
+      "titleKn": "6 ವಾರ್ಡ್‌ಗಳಲ್ಲಿ ಪಾದಚಾರಿ ವ್ಯಾಪಾರ ವಲಯಗಳ ವಿಸ್ತರಣೆ",
+      "category": "Zone Policy",
+      "content": "Municipal Town Vending Committees have demarcated 140 additional solar-lit vending bays in Malleshwaram, Jayanagar, and Indiranagar. Approved vendors may display their VendorConnect ID at their stall.",
+      "contentKn": "ಮಲ್ಲೇಶ್ವರಂ, ಜಯನಗರ ಮತ್ತು ಇಂದಿರಾನಗರದಲ್ಲಿ 140 ಹೆಚ್ಚುವರಿ ಸೌರ ದೀಪದ ವ್ಯಾಪಾರ ಸ್ಥಳಗಳನ್ನು ಗುರುತಿಸಲಾಗಿದೆ. ಅನುಮೋದಿತ ವ್ಯಾಪಾರಿಗಳು ತಮ್ಮ VendorConnect ಗುರುತಿನ ಸಂಖ್ಯೆಯನ್ನು ಪ್ರದರ್ಶಿಸಬಹುದು.",
+      "priority": "Important",
+      "publishedBy": "Urban Street Vending & Livelihood Cell",
+      "isActive": true,
+      "createdAt": "2026-12-07T15:34:42.866Z"
+    },
+    {
+      "announcementId": "ANN-2026-02",
+      "title": "Monthly Food Hygiene & Digital Payment Awareness Camp",
+      "titleKn": "ಮಾಸಿಕ ಆಹಾರ ಶುಚಿತ್ವ ಮತ್ತು ಡಿಜಿಟಲ್ ಪಾವತಿ ಜಾಗೃತಿ ಶಿಬಿರ",
+      "category": "Training & Welfare",
+      "content": "A free half-day workshop on safe food handling, waste segregation, and UPI QR onboarding will be held at Town Hall Annexe on the 20th of this month from 10:00 AM to 1:00 PM.",
+      "contentKn": "ಸುರಕ್ಷಿತ ಆಹಾರ ನಿರ್ವಹಣೆ, ತ್ಯಾಜ್ಯ ವಿಂಗಡಣೆ ಮತ್ತು ಯುಪಿಐ ಕ್ಯೂಆರ್ ಬಳಕೆ ಕುರಿತು ಉಚಿತ ಕಾರ್ಯಾಗಾರವು ಈ ತಿಂಗಳ 20 ರಂದು ಬೆಳಿಗ್ಗೆ 10:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ರವರೆಗೆ ಟೌನ್ ಹಾಲ್‌ನಲ್ಲಿ ನಡೆಯಲಿದೆ.",
+      "priority": "Normal",
+      "publishedBy": "Municipal Health & Digital Cell",
+      "isActive": true,
+      "createdAt": "2026-12-09T15:34:42.866Z"
+    },
+    {
+      "announcementId": "ANN-2026-03",
+      "title": "Monsoon Shelter & Tarpaulin Support Desk Open",
+      "titleKn": "ಮಳೆಗಾಲದ ಆಶ್ರಯ ಮತ್ತು ಟಾರ್ಪಾಲಿನ್ ಸಹಾಯ ಕೇಂದ್ರ ಆರಂಭ",
+      "category": "Notice",
+      "content": "Registered vendors operating in open pedestrian zones can submit inquiries at ward offices for weather-safe stall guidelines and storm-drain clearance requests.",
+      "contentKn": "ತೆರೆದ ವ್ಯಾಪಾರ ವಲಯಗಳಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ನೋಂದಾಯಿತ ವ್ಯಾಪಾರಿಗಳು ಮಳೆಗಾಲದ ಸುರಕ್ಷತಾ ಮಾರ್ಗಸೂಚಿಗಳಿಗಾಗಿ ವಾರ್ಡ್ ಕಚೇರಿಗಳಲ್ಲಿ ವಿಚಾರಿಸಬಹುದು.",
+      "priority": "Urgent",
+      "publishedBy": "Ward Operations Desk",
+      "isActive": true,
+      "createdAt": "2026-12-10T15:34:42.866Z"
+    }
+  ],
+  "supportTickets": [
+    {
+      "ticketId": "SUP-2026-401",
+      "vendorId": "VC-BLR-2026-1001",
+      "requesterName": "Lakshmi Devi",
+      "requesterContact": "9845011223",
+      "category": "Zone Allocation",
+      "subject": "Request for shade canopy near Sampige Road bay #12",
+      "message": "Afternoon sunlight spoils leafy vegetables quickly. Could the ward team clarify if foldable green shade umbrellas are permitted in bay #12?",
+      "status": "Resolved",
+      "adminResponse": "Approved! Foldable 6x6 ft dark-green umbrellas that do not obstruct pedestrian walkways are permitted in Sampige Road vending bays.",
+      "respondedBy": "Officer Kavitha Rao",
+      "respondedAt": "2026-12-08T15:34:42.866Z",
+      "createdAt": "2026-12-05T15:34:42.866Z"
+    },
+    {
+      "ticketId": "SUP-2026-402",
+      "vendorId": "VC-BLR-2026-1008",
+      "requesterName": "Suresh Babu",
+      "requesterContact": "9739788990",
+      "category": "Document Update",
+      "subject": "Need help uploading clear ward document",
+      "message": "My previous scan was blurred. Can I upload a PDF copy of my Ward Survey slip from the vendor dashboard?",
+      "status": "In Progress",
+      "adminResponse": "Yes, PDF and PNG files up to 2.5 MB are supported in your Vendor Dashboard under \"Upload / Update Documents\". Once uploaded, let us know for re-review.",
+      "respondedBy": "Officer Kavitha Rao",
+      "respondedAt": "2026-12-10T15:34:42.866Z",
+      "createdAt": "2026-12-09T15:34:42.866Z"
+    },
+    {
+      "ticketId": "SUP-2026-403",
+      "vendorId": "VC-BLR-2026-1007",
+      "requesterName": "Prakash Shetty",
+      "requesterContact": "9980677889",
+      "category": "Registration Issue",
+      "subject": "Application verification timeline inquiry",
+      "message": "I submitted my application 2 days ago for the Rajajinagar evening snacks zone. Could you share when field verification takes place?",
+      "status": "Open",
+      "adminResponse": "",
+      "respondedBy": "",
+      "respondedAt": null,
+      "createdAt": "2026-12-10T15:34:42.866Z"
+    }
+  ],
+  "notifications": [
+    {
+      "notificationId": "NOTIF-101",
+      "recipientRole": "vendor",
+      "recipientId": "VC-BLR-2026-1001",
+      "type": "application_approved",
+      "title": "Application Approved",
+      "message": "Your VendorConnect registration (VC-BLR-2026-1001) has been approved by Municipal Licensing Officer Kavitha Rao. Your stall is now listed in the public directory.",
+      "isRead": false,
+      "createdAt": "2026-11-26T15:34:42.866Z"
+    },
+    {
+      "notificationId": "NOTIF-102",
+      "recipientRole": "vendor",
+      "recipientId": "VC-BLR-2026-1001",
+      "type": "support_update",
+      "title": "Support Ticket SUP-2026-401 Resolved",
+      "message": "Officer Kavitha Rao replied to your inquiry about shade umbrellas in Malleshwaram bay #12.",
+      "isRead": false,
+      "createdAt": "2026-12-08T15:34:42.866Z"
+    },
+    {
+      "notificationId": "NOTIF-103",
+      "recipientRole": "vendor",
+      "recipientId": "VC-BLR-2026-1007",
+      "type": "registration_success",
+      "title": "Registration Submitted",
+      "message": "Welcome to VendorConnect! Your application VC-BLR-2026-1007 is currently Pending municipal verification.",
+      "isRead": false,
+      "createdAt": "2026-12-09T15:34:42.866Z"
+    },
+    {
+      "notificationId": "NOTIF-104",
+      "recipientRole": "vendor",
+      "recipientId": "VC-BLR-2026-1007",
+      "type": "missing_documents",
+      "title": "Optional Hygiene Document Requested",
+      "message": "To speed up approval for food stalls, please upload a food hygiene declaration in your dashboard.",
+      "isRead": false,
+      "createdAt": "2026-12-10T15:34:42.866Z"
+    },
+    {
+      "notificationId": "NOTIF-105",
+      "recipientRole": "vendor",
+      "recipientId": "VC-BLR-2026-1008",
+      "type": "application_rejected",
+      "title": "Application Requires Re-submission",
+      "message": "Your application VC-BLR-2026-1008 was marked Rejected: Uploaded locality proof was unreadable. Please re-upload a clear identity/locality document.",
+      "isRead": false,
+      "createdAt": "2026-12-08T15:34:42.866Z"
+    }
+  ],
+  "schemes": [
+    {
+      "id": "SCH-01",
+      "title": "PM SVANidhi Micro-Credit Facility (Sample Reference)",
+      "titleKn": "ಪಿಎಂ ಸ್ವನಿಧಿ ಕಿರು ಸಾಲ ಸೌಲಭ್ಯ (ಮಾದರಿ ಮಾಹಿತಿ)",
+      "badge": "Financial Assistance",
+      "summary": "Collateral-free working capital micro-loan demonstration overview (₹10,000 first tranche, ₹20,000 second tranche, ₹50,000 third tranche) with interest subsidy on timely repayment.",
+      "summaryKn": "ಬೀದಿ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಭದ್ರತೆ ರಹಿತ ದುಡಿಯುವ ಬಂಡವಾಳ ಸಾಲದ ಮಾದರಿ ಮಾಹಿತಿ (ಮೊದಲ ಹಂತ ₹10,000, ಎರಡನೇ ಹಂತ ₹20,000, ಮೂರನೇ ಹಂತ ₹50,000) ಹಾಗೂ ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಮರುಪಾವತಿಗೆ ಬಡ್ಡಿ ಸಹಾಯಧನ.",
+      "eligibilityInfo": "Typically available via official government portals to street vendors holding a Certificate of Vending (CoV) or Letter of Recommendation from Urban Local Bodies.",
+      "documentsRequired": [
+        "Aadhaar Card linked with active mobile number",
+        "Certificate of Vending / Town Vending Committee ID",
+        "Active Savings Bank Account passbook"
+      ],
+      "officialNote": "Demonstration Info Only: Registering on VendorConnect does NOT automatically submit a loan application or guarantee government scheme eligibility."
+    },
+    {
+      "id": "SCH-02",
+      "title": "Street Vendors (Protection of Livelihood) Registry Act Overview",
+      "titleKn": "ಬೀದಿ ವ್ಯಾಪಾರಿಗಳ ಜೀವನೋಪಾಯ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ ಮಾಹಿತಿ",
+      "badge": "Municipal Guidelines",
+      "summary": "Framework ensuring surveyed vendors receive designated vending zones, protection against arbitrary eviction, and representation on Town Vending Committees (TVC).",
+      "summaryKn": "ಸಮೀಕ್ಷೆ ಮಾಡಲ್ಪಟ್ಟ ವ್ಯಾಪಾರಿಗಳಿಗೆ ನಿಗದಿತ ವ್ಯಾಪಾರ ವಲಯಗಳು, ಅನಾವಶ್ಯಕ ತೆರವುಗಳಿಂದ ರಕ್ಷಣೆ ಮತ್ತು ಪಟ್ಟಣ ವ್ಯಾಪಾರ ಸಮಿತಿಯಲ್ಲಿ ಪ್ರಾತಿನಿಧ್ಯವನ್ನು ಖಚಿತಪಡಿಸುವ ಮಾರ್ಗಸೂಚಿ.",
+      "eligibilityInfo": "Applies to stationary, mobile, and weekly market street vendors surveyed by municipal authorities.",
+      "documentsRequired": [
+        "Recent passport-size photograph",
+        "Proof of residence / identity",
+        "Proof of vending locality or survey receipt"
+      ],
+      "officialNote": "Sample guidance compiled for educational community demonstration."
+    },
+    {
+      "id": "SCH-03",
+      "title": "Digital Onboarding & UPI Cashback Incentive Program (Sample)",
+      "titleKn": "ಡಿಜಿಟಲ್ ಪಾವತಿ ಮತ್ತು ಯುಪಿಐ ಪ್ರೋತ್ಸಾಹಕ ಯೋಜನೆ (ಮಾದರಿ)",
+      "badge": "Digital Empowerment",
+      "summary": "Encourages street vendors to adopt QR-based digital payments by building verifiable transaction history and qualifying for small monthly cashback incentives.",
+      "summaryKn": "ಕ್ಯೂಆರ್ ಕೋಡ್ ಆಧಾರಿತ ಡಿಜಿಟಲ್ ಪಾವತಿಗಳನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳಲು ವ್ಯಾಪಾರಿಗಳನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವ ಮತ್ತು ಮಾಸಿಕ ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಪ್ರಯೋಜನಗಳನ್ನು ವಿವರಿಸುವ ಮಾದರಿ ಯೋಜನೆ.",
+      "eligibilityInfo": "Open to registered vendors using verified merchant UPI handles through participating banks.",
+      "documentsRequired": [
+        "Bank-linked mobile number",
+        "PAN or Aadhaar KYC with bank",
+        "Vendor Registration Reference"
+      ],
+      "officialNote": "Verify active bank/government circulars before applying on official portals."
+    },
+    {
+      "id": "SCH-04",
+      "title": "Swachh Vending Cart & Food Safety Certification Drive",
+      "titleKn": "ಸ್ವಚ್ಛ ವ್ಯಾಪಾರ ಬಂಡಿ ಮತ್ತು ಆಹಾರ ಸುರಕ್ಷತಾ ಪ್ರಮಾಣಪತ್ರ ಅಭಿಯಾನ",
+      "badge": "Health & Hygiene",
+      "summary": "Municipal awareness initiative guiding street food vendors on basic FSSAI registration, covered food containers, clean water storage, and segregated waste bins.",
+      "summaryKn": "ಬೀದಿ ಆಹಾರ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಮೂಲಭೂತ ಎಫ್‌ಎಸ್‌ಎಸ್‌ಎಐ ನೋಂದಣಿ, ಮುಚ್ಚಿದ ಆಹಾರ ಪಾತ್ರೆಗಳು, ಶುದ್ಧ ನೀರು ಮತ್ತು ತ್ಯಾಜ್ಯ ವಿಂಗಡಣೆ ಕುರಿತು ಮಹಾನಗರ ಪಾಲಿಕೆಯ ಜಾಗೃತಿ ಅಭಿಯಾನ.",
+      "eligibilityInfo": "Recommended for all food, beverage, juice, and fresh-cut fruit vendors operating in urban zones.",
+      "documentsRequired": [
+        "Identity Proof",
+        "Stall photograph showing waste bin & clean setup",
+        "Basic Food Safety training attendance"
+      ],
+      "officialNote": "Information provided for demonstration of municipal support portals."
+    }
+  ],
+  "reviews": [
+    {
+      "reviewId": "REV-2026-01",
+      "vendorId": "VC-BLR-2026-1001",
+      "reviewerName": "Ananya Sharma",
+      "rating": 5,
+      "comment": "Always fresh greens every morning and super clean stall near Sampige Road bus stop.",
+      "createdAt": "2026-12-05T04:28:06.770Z"
+    },
+    {
+      "reviewId": "REV-2026-02",
+      "vendorId": "VC-BLR-2026-1001",
+      "reviewerName": "Karthik M.",
+      "rating": 5,
+      "comment": "Reasonable prices and polite service. Glad to see her verified on VendorConnect.",
+      "createdAt": "2026-12-09T04:28:06.770Z"
+    },
+    {
+      "reviewId": "REV-2026-03",
+      "vendorId": "VC-BLR-2026-1002",
+      "reviewerName": "Deepak Rao",
+      "rating": 5,
+      "comment": "Best filter coffee and crispy vada in Jayanagar 4th Block!",
+      "createdAt": "2026-12-07T04:28:06.770Z"
+    },
+    {
+      "reviewId": "REV-2026-04",
+      "vendorId": "VC-BLR-2026-1003",
+      "reviewerName": "Meera Iyer",
+      "rating": 4,
+      "comment": "Fresh jasmine garlands every festival morning.",
+      "createdAt": "2026-12-06T04:28:06.770Z"
+    },
+    {
+      "reviewId": "REV-2026-05",
+      "vendorId": "VC-BLR-2026-1004",
+      "reviewerName": "Vikram S.",
+      "rating": 5,
+      "comment": "Fixed my laptop bag zipper in 10 minutes at very fair rates.",
+      "createdAt": "2026-12-08T04:28:06.770Z"
+    }
+  ]
+}

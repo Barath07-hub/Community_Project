@@ -26,6 +26,17 @@ app.use(cors());
 app.use(express.json({ limit: '8mb' }));
 app.use(express.urlencoded({ extended: true, limit: '8mb' }));
 
+// Ensure database initialization finishes before handling API requests (required in serverless cold starts)
+const dbReadyPromise = initDatabase();
+app.use('/api', async (req, res, next) => {
+  try {
+    await dbReadyPromise;
+    next();
+  } catch (err) {
+    next(err);
+  }
+});
+
 // Health check
 app.get('/api/health', (req, res) => {
   res.json({
@@ -53,20 +64,25 @@ app.use('/api/announcements', announcementRoutes);
 app.use('/api/support', supportRoutes);
 app.use('/api/notifications', notificationRoutes);
 
-// Serve built React frontend in production or when client/dist exists
+app.use('/api', (req, res) => {
+  res.status(404).json({ error: 'API endpoint not found.' });
+});
+
+// Serve built React frontend locally when client/dist exists (skipped in Vercel services mode)
 const clientDist = path.join(__dirname, '../../client/dist');
-if (fs.existsSync(clientDist)) {
+if (!process.env.VERCEL && fs.existsSync(clientDist)) {
   app.use(express.static(clientDist));
   app.get('*', (req, res) => {
-    if (req.path.startsWith('/api/')) {
-      return res.status(404).json({ error: 'API endpoint not found.' });
-    }
     return res.sendFile(path.join(clientDist, 'index.html'));
   });
 }
 
-initDatabase().then(() => {
-  app.listen(PORT, () => {
-    console.log(`[Server] VendorConnect API listening on http://localhost:${PORT}`);
+if (!process.env.VERCEL) {
+  dbReadyPromise.then(() => {
+    app.listen(PORT, () => {
+      console.log(`[Server] VendorConnect API listening on http://localhost:${PORT}`);
+    });
   });
-});
+}
+
+export default app;

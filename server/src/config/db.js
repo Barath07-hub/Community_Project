@@ -39,9 +39,14 @@ function loadJsonStore() {
 
 function saveJsonStore() {
   if (!memoryStore) return;
-  const dir = path.dirname(STORE_PATH);
-  if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(STORE_PATH, JSON.stringify(memoryStore, null, 2), 'utf8');
+  try {
+    const dir = path.dirname(STORE_PATH);
+    if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(STORE_PATH, JSON.stringify(memoryStore, null, 2), 'utf8');
+  } catch (err) {
+    // Vercel serverless bundles are read-only; keep in-memory store active and warn
+    console.warn('[DB] Unable to persist store.json to disk (configure SUPABASE_URL or MONGODB_URI for cloud persistence):', err.message);
+  }
 }
 
 // --- Supabase Row Mappers ---

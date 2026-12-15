@@ -30,6 +30,14 @@ const DEMO_PHOTO_MAP = {
   'VC-MYS-2026-1006': '/images/vendors/terracotta-crafts.jpg',
   'VC-BLR-2026-1007': '/images/vendors/mirchi-bajji.jpg',
   'VC-BLR-2026-1008': '/images/vendors/mobile-care.jpg',
+  'VC-BLR-2026-1009': '/images/vendors/bakery-snacks.jpg',
+  'VC-BLR-2026-1010': '/images/vendors/fruit-corner.jpg',
+  'VC-BLR-2026-1011': '/images/vendors/mobile-care.jpg',
+  'VC-BLR-2026-1012': '/images/vendors/books-stationery.jpg',
+  'VC-BLR-2026-1013': '/images/vendors/filter-kaapi.jpg',
+  'VC-BLR-2026-1014': '/images/vendors/fresh-greens.jpg',
+  'VC-BLR-2026-1015': '/images/vendors/jasmine-garlands.jpg',
+  'VC-BLR-2026-1016': '/images/vendors/cobbler-repair.jpg',
 };
 
 function normalizeVendorPhoto(vendorId, photoUrl) {
@@ -45,6 +53,7 @@ function loadJsonStore() {
     try {
       const raw = fs.readFileSync(STORE_PATH, 'utf8');
       memoryStore = JSON.parse(raw);
+      const seed = createSeedData();
       let migrated = false;
       if (Array.isArray(memoryStore.vendors)) {
         memoryStore.vendors = memoryStore.vendors.map((v) => {
@@ -55,6 +64,25 @@ function loadJsonStore() {
           }
           return v;
         });
+        const existingIds = new Set(memoryStore.vendors.map((v) => v.vendorId));
+        for (const sv of seed.vendors) {
+          if (!existingIds.has(sv.vendorId)) {
+            memoryStore.vendors.push(sv);
+            migrated = true;
+          }
+        }
+      }
+      if (!Array.isArray(memoryStore.reviews)) {
+        memoryStore.reviews = seed.reviews || [];
+        migrated = true;
+      } else {
+        const existingRevIds = new Set(memoryStore.reviews.map((r) => r.reviewId));
+        for (const sr of seed.reviews || []) {
+          if (!existingRevIds.has(sr.reviewId)) {
+            memoryStore.reviews.push(sr);
+            migrated = true;
+          }
+        }
       }
       if (migrated) saveJsonStore();
       return memoryStore;
@@ -297,13 +325,11 @@ function assertSupabaseOk(error, context) {
 }
 
 async function seedSupabaseIfEmpty() {
-  const { count, error } = await supabase
-    .from('vendors')
-    .select('vendor_id', { count: 'exact', head: true });
+  const seed = createSeedData();
+  const { data: existingRows, error } = await supabase.from('vendors').select('vendor_id');
   assertSupabaseOk(error, 'check vendors count');
 
-  if ((count ?? 0) === 0) {
-    const seed = createSeedData();
+  if (!existingRows || existingRows.length === 0) {
     const { error: vErr } = await supabase.from('vendors').insert(seed.vendors.map(toVendorRow));
     assertSupabaseOk(vErr, 'seed vendors');
     const { error: aErr } = await supabase.from('admins').insert(seed.admins.map(toAdminRow));
@@ -325,6 +351,26 @@ async function seedSupabaseIfEmpty() {
       assertSupabaseOk(rErr, 'seed reviews');
     }
     console.log('[DB] Seeded initial Supabase PostgreSQL tables.');
+    return;
+  }
+
+  // Sync any newly added demo vendors/reviews without overwriting existing rows
+  const existingIds = new Set(existingRows.map((r) => r.vendor_id));
+  const missingVendors = seed.vendors.filter((v) => !existingIds.has(v.vendorId));
+  if (missingVendors.length > 0) {
+    const { error: mvErr } = await supabase
+      .from('vendors')
+      .upsert(missingVendors.map(toVendorRow), { onConflict: 'vendor_id', ignoreDuplicates: true });
+    assertSupabaseOk(mvErr, 'sync missing vendors');
+
+    const newVendorIds = new Set(missingVendors.map((v) => v.vendorId));
+    const missingReviews = (seed.reviews || []).filter((r) => newVendorIds.has(r.vendorId));
+    if (missingReviews.length > 0) {
+      await supabase
+        .from('reviews')
+        .upsert(missingReviews.map(toReviewRow), { onConflict: 'review_id', ignoreDuplicates: true });
+    }
+    console.log(`[DB] Synced ${missingVendors.length} new nearby seed vendors into Supabase.`);
   }
 }
 

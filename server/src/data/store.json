@@ -326,6 +326,326 @@
       "reviewedAt": "2026-12-08T15:34:42.866Z",
       "createdAt": "2026-12-06T15:34:42.866Z",
       "updatedAt": "2026-12-08T15:34:42.866Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1009",
+      "fullName": "Nagaraj Gowda",
+      "mobile": "9845123401",
+      "email": "nagaraj@vendor.demo",
+      "passwordHash": "13dba8387895366015ddc87be3d7923e:5d7846c845be6b7ed16e41fd389f1dcca219283af4c7919da1eb3c64d258f2ca67f3a17be175df2ed2dcc00858a52b35c838e9474319dd138a4c4d7bb4a52162",
+      "businessName": "Yelahanka Old Town Bakery & Hot Snacks",
+      "category": "Snacks & Bakery",
+      "address": "BB Road Bus Stand Lane, Near Yelahanka Circle",
+      "city": "Bengaluru",
+      "locality": "Yelahanka",
+      "description": "Freshly baked veg puffs, warm masala buns, Iyengar-style butter biscuits, and crisp evening samosas made daily.",
+      "operatingHours": "7:00 AM - 9:00 PM",
+      "photoUrl": "/images/vendors/bakery-snacks.jpg",
+      "documents": [
+        {
+          "name": "Yelahanka_Ward_ID_Demo.svg",
+          "type": "Identity Proof",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EIdentity%20Proof%20(Demo%20Copy)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Nagaraj%20Gowda%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1009%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-12-05T16:21:03.632Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": false,
+      "coordinates": {
+        "lat": 13.1007,
+        "lng": 77.5963,
+        "mapX": 48,
+        "mapY": 16
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-12-07T16:21:03.632Z",
+      "createdAt": "2026-12-05T16:21:03.632Z",
+      "updatedAt": "2026-12-07T16:21:03.632Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1010",
+      "fullName": "Kavitha Murthy",
+      "mobile": "9880234502",
+      "email": "kavitha.v@vendor.demo",
+      "passwordHash": "13dba8387895366015ddc87be3d7923e:5d7846c845be6b7ed16e41fd389f1dcca219283af4c7919da1eb3c64d258f2ca67f3a17be175df2ed2dcc00858a52b35c838e9474319dd138a4c4d7bb4a52162",
+      "businessName": "ITPL Gate Tender Coconut & Fruit Hub",
+      "category": "Fruits & Juices",
+      "address": "Whitefield Main Road, Near Hopefarm Signal",
+      "city": "Bengaluru",
+      "locality": "Whitefield",
+      "description": "Chilled tender coconuts, fresh watermelon & pineapple bowls, cold-pressed sugarcane juice, and seasonal mangoes for tech-park commuters.",
+      "operatingHours": "7:30 AM - 8:30 PM",
+      "photoUrl": "/images/vendors/fruit-corner.jpg",
+      "documents": [
+        {
+          "name": "Whitefield_Zone_Slip_Demo.svg",
+          "type": "Zone Allocation Slip",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EMunicipal%20Zone%20Slip%20(Demo)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Kavitha%20Murthy%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1010%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-12-06T16:21:03.632Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": false,
+      "coordinates": {
+        "lat": 12.9822,
+        "lng": 77.7495,
+        "mapX": 88,
+        "mapY": 42
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-12-08T16:21:03.632Z",
+      "createdAt": "2026-12-06T16:21:03.632Z",
+      "updatedAt": "2026-12-08T16:21:03.632Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1011",
+      "fullName": "Imran Pasha",
+      "mobile": "9741345603",
+      "email": "imran@vendor.demo",
+      "passwordHash": "13dba8387895366015ddc87be3d7923e:5d7846c845be6b7ed16e41fd389f1dcca219283af4c7919da1eb3c64d258f2ca67f3a17be175df2ed2dcc00858a52b35c838e9474319dd138a4c4d7bb4a52162",
+      "businessName": "E-City Phase 1 Mobile & Cable Care",
+      "category": "Electronics & Accessories",
+      "address": "Hosur Road Service Lane, Near Infosys Gate 1",
+      "city": "Bengaluru",
+      "locality": "Electronic City",
+      "description": "Fast-charging USB-C cables, tempered glass guards, wired earphones, power bank rentals, and quick commuter phone care.",
+      "operatingHours": "9:00 AM - 9:00 PM",
+      "photoUrl": "/images/vendors/mobile-care.jpg",
+      "documents": [
+        {
+          "name": "ECity_Vendor_ID_Demo.svg",
+          "type": "Identity Proof",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EIdentity%20Proof%20(Demo%20Copy)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Imran%20Pasha%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1011%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-12-03T16:21:03.632Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": false,
+      "coordinates": {
+        "lat": 12.8452,
+        "lng": 77.6602,
+        "mapX": 74,
+        "mapY": 86
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-12-05T16:21:03.632Z",
+      "createdAt": "2026-12-03T16:21:03.632Z",
+      "updatedAt": "2026-12-05T16:21:03.632Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1012",
+      "fullName": "Shankarappa H.",
+      "mobile": "9900456704",
+      "email": "shankarappa@vendor.demo",
+      "passwordHash": "13dba8387895366015ddc87be3d7923e:5d7846c845be6b7ed16e41fd389f1dcca219283af4c7919da1eb3c64d258f2ca67f3a17be175df2ed2dcc00858a52b35c838e9474319dd138a4c4d7bb4a52162",
+      "businessName": "Kengeri Metro Book & Stationery Corner",
+      "category": "Books & Stationery",
+      "address": "Mysore Road Metro Walkway, Near Kengeri Bus Terminal",
+      "city": "Bengaluru",
+      "locality": "Kengeri",
+      "description": "School & college notebooks, pens, exam pads, Kannada & English paperbacks, and daily commuter stationery essentials.",
+      "operatingHours": "8:00 AM - 8:30 PM",
+      "photoUrl": "/images/vendors/books-stationery.jpg",
+      "documents": [
+        {
+          "name": "Kengeri_Survey_Slip_Demo.svg",
+          "type": "Zone Allocation Slip",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EMunicipal%20Zone%20Slip%20(Demo)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Shankarappa%20H.%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1012%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-12-04T16:21:03.632Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": false,
+      "coordinates": {
+        "lat": 12.9077,
+        "lng": 77.4848,
+        "mapX": 16,
+        "mapY": 68
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-12-06T16:21:03.632Z",
+      "createdAt": "2026-12-04T16:21:03.632Z",
+      "updatedAt": "2026-12-06T16:21:03.632Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1013",
+      "fullName": "Fathima Begum",
+      "mobile": "9611567805",
+      "email": "fathima@vendor.demo",
+      "passwordHash": "13dba8387895366015ddc87be3d7923e:5d7846c845be6b7ed16e41fd389f1dcca219283af4c7919da1eb3c64d258f2ca67f3a17be175df2ed2dcc00858a52b35c838e9474319dd138a4c4d7bb4a52162",
+      "businessName": "Koramangala 4th Block Chai & Tiffin Cart",
+      "category": "Street Food & Beverages",
+      "address": "80 Feet Road, Near BDA Complex Corner",
+      "city": "Bengaluru",
+      "locality": "Koramangala",
+      "description": "Hot ginger masala chai, bun maska, vegetable cutlets, and evening poha served in hygienic biodegradable cups.",
+      "operatingHours": "6:30 AM - 11:30 AM, 4:00 PM - 9:00 PM",
+      "photoUrl": "/images/vendors/filter-kaapi.jpg",
+      "documents": [
+        {
+          "name": "Koramangala_FSSAI_Demo.svg",
+          "type": "Food Hygiene Certificate",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EFSSAI%20Hygiene%20Certificate%20(Demo)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Fathima%20Begum%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1013%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-12-02T16:21:03.632Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": false,
+      "coordinates": {
+        "lat": 12.9352,
+        "lng": 77.6245,
+        "mapX": 64,
+        "mapY": 62
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-12-05T16:21:03.632Z",
+      "createdAt": "2026-12-02T16:21:03.632Z",
+      "updatedAt": "2026-12-05T16:21:03.632Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1014",
+      "fullName": "Siddappa R.",
+      "mobile": "9448678906",
+      "email": "siddappa@vendor.demo",
+      "passwordHash": "13dba8387895366015ddc87be3d7923e:5d7846c845be6b7ed16e41fd389f1dcca219283af4c7919da1eb3c64d258f2ca67f3a17be175df2ed2dcc00858a52b35c838e9474319dd138a4c4d7bb4a52162",
+      "businessName": "HSR Agara Fresh Greens & Millets",
+      "category": "Fresh Produce & Vegetables",
+      "address": "27th Main Road Corner, Near Agara Bus Stop",
+      "city": "Bengaluru",
+      "locality": "HSR Layout",
+      "description": "Morning harvest of palak, methi, ridge gourd, country tomatoes, and locally packed ragi & foxtail millet.",
+      "operatingHours": "6:00 AM - 1:00 PM, 4:30 PM - 8:00 PM",
+      "photoUrl": "/images/vendors/fresh-greens.jpg",
+      "documents": [
+        {
+          "name": "HSR_Identity_Demo.svg",
+          "type": "Identity Proof",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EIdentity%20Proof%20(Demo%20Copy)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Siddappa%20R.%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1014%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-12-08T16:21:03.632Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": false,
+      "coordinates": {
+        "lat": 12.9121,
+        "lng": 77.6446,
+        "mapX": 70,
+        "mapY": 70
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-12-10T16:21:03.632Z",
+      "createdAt": "2026-12-08T16:21:03.632Z",
+      "updatedAt": "2026-12-10T16:21:03.632Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1015",
+      "fullName": "Padmavathi S.",
+      "mobile": "9980789007",
+      "email": "padmavathi@vendor.demo",
+      "passwordHash": "13dba8387895366015ddc87be3d7923e:5d7846c845be6b7ed16e41fd389f1dcca219283af4c7919da1eb3c64d258f2ca67f3a17be175df2ed2dcc00858a52b35c838e9474319dd138a4c4d7bb4a52162",
+      "businessName": "Vijayanagar Metro Pooja & Flower Basket",
+      "category": "Flowers & Pooja Items",
+      "address": "Chord Road Pedestrian Plaza, Near Vijayanagar Metro",
+      "city": "Bengaluru",
+      "locality": "Vijayanagar",
+      "description": "Fresh Madurai jasmine, marigold torans, mango leaves, bilva patre, and daily morning pooja flower packs.",
+      "operatingHours": "5:30 AM - 8:00 PM",
+      "photoUrl": "/images/vendors/jasmine-garlands.jpg",
+      "documents": [
+        {
+          "name": "Vijayanagar_ID_Demo.svg",
+          "type": "Identity Proof",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EIdentity%20Proof%20(Demo%20Copy)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Padmavathi%20S.%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1015%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-12-09T16:21:03.632Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": false,
+      "coordinates": {
+        "lat": 12.9719,
+        "lng": 77.5326,
+        "mapX": 22,
+        "mapY": 48
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-12-11T16:21:03.632Z",
+      "createdAt": "2026-12-09T16:21:03.632Z",
+      "updatedAt": "2026-12-11T16:21:03.632Z"
+    },
+    {
+      "vendorId": "VC-BLR-2026-1016",
+      "fullName": "Raju Vishwakarma",
+      "mobile": "9739890108",
+      "email": "raju@vendor.demo",
+      "passwordHash": "13dba8387895366015ddc87be3d7923e:5d7846c845be6b7ed16e41fd389f1dcca219283af4c7919da1eb3c64d258f2ca67f3a17be175df2ed2dcc00858a52b35c838e9474319dd138a4c4d7bb4a52162",
+      "businessName": "Banashankari Quick Alter & Stitch Point",
+      "category": "Tailoring & Repair Services",
+      "address": "Outer Ring Road Service Bay, Near Banashankari Temple",
+      "city": "Bengaluru",
+      "locality": "Banashankari",
+      "description": "Instant trouser hemming, blouse alteration, school bag zip replacement, and leather footwear stitching at fair rates.",
+      "operatingHours": "9:00 AM - 8:30 PM",
+      "photoUrl": "/images/vendors/cobbler-repair.jpg",
+      "documents": [
+        {
+          "name": "BSK_Artisan_ID_Demo.svg",
+          "type": "Identity Proof",
+          "dataUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22520%22%20height%3D%22340%22%20viewBox%3D%220%200%20520%20340%22%3E%0A%20%20%20%20%3Crect%20width%3D%22520%22%20height%3D%22340%22%20rx%3D%2214%22%20fill%3D%22%23FAF8F2%22%20stroke%3D%22%23114232%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22520%22%20height%3D%2258%22%20rx%3D%2212%22%20fill%3D%22%23114232%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%2236%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2218%22%20font-weight%3D%22700%22%20fill%3D%22%23FFFFFF%22%3ESAMPLE%20DEMONSTRATION%20DOCUMENT%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22102%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2215%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EIdentity%20Proof%20(Demo%20Copy)%3C%2Ftext%3E%0A%20%20%20%20%3Cline%20x1%3D%2224%22%20y1%3D%22118%22%20x2%3D%22496%22%20y2%3D%22118%22%20stroke%3D%22%23D7D0C0%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22152%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EApplicant%20Name%3A%20Raju%20Vishwakarma%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22182%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3ERegistry%20Reference%3A%20VC-BLR-2026-1016%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%2224%22%20y%3D%22212%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22%23334155%22%3EVerification%20Status%3A%20Uploaded%20for%20Municipal%20Inspection%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%2224%22%20y%3D%22246%22%20width%3D%22210%22%20height%3D%2254%22%20rx%3D%228%22%20fill%3D%22%23E8F3EE%22%20stroke%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22129%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EDEMO%20ATTACHMENT%20PREVIEW%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+          "uploadedAt": "2026-12-07T16:21:03.632Z",
+          "verified": true
+        }
+      ],
+      "status": "Approved",
+      "rejectionReason": "",
+      "missingDocumentNote": "",
+      "isVisible": true,
+      "isActive": true,
+      "featured": false,
+      "coordinates": {
+        "lat": 12.9255,
+        "lng": 77.5468,
+        "mapX": 28,
+        "mapY": 72
+      },
+      "reviewedBy": "Officer Kavitha Rao",
+      "reviewedAt": "2026-12-09T16:21:03.632Z",
+      "createdAt": "2026-12-07T16:21:03.632Z",
+      "updatedAt": "2026-12-09T16:21:03.632Z"
     }
   ],
   "admins": [
@@ -598,6 +918,38 @@
       "rating": 5,
       "comment": "Fixed my laptop bag zipper in 10 minutes at very fair rates.",
       "createdAt": "2026-12-08T04:28:06.770Z"
+    },
+    {
+      "reviewId": "REV-2026-06",
+      "vendorId": "VC-BLR-2026-1009",
+      "reviewerName": "Harish N.",
+      "rating": 5,
+      "comment": "Fresh hot puffs every evening right outside Yelahanka bus stand.",
+      "createdAt": "2026-12-12T16:21:03.632Z"
+    },
+    {
+      "reviewId": "REV-2026-07",
+      "vendorId": "VC-BLR-2026-1010",
+      "reviewerName": "Sneha Nair",
+      "rating": 5,
+      "comment": "Sweet tender coconuts and spotless clean fruit bowls near ITPL.",
+      "createdAt": "2026-12-13T16:21:03.632Z"
+    },
+    {
+      "reviewId": "REV-2026-08",
+      "vendorId": "VC-BLR-2026-1012",
+      "reviewerName": "Praveen K.",
+      "rating": 4,
+      "comment": "Very convenient for notebooks and pens on the walk to Kengeri Metro.",
+      "createdAt": "2026-12-13T16:21:03.632Z"
+    },
+    {
+      "reviewId": "REV-2026-09",
+      "vendorId": "VC-BLR-2026-1013",
+      "reviewerName": "Roshni P.",
+      "rating": 5,
+      "comment": "Best evening ginger tea and bun maska in Koramangala 4th Block.",
+      "createdAt": "2026-12-14T16:21:03.632Z"
     }
   ]
 }

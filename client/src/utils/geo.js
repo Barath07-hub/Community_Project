@@ -17,6 +17,8 @@ export const KNOWN_LOCATIONS = [
   { name: 'Vijayanagar, Bengaluru', lat: 12.9719, lng: 77.5326 },
   { name: 'Banashankari, Bengaluru', lat: 12.9255, lng: 77.5468 },
   { name: 'Hebbal, Bengaluru', lat: 13.0354, lng: 77.5988 },
+  { name: 'Electronic City, Bengaluru', lat: 12.8452, lng: 77.6602 },
+  { name: 'Kengeri, Bengaluru', lat: 12.9077, lng: 77.4848 },
   { name: 'MG Road, Bengaluru', lat: 12.9756, lng: 77.6066 },
   { name: 'Bengaluru', lat: 12.9716, lng: 77.5946 },
   { name: 'Devaraja Market, Mysuru', lat: 12.3085, lng: 76.6524 },

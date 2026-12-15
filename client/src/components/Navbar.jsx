@@ -26,39 +26,36 @@ export default function Navbar() {
     navigate('/');
   };
 
+  const languageSwitcher = (
+    <div
+      className="inline-flex items-center gap-1 bg-[#F3EDE0] rounded-lg p-0.5 border border-[#D9CCB2]"
+      role="group"
+      aria-label="Language switcher"
+    >
+      <Globe className="w-3.5 h-3.5 ml-1.5 text-[#14533C]" />
+      <button
+        type="button"
+        onClick={() => setLang('en')}
+        className={`px-2 py-1 rounded-md text-xs font-semibold transition-colors ${
+          lang === 'en' ? 'bg-[#0F3D2E] text-white shadow-xs' : 'text-[#0F3D2E] hover:bg-white/70'
+        }`}
+      >
+        English
+      </button>
+      <button
+        type="button"
+        onClick={() => setLang('kn')}
+        className={`px-2 py-1 rounded-md text-xs font-semibold transition-colors ${
+          lang === 'kn' ? 'bg-[#0F3D2E] text-white shadow-xs' : 'text-[#0F3D2E] hover:bg-white/70'
+        }`}
+      >
+        ಕನ್ನಡ
+      </button>
+    </div>
+  );
+
   return (
     <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[#E6DCC7]">
-      {/* Top Municipal Utility Bar */}
-      <div className="bg-[#0B2E23] text-[#F3EDE0] text-xs">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2">
-            <span className="inline-block w-2 h-2 rounded-full bg-[#6EE7B7]" />
-            <span className="font-medium tracking-wide">{t.portalTag}</span>
-          </div>
-          <div className="flex items-center gap-3">
-            <div className="inline-flex items-center gap-1 bg-[#14533C] rounded-md p-0.5 border border-white/15">
-              <Globe className="w-3.5 h-3.5 ml-1.5 text-[#A7F3D0]" />
-              <button
-                onClick={() => setLang('en')}
-                className={`px-2 py-0.5 rounded text-xs font-semibold transition-colors ${
-                  lang === 'en' ? 'bg-white text-[#0B2E23]' : 'text-[#E7F5EE] hover:text-white'
-                }`}
-              >
-                English
-              </button>
-              <button
-                onClick={() => setLang('kn')}
-                className={`px-2 py-0.5 rounded text-xs font-semibold transition-colors ${
-                  lang === 'kn' ? 'bg-white text-[#0B2E23]' : 'text-[#E7F5EE] hover:text-white'
-                }`}
-              >
-                ಕನ್ನಡ
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-
       {/* Main Navigation */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
@@ -99,6 +96,7 @@ export default function Navbar() {
           {/* Desktop Right Actions */}
           <div className="hidden lg:flex items-center gap-2.5">
             <NotificationBell />
+            {languageSwitcher}
             {user ? (
               <div className="flex items-center gap-2">
                 <Link
@@ -161,6 +159,10 @@ export default function Navbar() {
             </NavLink>
           ))}
           <div className="pt-2 border-t border-[#E6DCC7] flex flex-col gap-2">
+            <div className="flex items-center justify-between py-1">
+              <span className="text-xs font-semibold text-[#52695F]">Language</span>
+              {languageSwitcher}
+            </div>
             {user ? (
               <>
                 <Link

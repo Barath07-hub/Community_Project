@@ -25,6 +25,7 @@ import {
   getDirectionsUrl,
   hasValidCoords,
   haversineKm,
+  makeFallbackVendorPhoto,
   parseOperatingStatus,
 } from '../utils/geo';
 
@@ -192,9 +193,13 @@ export default function VendorProfilePage() {
         <div className="vc-card overflow-hidden grid grid-cols-1 lg:grid-cols-12">
           <div className="lg:col-span-5 bg-[#F3EDE0]">
             <img
-              src={vendor.photoUrl}
+              src={vendor.photoUrl || makeFallbackVendorPhoto(vendor.businessName, vendor.category)}
               alt={vendor.businessName}
               className="w-full h-full min-h-[280px] object-cover"
+              onError={(e) => {
+                e.currentTarget.onerror = null;
+                e.currentTarget.src = makeFallbackVendorPhoto(vendor.businessName, vendor.category);
+              }}
             />
           </div>
 

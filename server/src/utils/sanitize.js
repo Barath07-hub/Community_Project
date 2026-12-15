@@ -33,7 +33,12 @@ export function validateUploadedPayload(fileObj, { allowPdf = false, maxBytes = 
 
   // Support either multer file object or validated base64 dataUrl payload
   if (typeof fileObj === 'string') {
-    if (fileObj.startsWith('/uploads/') || fileObj.startsWith('https://') || fileObj.startsWith('data:image/svg+xml')) {
+    if (
+      fileObj.startsWith('/uploads/') ||
+      fileObj.startsWith('/images/') ||
+      fileObj.startsWith('https://') ||
+      fileObj.startsWith('data:image/svg+xml')
+    ) {
       return { valid: true, value: fileObj };
     }
     const match = fileObj.match(/^data:([^;]+);base64,(.+)$/);

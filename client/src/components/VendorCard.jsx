@@ -15,6 +15,7 @@ import {
   formatDistance,
   getDirectionsUrl,
   hasValidCoords,
+  makeFallbackVendorPhoto,
   parseOperatingStatus,
 } from '../utils/geo';
 
@@ -26,10 +27,14 @@ export default function VendorCard({ vendor, distanceKm = null, onLocateOnMap = 
     <article className="vc-card vc-card-hover overflow-hidden flex flex-col h-full">
       <div className="relative h-44 bg-[#F3EDE0] overflow-hidden">
         <img
-          src={vendor.photoUrl}
+          src={vendor.photoUrl || makeFallbackVendorPhoto(vendor.businessName, vendor.category)}
           alt={vendor.businessName}
           className="w-full h-full object-cover"
           loading="lazy"
+          onError={(e) => {
+            e.currentTarget.onerror = null;
+            e.currentTarget.src = makeFallbackVendorPhoto(vendor.businessName, vendor.category);
+          }}
         />
         <div className="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
           <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-white/95 text-[#0F3D2E] shadow-sm">

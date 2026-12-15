@@ -813,16 +813,33 @@ export default function VendorDashboardPage() {
             </p>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {schemes.map((s) => (
-                <div key={s.id} className="p-5 rounded-xl bg-[#FAF7F0] border border-[#E6DCC7]">
-                  <span className="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#E7F5EE] text-[#0F5132] mb-2">
-                    {s.badge}
-                  </span>
-                  <h3 className="text-base font-bold text-[#0F3D2E]">
-                    {lang === 'kn' && s.titleKn ? s.titleKn : s.title}
-                  </h3>
-                  <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
-                    {lang === 'kn' && s.summaryKn ? s.summaryKn : s.summary}
-                  </p>
+                <div key={s.id} className="p-5 rounded-xl bg-[#FAF7F0] border border-[#E6DCC7] flex flex-col justify-between gap-3">
+                  <div>
+                    <div className="flex items-center justify-between gap-2 mb-2">
+                      <span className="inline-block px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#E7F5EE] text-[#0F5132]">
+                        {s.badge}
+                      </span>
+                      {s.lastUpdated && (
+                        <span className="text-[11px] font-bold text-[#0F3D2E]">{s.lastUpdated}</span>
+                      )}
+                    </div>
+                    <h3 className="text-base font-bold text-[#0F3D2E]">
+                      {lang === 'kn' && s.titleKn ? s.titleKn : s.title}
+                    </h3>
+                    <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                      {lang === 'kn' && s.summaryKn ? s.summaryKn : s.summary}
+                    </p>
+                  </div>
+                  {s.officialUrl && (
+                    <a
+                      href={s.officialUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-bold text-[#14533C] hover:underline"
+                    >
+                      Open Official Portal <ExternalLink className="w-3.5 h-3.5" />
+                    </a>
+                  )}
                 </div>
               ))}
             </div>

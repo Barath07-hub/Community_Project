@@ -21,6 +21,10 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-sm text-[#C3D6CD] leading-relaxed">{t.footer.about}</p>
+            <div className="mt-4 inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#14533C]/60 border border-white/10 text-xs text-[#E7F5EE]">
+              <span className="inline-block w-2 h-2 rounded-full bg-[#6EE7B7] shrink-0" />
+              <span>{t.portalTag}</span>
+            </div>
           </div>
 
           <div>

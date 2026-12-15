@@ -13,7 +13,7 @@
       "locality": "Malleshwaram",
       "description": "Farm-fresh leafy greens, organic country vegetables, curry leaves, and seasonal gourds sourced daily from Doddaballapur farmers.",
       "operatingHours": "6:30 AM - 1:30 PM, 4:30 PM - 8:30 PM",
-      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230F3D2E%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231F6E52%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%230F3D2E%22%3ELD%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%230F3D2E%22%3EFresh%20Produce%20%26%20Greens%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "photoUrl": "/images/vendors/fresh-greens.jpg",
       "documents": [
         {
           "name": "Aadhaar_Identity_Sample.svg",
@@ -60,7 +60,7 @@
       "locality": "Jayanagar",
       "description": "Hygienic stainless-steel food cart serving authentic Chikmagalur filter coffee, hot idli-vada, and masala dosa with eco-friendly plates.",
       "operatingHours": "6:00 AM - 11:30 AM, 4:00 PM - 8:00 PM",
-      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2314533C%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%232E7D5B%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3ERG%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%2314533C%22%3EFilter%20Kaapi%20%26%20Tiffin%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "photoUrl": "/images/vendors/filter-kaapi.jpg",
       "documents": [
         {
           "name": "FSSAI_Registration_Demo.svg",
@@ -100,7 +100,7 @@
       "locality": "K.R. Market",
       "description": "Traditional hand-woven jasmine, marigold, and rose garlands along with fresh tulsi, betel leaves, and festival pooja bundles.",
       "operatingHours": "5:00 AM - 7:30 PM",
-      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231B4D3E%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%238C6239%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%231B4D3E%22%3ESV%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%231B4D3E%22%3EFlowers%20%26%20Pooja%20Stall%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "photoUrl": "/images/vendors/jasmine-garlands.jpg",
       "documents": [
         {
           "name": "Voter_ID_Demo.svg",
@@ -140,7 +140,7 @@
       "locality": "Indiranagar",
       "description": "Same-day shoe sole repair, bag zipper replacement, umbrella fixing, and quick garment hemming at transparent municipal rates.",
       "operatingHours": "9:00 AM - 8:30 PM",
-      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230F3D2E%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%233A6B5C%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%230F3D2E%22%3EAK%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%230F3D2E%22%3ERepair%20%26%20Tailoring%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "photoUrl": "/images/vendors/cobbler-repair.jpg",
       "documents": [
         {
           "name": "Identity_Proof_Demo.svg",
@@ -180,7 +180,7 @@
       "locality": "Basavanagudi",
       "description": "Freshly cut tropical fruit bowls, tender coconut, pomegranate juice, and seasonal Ratnagiri & Badami mangoes.",
       "operatingHours": "7:30 AM - 9:00 PM",
-      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23164A37%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%234B7F52%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%23164A37%22%3EMN%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%23164A37%22%3EFresh%20Fruits%20%26%20Juices%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "photoUrl": "/images/vendors/fruit-corner.jpg",
       "documents": [
         {
           "name": "Vendor_ID_Doc_Demo.svg",
@@ -220,7 +220,7 @@
       "locality": "Devaraja Market",
       "description": "Eco-friendly clay water pots, hand-painted diyas, bamboo baskets, and traditional Channapatna wooden toys crafted by local artisans.",
       "operatingHours": "9:30 AM - 8:00 PM",
-      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%231D4D3D%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%237A5C3E%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%231D4D3D%22%3EGK%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%231D4D3D%22%3ETerracotta%20%26%20Crafts%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "photoUrl": "/images/vendors/terracotta-crafts.jpg",
       "documents": [
         {
           "name": "Artisan_Card_Demo.svg",
@@ -260,7 +260,7 @@
       "locality": "Rajajinagar",
       "description": "Evening snacks cart offering Mangaluru buns, mirchi bajji, Maddur vada, and hot ginger tea using food-grade packaging.",
       "operatingHours": "4:00 PM - 9:30 PM",
-      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23114232%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%236B5B35%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EPS%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%23114232%22%3EEvening%20Snacks%20Cart%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "photoUrl": "/images/vendors/mirchi-bajji.jpg",
       "documents": [
         {
           "name": "Identity_Proof_Prakash.svg",
@@ -300,7 +300,7 @@
       "locality": "Shivajinagar",
       "description": "Tempered glass installation, charging cables, earphones, and minor phone battery/port assistance for daily commuters.",
       "operatingHours": "10:00 AM - 8:30 PM",
-      "photoUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22640%22%20height%3D%22420%22%20viewBox%3D%220%200%20640%20420%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230D3528%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%233F5E5A%22%2F%3E%0A%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22640%22%20height%3D%22420%22%20fill%3D%22url(%23g)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22540%22%20cy%3D%2280%22%20r%3D%2295%22%20fill%3D%22rgba(255%2C255%2C255%2C0.08)%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2290%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22rgba(255%2C255%2C255%2C0.07)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2244%22%20y%3D%2242%22%20width%3D%22552%22%20height%3D%22336%22%20rx%3D%2222%22%20fill%3D%22rgba(255%2C255%2C255%2C0.10)%22%20stroke%3D%22rgba(255%2C255%2C255%2C0.22)%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22320%22%20cy%3D%22175%22%20r%3D%2256%22%20fill%3D%22%23FAF8F2%22%20opacity%3D%220.95%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22193%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22700%22%20fill%3D%22%230D3528%22%3ESB%3C%2Ftext%3E%0A%20%20%20%20%3Crect%20x%3D%22195%22%20y%3D%22254%22%20width%3D%22250%22%20height%3D%2236%22%20rx%3D%2218%22%20fill%3D%22rgba(255%2C255%2C255%2C0.92)%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22278%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22700%22%20fill%3D%22%230D3528%22%3EMobile%20Accessories%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22320%22%20y%3D%22328%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2214%22%20fill%3D%22rgba(255%2C255%2C255%2C0.88)%22%3EVendorConnect%20Verified%20Registry%20Card%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "photoUrl": "/images/vendors/mobile-care.jpg",
       "documents": [
         {
           "name": "Address_Doc_Blurred.svg",
@@ -378,6 +378,20 @@
   ],
   "supportTickets": [
     {
+      "ticketId": "SUP-2026-930",
+      "vendorId": "gfhbjniubgs4u9586",
+      "requesterName": "dinesh",
+      "requesterContact": "6958690385",
+      "category": "Document Update",
+      "subject": "hvfvueysgf8ysbfvijbiugb",
+      "message": "yyrgfibeggf8reiiqgigiur",
+      "status": "Open",
+      "adminResponse": "",
+      "respondedBy": "",
+      "respondedAt": null,
+      "createdAt": "2026-12-15T15:28:37.583Z"
+    },
+    {
       "ticketId": "SUP-2026-401",
       "vendorId": "VC-BLR-2026-1001",
       "requesterName": "Lakshmi Devi",
@@ -421,6 +435,16 @@
     }
   ],
   "notifications": [
+    {
+      "notificationId": "NOTIF-1797348517585",
+      "recipientRole": "vendor",
+      "recipientId": "gfhbjniubgs4u9586",
+      "type": "support_update",
+      "title": "Support Ticket SUP-2026-930 Created",
+      "message": "Your request \"hvfvueysgf8ysbfvijbiugb\" has been logged with the Municipal Support Desk.",
+      "createdAt": "2026-12-15T15:28:37.585Z",
+      "isRead": false
+    },
     {
       "notificationId": "NOTIF-101",
       "recipientRole": "vendor",

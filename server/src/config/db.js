@@ -21,12 +21,42 @@ let mode = 'json'; // 'supabase' | 'mongodb' | 'json'
 let memoryStore = null;
 let supabase = null;
 
+const DEMO_PHOTO_MAP = {
+  'VC-BLR-2026-1001': '/images/vendors/fresh-greens.jpg',
+  'VC-BLR-2026-1002': '/images/vendors/filter-kaapi.jpg',
+  'VC-BLR-2026-1003': '/images/vendors/jasmine-garlands.jpg',
+  'VC-BLR-2026-1004': '/images/vendors/cobbler-repair.jpg',
+  'VC-BLR-2026-1005': '/images/vendors/fruit-corner.jpg',
+  'VC-MYS-2026-1006': '/images/vendors/terracotta-crafts.jpg',
+  'VC-BLR-2026-1007': '/images/vendors/mirchi-bajji.jpg',
+  'VC-BLR-2026-1008': '/images/vendors/mobile-care.jpg',
+};
+
+function normalizeVendorPhoto(vendorId, photoUrl) {
+  if (DEMO_PHOTO_MAP[vendorId] && (!photoUrl || photoUrl.startsWith('data:image/svg+xml'))) {
+    return DEMO_PHOTO_MAP[vendorId];
+  }
+  return photoUrl || '';
+}
+
 function loadJsonStore() {
   if (memoryStore) return memoryStore;
   if (fs.existsSync(STORE_PATH)) {
     try {
       const raw = fs.readFileSync(STORE_PATH, 'utf8');
       memoryStore = JSON.parse(raw);
+      let migrated = false;
+      if (Array.isArray(memoryStore.vendors)) {
+        memoryStore.vendors = memoryStore.vendors.map((v) => {
+          const nextPhoto = normalizeVendorPhoto(v.vendorId, v.photoUrl);
+          if (nextPhoto !== v.photoUrl) {
+            migrated = true;
+            return { ...v, photoUrl: nextPhoto };
+          }
+          return v;
+        });
+      }
+      if (migrated) saveJsonStore();
       return memoryStore;
     } catch {
       // Fall back to fresh seed if corrupted
@@ -65,7 +95,7 @@ function fromVendorRow(r) {
     locality: r.locality,
     description: r.description,
     operatingHours: r.operating_hours,
-    photoUrl: r.photo_url || '',
+    photoUrl: normalizeVendorPhoto(r.vendor_id, r.photo_url),
     documents: Array.isArray(r.documents) ? r.documents : [],
     status: r.status,
     rejectionReason: r.rejection_reason || '',
@@ -686,11 +716,8 @@ export const db = {
     return true;
   },
 
-  // Schemes
+  // Schemes (always return latest reference data from seed)
   async getSchemes() {
-    if (mode === 'json') {
-      return loadJsonStore().schemes;
-    }
     return createSeedData().schemes;
   },
 

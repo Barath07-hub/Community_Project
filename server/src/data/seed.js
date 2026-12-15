@@ -1,6 +1,15 @@
 import { hashPassword } from '../utils/crypto.js';
 
+function escapeXml(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
 function makeVendorIllustration(initials, bgHex, accentHex, badgeText) {
+  const safeInitials = escapeXml(initials);
+  const safeBadge = escapeXml(badgeText);
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
     <defs>
       <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
@@ -13,23 +22,26 @@ function makeVendorIllustration(initials, bgHex, accentHex, badgeText) {
     <circle cx="90" cy="360" r="120" fill="rgba(255,255,255,0.07)"/>
     <rect x="44" y="42" width="552" height="336" rx="22" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
     <circle cx="320" cy="175" r="56" fill="#FAF8F2" opacity="0.95"/>
-    <text x="320" y="193" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="${bgHex}">${initials}</text>
+    <text x="320" y="193" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="${bgHex}">${safeInitials}</text>
     <rect x="195" y="254" width="250" height="36" rx="18" fill="rgba(255,255,255,0.92)"/>
-    <text x="320" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="${bgHex}">${badgeText}</text>
+    <text x="320" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="${bgHex}">${safeBadge}</text>
     <text x="320" y="328" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="rgba(255,255,255,0.88)">VendorConnect Verified Registry Card</text>
   </svg>`;
   return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
 }
 
 function makeSampleDocument(docTitle, vendorName, vendorId) {
+  const safeTitle = escapeXml(docTitle);
+  const safeName = escapeXml(vendorName);
+  const safeId = escapeXml(vendorId);
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="520" height="340" viewBox="0 0 520 340">
     <rect width="520" height="340" rx="14" fill="#FAF8F2" stroke="#114232" stroke-width="3"/>
     <rect x="0" y="0" width="520" height="58" rx="12" fill="#114232"/>
     <text x="24" y="36" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">SAMPLE DEMONSTRATION DOCUMENT</text>
-    <text x="24" y="102" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#114232">${docTitle}</text>
+    <text x="24" y="102" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#114232">${safeTitle}</text>
     <line x1="24" y1="118" x2="496" y2="118" stroke="#D7D0C0" stroke-width="1.5"/>
-    <text x="24" y="152" font-family="Arial, sans-serif" font-size="14" fill="#334155">Applicant Name: ${vendorName}</text>
-    <text x="24" y="182" font-family="Arial, sans-serif" font-size="14" fill="#334155">Registry Reference: ${vendorId}</text>
+    <text x="24" y="152" font-family="Arial, sans-serif" font-size="14" fill="#334155">Applicant Name: ${safeName}</text>
+    <text x="24" y="182" font-family="Arial, sans-serif" font-size="14" fill="#334155">Registry Reference: ${safeId}</text>
     <text x="24" y="212" font-family="Arial, sans-serif" font-size="14" fill="#334155">Verification Status: Uploaded for Municipal Inspection</text>
     <rect x="24" y="246" width="210" height="54" rx="8" fill="#E8F3EE" stroke="#14533C"/>
     <text x="129" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#14533C">DEMO ATTACHMENT PREVIEW</text>
@@ -58,7 +70,7 @@ export function createSeedData() {
       description:
         'Farm-fresh leafy greens, organic country vegetables, curry leaves, and seasonal gourds sourced daily from Doddaballapur farmers.',
       operatingHours: '6:30 AM - 1:30 PM, 4:30 PM - 8:30 PM',
-      photoUrl: makeVendorIllustration('LD', '#0F3D2E', '#1F6E52', 'Fresh Produce & Greens'),
+      photoUrl: '/images/vendors/fresh-greens.jpg',
       documents: [
         {
           name: 'Aadhaar_Identity_Sample.svg',
@@ -101,7 +113,7 @@ export function createSeedData() {
       description:
         'Hygienic stainless-steel food cart serving authentic Chikmagalur filter coffee, hot idli-vada, and masala dosa with eco-friendly plates.',
       operatingHours: '6:00 AM - 11:30 AM, 4:00 PM - 8:00 PM',
-      photoUrl: makeVendorIllustration('RG', '#14533C', '#2E7D5B', 'Filter Kaapi & Tiffin'),
+      photoUrl: '/images/vendors/filter-kaapi.jpg',
       documents: [
         {
           name: 'FSSAI_Registration_Demo.svg',
@@ -137,7 +149,7 @@ export function createSeedData() {
       description:
         'Traditional hand-woven jasmine, marigold, and rose garlands along with fresh tulsi, betel leaves, and festival pooja bundles.',
       operatingHours: '5:00 AM - 7:30 PM',
-      photoUrl: makeVendorIllustration('SV', '#1B4D3E', '#8C6239', 'Flowers & Pooja Stall'),
+      photoUrl: '/images/vendors/jasmine-garlands.jpg',
       documents: [
         {
           name: 'Voter_ID_Demo.svg',
@@ -173,7 +185,7 @@ export function createSeedData() {
       description:
         'Same-day shoe sole repair, bag zipper replacement, umbrella fixing, and quick garment hemming at transparent municipal rates.',
       operatingHours: '9:00 AM - 8:30 PM',
-      photoUrl: makeVendorIllustration('AK', '#0F3D2E', '#3A6B5C', 'Repair & Tailoring'),
+      photoUrl: '/images/vendors/cobbler-repair.jpg',
       documents: [
         {
           name: 'Identity_Proof_Demo.svg',
@@ -209,7 +221,7 @@ export function createSeedData() {
       description:
         'Freshly cut tropical fruit bowls, tender coconut, pomegranate juice, and seasonal Ratnagiri & Badami mangoes.',
       operatingHours: '7:30 AM - 9:00 PM',
-      photoUrl: makeVendorIllustration('MN', '#164A37', '#4B7F52', 'Fresh Fruits & Juices'),
+      photoUrl: '/images/vendors/fruit-corner.jpg',
       documents: [
         {
           name: 'Vendor_ID_Doc_Demo.svg',
@@ -245,7 +257,7 @@ export function createSeedData() {
       description:
         'Eco-friendly clay water pots, hand-painted diyas, bamboo baskets, and traditional Channapatna wooden toys crafted by local artisans.',
       operatingHours: '9:30 AM - 8:00 PM',
-      photoUrl: makeVendorIllustration('GK', '#1D4D3D', '#7A5C3E', 'Terracotta & Crafts'),
+      photoUrl: '/images/vendors/terracotta-crafts.jpg',
       documents: [
         {
           name: 'Artisan_Card_Demo.svg',
@@ -281,7 +293,7 @@ export function createSeedData() {
       description:
         'Evening snacks cart offering Mangaluru buns, mirchi bajji, Maddur vada, and hot ginger tea using food-grade packaging.',
       operatingHours: '4:00 PM - 9:30 PM',
-      photoUrl: makeVendorIllustration('PS', '#114232', '#6B5B35', 'Evening Snacks Cart'),
+      photoUrl: '/images/vendors/mirchi-bajji.jpg',
       documents: [
         {
           name: 'Identity_Proof_Prakash.svg',
@@ -317,7 +329,7 @@ export function createSeedData() {
       description:
         'Tempered glass installation, charging cables, earphones, and minor phone battery/port assistance for daily commuters.',
       operatingHours: '10:00 AM - 8:30 PM',
-      photoUrl: makeVendorIllustration('SB', '#0D3528', '#3F5E5A', 'Mobile Accessories'),
+      photoUrl: '/images/vendors/mobile-care.jpg',
       documents: [
         {
           name: 'Address_Doc_Blurred.svg',
@@ -509,79 +521,160 @@ export function createSeedData() {
   const schemes = [
     {
       id: 'SCH-01',
-      title: 'PM SVANidhi Micro-Credit Facility (Sample Reference)',
-      titleKn: 'ಪಿಎಂ ಸ್ವನಿಧಿ ಕಿರು ಸಾಲ ಸೌಲಭ್ಯ (ಮಾದರಿ ಮಾಹಿತಿ)',
+      title: 'PM SVANidhi (Restructured & Extended till March 31, 2030)',
+      titleKn: 'ಪಿಎಂ ಸ್ವನಿಧಿ ಯೋಜನೆ (2030ರ ಮಾರ್ಚ್ 31ರವರೆಗೆ ವಿಸ್ತರಣೆ)',
       badge: 'Financial Assistance',
+      lastUpdated: 'Updated 2026',
+      highlights: [
+        'Extended till Mar 31, 2030',
+        'Tranches: ₹15,000 → ₹25,000 → ₹50,000',
+        '7% p.a. Interest Subsidy',
+        'UPI-Linked RuPay Credit Card (up to ₹30,000)',
+      ],
       summary:
-        'Collateral-free working capital micro-loan demonstration overview (₹10,000 first tranche, ₹20,000 second tranche, ₹50,000 third tranche) with interest subsidy on timely repayment.',
+        'Restructured central sector micro-credit scheme extended through March 31, 2030 across statutory towns, census towns, and peri-urban areas. Offers enhanced collateral-free working capital loans of up to ₹15,000 (1st tranche, 12 months), ₹25,000 (2nd tranche, 18 months), and ₹50,000 (3rd tranche, 36 months) with 7% annual interest subsidy, plus a UPI-linked RuPay Credit Card (limit up to ₹30,000) after repaying the 2nd tranche.',
       summaryKn:
-        'ಬೀದಿ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಭದ್ರತೆ ರಹಿತ ದುಡಿಯುವ ಬಂಡವಾಳ ಸಾಲದ ಮಾದರಿ ಮಾಹಿತಿ (ಮೊದಲ ಹಂತ ₹10,000, ಎರಡನೇ ಹಂತ ₹20,000, ಮೂರನೇ ಹಂತ ₹50,000) ಹಾಗೂ ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಮರುಪಾವತಿಗೆ ಬಡ್ಡಿ ಸಹಾಯಧನ.',
+        'ಮಾರ್ಚ್ 31, 2030ರವರೆಗೆ ವಿಸ್ತರಿಸಲಾದ ಕೇಂದ್ರ ಸರ್ಕಾರದ ಕಿರು ಸಾಲ ಯೋಜನೆ. ಭದ್ರತೆ ರಹಿತ ದುಡಿಯುವ ಬಂಡವಾಳ ಸಾಲವನ್ನು ₹15,000 (ಮೊದಲ ಹಂತ), ₹25,000 (ಎರಡನೇ ಹಂತ) ಮತ್ತು ₹50,000 (ಮೂರನೇ ಹಂತ) ವರೆಗೆ 7% ಬಡ್ಡಿ ಸಹಾಯಧನದೊಂದಿಗೆ ನೀಡಲಾಗುತ್ತದೆ. 2ನೇ ಹಂತ ಮರುಪಾವತಿಯ ನಂತರ ₹30,000 ವರೆಗಿನ ಯುಪಿಐ ರೂಪೇ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ ಸೌಲಭ್ಯವೂ ಲಭ್ಯವಿದೆ.',
       eligibilityInfo:
-        'Typically available via official government portals to street vendors holding a Certificate of Vending (CoV) or Letter of Recommendation from Urban Local Bodies.',
+        'Available via official PM SVANidhi / JanSamarth portals to street vendors holding a Certificate of Vending (CoV), Identity Card, or Letter of Recommendation (LoR) from Urban Local Bodies.',
       documentsRequired: [
         'Aadhaar Card linked with active mobile number',
-        'Certificate of Vending / Town Vending Committee ID',
-        'Active Savings Bank Account passbook',
+        'Certificate of Vending (CoV) / ULB Letter of Recommendation',
+        'Active Savings Bank Account & UPI QR',
       ],
+      officialUrl: 'https://pmsvanidhi.mohua.gov.in/',
       officialNote:
-        'Demonstration Info Only: Registering on VendorConnect does NOT automatically submit a loan application or guarantee government scheme eligibility.',
+        'Reference Info Only: Apply directly on the official PM SVANidhi portal or via participating banks/CSCs. VendorConnect does not submit loan applications.',
     },
     {
       id: 'SCH-02',
-      title: 'Street Vendors (Protection of Livelihood) Registry Act Overview',
-      titleKn: 'ಬೀದಿ ವ್ಯಾಪಾರಿಗಳ ಜೀವನೋಪಾಯ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ ಮಾಹಿತಿ',
-      badge: 'Municipal Guidelines',
-      summary:
-        'Framework ensuring surveyed vendors receive designated vending zones, protection against arbitrary eviction, and representation on Town Vending Committees (TVC).',
-      summaryKn:
-        'ಸಮೀಕ್ಷೆ ಮಾಡಲ್ಪಟ್ಟ ವ್ಯಾಪಾರಿಗಳಿಗೆ ನಿಗದಿತ ವ್ಯಾಪಾರ ವಲಯಗಳು, ಅನಾವಶ್ಯಕ ತೆರವುಗಳಿಂದ ರಕ್ಷಣೆ ಮತ್ತು ಪಟ್ಟಣ ವ್ಯಾಪಾರ ಸಮಿತಿಯಲ್ಲಿ ಪ್ರಾತಿನಿಧ್ಯವನ್ನು ಖಚಿತಪಡಿಸುವ ಮಾರ್ಗಸೂಚಿ.',
-      eligibilityInfo:
-        'Applies to stationary, mobile, and weekly market street vendors surveyed by municipal authorities.',
-      documentsRequired: [
-        'Recent passport-size photograph',
-        'Proof of residence / identity',
-        'Proof of vending locality or survey receipt',
+      title: 'SVANidhi se Samriddhi & Social Security Linkages',
+      titleKn: 'ಸ್ವನಿಧಿ ಸೇ ಸಮೃದ್ಧಿ ಮತ್ತು ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಯೋಜನೆಗಳು',
+      badge: 'Social Security',
+      lastUpdated: 'Updated 2026',
+      highlights: [
+        'Ayushman Bharat PM-JAY Health Cover',
+        'PMJJBY & PMSBY Insurance',
+        'PM-SYM Pension & NFSA Ration Linkage',
       ],
+      summary:
+        'Socio-economic profiling initiative linking PM SVANidhi vendor families to 8+ central welfare safety nets: Pradhan Mantri Jeevan Jyoti Bima Yojana (life cover), Pradhan Mantri Suraksha Bima Yojana (accident cover), Ayushman Bharat PM-JAY (health coverage), One Nation One Ration Card (NFSA), PM Shram Yogi Maandhan (pension), and Janani Suraksha / PMMVY.',
+      summaryKn:
+        'ಪಿಎಂ ಸ್ವನಿಧಿ ವ್ಯಾಪಾರಿ ಕುಟುಂಬಗಳನ್ನು ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಆರೋಗ್ಯ ವಿಮೆ, ಪ್ರಧಾನ ಮಂತ್ರಿ ಜೀವನ ಜ್ಯೋತಿ ಮತ್ತು ಸುರಕ್ಷಾ ವಿಮಾ ಯೋಜನೆ, ಪಿಂಚಣಿ ಮತ್ತು ಪಡಿತರ ಸೌಲಭ್ಯಗಳೊಂದಿಗೆ ಜೋಡಿಸುವ ಸಮಗ್ರ ಕಲ್ಯಾಣ ಅಭಿಯಾನ.',
+      eligibilityInfo:
+        'Covers PM SVANidhi beneficiaries and their family members profiled through Urban Local Body camps and Common Service Centres (CSCs).',
+      documentsRequired: [
+        'PM SVANidhi Application / CoV Reference',
+        'Aadhaar & Ration Card / Family ID',
+        'Bank Account details for DBT / Insurance auto-debit',
+      ],
+      officialUrl: 'https://pmsvanidhi.mohua.gov.in/',
       officialNote:
-        'Sample guidance compiled for educational community demonstration.',
+        'Contact your Municipal Urban Vending Cell (DAY-NULM) or nearest CSC for socio-economic profiling camps.',
     },
     {
       id: 'SCH-03',
-      title: 'Digital Onboarding & UPI Cashback Incentive Program (Sample)',
-      titleKn: 'ಡಿಜಿಟಲ್ ಪಾವತಿ ಮತ್ತು ಯುಪಿಐ ಪ್ರೋತ್ಸಾಹಕ ಯೋಜನೆ (ಮಾದರಿ)',
-      badge: 'Digital Empowerment',
-      summary:
-        'Encourages street vendors to adopt QR-based digital payments by building verifiable transaction history and qualifying for small monthly cashback incentives.',
-      summaryKn:
-        'ಕ್ಯೂಆರ್ ಕೋಡ್ ಆಧಾರಿತ ಡಿಜಿಟಲ್ ಪಾವತಿಗಳನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳಲು ವ್ಯಾಪಾರಿಗಳನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವ ಮತ್ತು ಮಾಸಿಕ ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಪ್ರಯೋಜನಗಳನ್ನು ವಿವರಿಸುವ ಮಾದರಿ ಯೋಜನೆ.',
-      eligibilityInfo:
-        'Open to registered vendors using verified merchant UPI handles through participating banks.',
-      documentsRequired: [
-        'Bank-linked mobile number',
-        'PAN or Aadhaar KYC with bank',
-        'Vendor Registration Reference',
+      title: 'PM Vishwakarma (Artisans, Cobblers, Tailors & Craft Vendors)',
+      titleKn: 'ಪಿಎಂ ವಿಶ್ವಕರ್ಮ ಯೋಜನೆ (ಕುಶಲಕರ್ಮಿಗಳು, ಚಮ್ಮಾರರು, ದರ್ಜಿಗಳು)',
+      badge: 'Artisans & Micro-Enterprises',
+      lastUpdated: 'Updated 2026',
+      highlights: [
+        '₹15,000 Toolkit E-Voucher Grant',
+        '₹500/day Skill Training Stipend',
+        'Loans up to ₹3 Lakh at 5% Interest',
       ],
+      summary:
+        'Central welfare scheme supporting traditional artisans and service vendors—including cobblers, tailors, basket/mat weavers, pottery artisans, and garland makers—with formal PM Vishwakarma ID & Certificate, ₹500/day training stipend, up to ₹15,000 toolkit e-voucher, and collateral-free enterprise credit (₹1 lakh 1st tranche + ₹2 lakh 2nd tranche at 5% capped interest).',
+      summaryKn:
+        'ಚಮ್ಮಾರರು, ದರ್ಜಿಗಳು, ಕುಂಬಾರರು, ಬುಟ್ಟಿ ಹೆಣೆಯುವವರು ಮತ್ತು ಹೂವಿನ ಮಾಲೆ ತಯಾರಕರಿಗೆ ಪಿಎಂ ವಿಶ್ವಕರ್ಮ ಗುರುತಿನ ಚೀಟಿ, ದಿನಕ್ಕೆ ₹500 ತರಬೇತಿ ಭತ್ಯೆ, ₹15,000 ವರೆಗಿನ ಉಪಕರಣ ಸಹಾಯಧನ ಮತ್ತು 5% ಬಡ್ಡಿದರದಲ್ಲಿ ₹3 ಲಕ್ಷದವರೆಗೆ ಸಾಲ ಸೌಲಭ್ಯ.',
+      eligibilityInfo:
+        'Open to self-employed artisans across 18 traditional trades verified via Gram Panchayat / Urban Local Body (ULB) and District Implementation Committee.',
+      documentsRequired: [
+        'Aadhaar Card & Mobile Number',
+        'Bank Account Passbook',
+        'Ration Card / Family Member Aadhaar',
+      ],
+      officialUrl: 'https://pmvishwakarma.gov.in/',
       officialNote:
-        'Verify active bank/government circulars before applying on official portals.',
+        'Register free of cost at authorized Common Service Centres (CSCs) on the PM Vishwakarma portal.',
     },
     {
       id: 'SCH-04',
-      title: 'Swachh Vending Cart & Food Safety Certification Drive',
-      titleKn: 'ಸ್ವಚ್ಛ ವ್ಯಾಪಾರ ಬಂಡಿ ಮತ್ತು ಆಹಾರ ಸುರಕ್ಷತಾ ಪ್ರಮಾಣಪತ್ರ ಅಭಿಯಾನ',
-      badge: 'Health & Hygiene',
-      summary:
-        'Municipal awareness initiative guiding street food vendors on basic FSSAI registration, covered food containers, clean water storage, and segregated waste bins.',
-      summaryKn:
-        'ಬೀದಿ ಆಹಾರ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಮೂಲಭೂತ ಎಫ್‌ಎಸ್‌ಎಸ್‌ಎಐ ನೋಂದಣಿ, ಮುಚ್ಚಿದ ಆಹಾರ ಪಾತ್ರೆಗಳು, ಶುದ್ಧ ನೀರು ಮತ್ತು ತ್ಯಾಜ್ಯ ವಿಂಗಡಣೆ ಕುರಿತು ಮಹಾನಗರ ಪಾಲಿಕೆಯ ಜಾಗೃತಿ ಅಭಿಯಾನ.',
-      eligibilityInfo:
-        'Recommended for all food, beverage, juice, and fresh-cut fruit vendors operating in urban zones.',
-      documentsRequired: [
-        'Identity Proof',
-        'Stall photograph showing waste bin & clean setup',
-        'Basic Food Safety training attendance',
+      title: 'Digital Onboarding & UPI Cashback Incentive (up to ₹1,600)',
+      titleKn: 'ಡಿಜಿಟಲ್ ಪಾವತಿ ಮತ್ತು ಯುಪಿಐ ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಪ್ರೋತ್ಸಾಹಕ (₹1,600 ವರೆಗೆ)',
+      badge: 'Digital Empowerment',
+      lastUpdated: 'Updated 2026',
+      highlights: [
+        'Up to ₹1,600 Total Cashback',
+        'Retail + Wholesale UPI Incentives',
+        'Builds Formal Credit Score',
       ],
+      summary:
+        'Under the restructured PM SVANidhi digital adoption drive, vendors using verified merchant UPI QR codes for retail customer sales and wholesale stock purchases can earn up to ₹1,600 in cashback incentives while building verifiable digital transaction history for higher credit tranches and RuPay credit cards.',
+      summaryKn:
+        'ಪರಿಷ್ಕೃತ ಪಿಎಂ ಸ್ವನಿಧಿ ಡಿಜಿಟಲ್ ಅಭಿಯಾನದಡಿ ಯುಪಿಐ ಕ್ಯೂಆರ್ ಮೂಲಕ ವ್ಯಾಪಾರ ಮಾಡುವ ಬೀದಿ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಚಿಲ್ಲರೆ ಮತ್ತು ಸಗಟು ಪಾವತಿಗಳ ಮೇಲೆ ₹1,600 ವರೆಗೆ ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಹಾಗೂ ಉತ್ತಮ ಕ್ರೆಡಿಟ್ ಇತಿಹಾಸ ನಿರ್ಮಾಣ ಸೌಲಭ್ಯ.',
+      eligibilityInfo:
+        'Available to verified street vendors onboarding onto approved UPI QR payment aggregators and participating banks.',
+      documentsRequired: [
+        'Bank-linked mobile number',
+        'PAN or Aadhaar KYC with bank',
+        'Merchant UPI QR Handle & CoV / SVANidhi ID',
+      ],
+      officialUrl: 'https://pmsvanidhi.mohua.gov.in/',
       officialNote:
-        'Information provided for demonstration of municipal support portals.',
+        'Ensure your merchant UPI handle is linked to the same bank account registered on the official portal.',
+    },
+    {
+      id: 'SCH-05',
+      title: 'Street Vendors Act & DAY-NULM Vending Zone Rights',
+      titleKn: 'ಬೀದಿ ವ್ಯಾಪಾರಿಗಳ ಕಾಯ್ದೆ ಮತ್ತು DAY-NULM ವ್ಯಾಪಾರ ವಲಯ ಹಕ್ಕುಗಳು',
+      badge: 'Municipal Guidelines',
+      lastUpdated: 'Updated 2026',
+      highlights: [
+        'Certificate of Vending (CoV)',
+        'Town Vending Committee (TVC)',
+        'Designated Civic Vending Zones',
+      ],
+      summary:
+        'Implemented through Urban Local Bodies (such as BBMP in Bengaluru and city corporations across Karnataka) under DAY-NULM, guaranteeing Town Vending Committee surveys, formal Certificates of Vending (CoV), demarcated pedestrian vending bays, and legal protection against arbitrary eviction.',
+      summaryKn:
+        'ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಗಳು (ಬಿಬಿಎಂಪಿ ಮತ್ತು ನಗರ ಪಾಲಿಕೆಗಳು) ಮತ್ತು DAY-NULM ಮೂಲಕ ಜಾರಿಗೊಳಿಸಲಾದ ಕಾಯ್ದೆ: ವ್ಯಾಪಾರಿಗಳ ಸಮೀಕ್ಷೆ, ವ್ಯಾಪಾರ ಪ್ರಮಾಣಪತ್ರ (CoV), ನಿಗದಿತ ವ್ಯಾಪಾರ ವಲಯಗಳು ಮತ್ತು ಅನಾವಶ್ಯಕ ತೆರವಿನಿಂದ ರಕ್ಷಣೆ.',
+      eligibilityInfo:
+        'Applies to stationary, mobile, and weekly market street vendors surveyed by municipal Town Vending Committees.',
+      documentsRequired: [
+        'Recent passport-size photograph',
+        'Proof of identity & residence',
+        'Ward vending survey receipt / locality proof',
+      ],
+      officialUrl: 'https://nulm.gov.in/',
+      officialNote:
+        'Municipal reference guide. Contact your Ward Office / Town Vending Committee for official CoV issuance.',
+    },
+    {
+      id: 'SCH-06',
+      title: 'FSSAI FoSCoS Street Food Registration & Eat Right Street Hub',
+      titleKn: 'FSSAI ಬೀದಿ ಆಹಾರ ನೋಂದಣಿ ಮತ್ತು ಸ್ವಚ್ಛ ಆಹಾರ ಮಾರ್ಗಸೂಚಿ',
+      badge: 'Health & Hygiene',
+      lastUpdated: 'Updated 2026',
+      highlights: [
+        'Basic FSSAI Registration (₹100/yr)',
+        'FoSTaC Hygiene Training',
+        'Clean Street Food Hub Standards',
+      ],
+      summary:
+        'Food safety and hygiene compliance initiative for street food carts, tea/coffee stalls, and fresh-cut fruit vendors—guiding Basic FSSAI Registration via FoSCoS, FoSTaC street food hygiene certification, potable water storage, food-grade containers, and wet/dry waste segregation.',
+      summaryKn:
+        'ಬೀದಿ ಆಹಾರ ಬಂಡಿಗಳು, ಕಾಫಿ/ಟೀ ಮತ್ತು ಹಣ್ಣು ವ್ಯಾಪಾರಿಗಳಿಗೆ FoSCoS ಮೂಲಕ ಮೂಲಭೂತ FSSAI ನೋಂದಣಿ, ಆಹಾರ ಸುರಕ್ಷತಾ ತರಬೇತಿ, ಶುದ್ಧ ನೀರು ಮತ್ತು ತ್ಯಾಜ್ಯ ವಿಂಗಡಣೆ ಮಾರ್ಗದರ್ಶಿ.',
+      eligibilityInfo:
+        'Mandatory basic registration for small food businesses and street food vendors with annual turnover up to ₹12 lakh.',
+      documentsRequired: [
+        'Aadhaar / Photo Identity Proof',
+        'Passport-size photograph & stall photo',
+        'Vending location address proof',
+      ],
+      officialUrl: 'https://foscos.fssai.gov.in/',
+      officialNote:
+        'Apply directly on the official FSSAI FoSCoS portal or attend municipal Food Safety training camps.',
     },
   ];
 

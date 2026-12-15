@@ -24,6 +24,7 @@ import {
   getOsmPlaceUrl,
   hasValidCoords,
   haversineKm,
+  makeFallbackVendorPhoto,
   parseOperatingStatus,
 } from '../utils/geo';
 
@@ -547,9 +548,13 @@ export default function LocationMap({
               </div>
 
               <img
-                src={current.photoUrl}
+                src={current.photoUrl || makeFallbackVendorPhoto(current.businessName, current.category)}
                 alt={current.businessName}
                 className="w-full h-32 object-cover rounded-xl border border-[#E6DCC7]"
+                onError={(e) => {
+                  e.currentTarget.onerror = null;
+                  e.currentTarget.src = makeFallbackVendorPhoto(current.businessName, current.category);
+                }}
               />
 
               <p className="text-xs text-slate-600 leading-relaxed line-clamp-3">

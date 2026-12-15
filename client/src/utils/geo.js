@@ -217,3 +217,26 @@ export function parseOperatingStatus(operatingHours, now = new Date()) {
 
   return { isOpen: false, label: 'Closed Now' };
 }
+
+export function makeFallbackVendorPhoto(name = 'VendorConnect', category = 'Verified Stall') {
+  const esc = (s) =>
+    String(s ?? '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+  const initials =
+    String(name || 'VC')
+      .split(/\s+/)
+      .slice(0, 2)
+      .map((p) => p[0]?.toUpperCase() || '')
+      .join('') || 'VC';
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0F3D2E"/><stop offset="100%" stop-color="#22684F"/></linearGradient></defs>
+    <rect width="640" height="420" fill="url(#g)"/>
+    <circle cx="320" cy="172" r="56" fill="#FAF8F2"/>
+    <text x="320" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#0F3D2E">${esc(initials)}</text>
+    <rect x="150" y="254" width="340" height="36" rx="18" fill="rgba(255,255,255,0.92)"/>
+    <text x="320" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#0F3D2E">${esc(category)}</text>
+  </svg>`;
+  return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
+}

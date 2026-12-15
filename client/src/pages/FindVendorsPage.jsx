@@ -27,6 +27,7 @@ export default function FindVendorsPage() {
 
   const [allVendors, setAllVendors] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState('');
 
   const [search, setSearch] = useState(searchParams.get('search') || '');
   const [category, setCategory] = useState(searchParams.get('category') || 'All');
@@ -42,11 +43,13 @@ export default function FindVendorsPage() {
 
   const fetchVendors = async () => {
     setLoading(true);
+    setLoadError('');
     try {
       const res = await api.getPublicVendors();
       setAllVendors(res.vendors || []);
-    } catch {
+    } catch (err) {
       setAllVendors([]);
+      setLoadError(err.message || 'Unable to reach the VendorConnect backend server.');
     } finally {
       setLoading(false);
     }
@@ -354,15 +357,40 @@ export default function FindVendorsPage() {
           <div className="py-16 flex justify-center">
             <div className="w-8 h-8 border-4 border-[#0F3D2E] border-t-transparent rounded-full animate-spin" />
           </div>
-        ) : filteredVendors.length === 0 ? (
-          <div className="vc-card p-12 text-center">
-            <p className="text-base font-bold text-[#0F3D2E] mb-2">{t.directory.noResults}</p>
+        ) : loadError ? (
+          <div className="vc-card p-10 text-center space-y-3">
+            <p className="text-base font-bold text-[#991B1B]">Unable to load vendors right now</p>
+            <p className="text-xs text-slate-600">{loadError}</p>
             <button
-              onClick={resetFilters}
+              onClick={fetchVendors}
               className="mt-2 inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold vc-btn-primary"
             >
-              Reset Search Filters
+              Retry Connection
             </button>
+          </div>
+        ) : filteredVendors.length === 0 ? (
+          <div className="space-y-6">
+            <div className="vc-card p-10 text-center">
+              <p className="text-base font-bold text-[#0F3D2E] mb-2">{t.directory.noResults}</p>
+              <button
+                onClick={resetFilters}
+                className="mt-2 inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold vc-btn-primary"
+              >
+                Reset Search Filters
+              </button>
+            </div>
+            {(viewMode === 'map' || viewMode === 'split') && (
+              <LocationMap
+                vendors={[]}
+                userLocation={userLocation}
+                onUserLocationChange={(loc) => {
+                  setUserLocation(loc);
+                  setSortBy('nearest');
+                }}
+                radiusKm={radiusKm === 'all' ? null : Number(radiusKm)}
+                heightClass="h-[420px]"
+              />
+            )}
           </div>
         ) : viewMode === 'map' ? (
           <LocationMap

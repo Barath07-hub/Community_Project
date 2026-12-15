@@ -107,3 +107,10 @@ alter table public.announcements enable row level security;
 alter table public.support_tickets enable row level security;
 alter table public.notifications enable row level security;
 alter table public.reviews enable row level security;
+
+-- Grant backend service_role explicit table access (required for Data API / sb_secret_ keys)
+grant usage on schema public to service_role;
+grant all privileges on all tables in schema public to service_role;
+grant all privileges on all sequences in schema public to service_role;
+alter default privileges in schema public grant all privileges on tables to service_role;
+

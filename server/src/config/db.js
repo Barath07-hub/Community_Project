@@ -375,11 +375,12 @@ async function seedSupabaseIfEmpty() {
 }
 
 export async function initDatabase() {
-  const sbUrl = process.env.SUPABASE_URL?.trim();
+  const rawSbUrl = process.env.SUPABASE_URL?.trim();
   const sbKey = process.env.SUPABASE_SERVICE_ROLE_KEY?.trim();
 
-  if (sbUrl && sbKey) {
+  if (rawSbUrl && sbKey) {
     try {
+      const sbUrl = new URL(rawSbUrl).origin;
       supabase = createClient(sbUrl, sbKey, {
         auth: { persistSession: false, autoRefreshToken: false },
       });

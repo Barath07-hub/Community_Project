@@ -53,6 +53,8 @@ app.get('/api/schemes', async (req, res) => {
   res.json({
     disclaimer:
       'Demonstration Information Only: The schemes and guidelines listed here are sample educational summaries. Registering on VendorConnect does not automatically verify government eligibility or submit an official government application.',
+    disclaimerKn:
+      'ಪ್ರದರ್ಶನ ಮಾಹಿತಿಗಾಗಿ ಮಾತ್ರ: ಇಲ್ಲಿ ಪಟ್ಟಿ ಮಾಡಲಾದ ಯೋಜನೆಗಳು ಮತ್ತು ಮಾರ್ಗಸೂಚಿಗಳು ಮಾದರಿ ಶೈಕ್ಷಣಿಕ ಸಾರಾಂಶಗಳಾಗಿವೆ. ವೆಂಡರ್‌ಕನೆಕ್ಟ್‌ನಲ್ಲಿ ನೋಂದಾಯಿಸುವುದರಿಂದ ಸರ್ಕಾರಿ ಅರ್ಹತೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪರಿಶೀಲಿಸಲ್ಪಡುವುದಿಲ್ಲ ಅಥವಾ ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಲ್ಪಡುವುದಿಲ್ಲ.',
     schemes,
   });
 });

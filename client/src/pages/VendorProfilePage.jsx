@@ -18,6 +18,8 @@ import {
   Check,
 } from 'lucide-react';
 import { api } from '../services/api';
+import { useLanguage } from '../context/LanguageContext';
+import { translateCategory } from '../i18n/translations';
 import { useToast } from '../context/ToastContext';
 import LocationMap from '../components/LocationMap';
 import {
@@ -31,6 +33,7 @@ import {
 
 export default function VendorProfilePage() {
   const { vendorId } = useParams();
+  const { lang, t } = useLanguage();
   const { addToast } = useToast();
 
   const [vendor, setVendor] = useState(null);
@@ -148,6 +151,12 @@ export default function VendorProfilePage() {
   }
 
   const openInfo = parseOperatingStatus(vendor.operatingHours);
+  const openLabel =
+    openInfo.isOpen === true
+      ? t.directory.openNow
+      : openInfo.isOpen === false
+      ? t.directory.closedNow
+      : openInfo.label;
   const distanceKm =
     userLocation && hasValidCoords(vendor.coordinates)
       ? haversineKm(
@@ -208,10 +217,10 @@ export default function VendorProfilePage() {
               <div className="flex flex-wrap items-center gap-2 mb-3">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-[#E7F5EE] text-[#0F5132] border border-[#B7DFCB]">
                   <BadgeCheck className="w-4 h-4" />
-                  Municipal Verified Vendor
+                  {t.directory.verifiedBadge}
                 </span>
                 <span className="px-3 py-1 rounded-full text-xs font-semibold bg-[#FAF7F0] border border-[#E6DCC7] text-[#0F3D2E]">
-                  {vendor.category}
+                  {translateCategory(vendor.category, lang)}
                 </span>
                 {openInfo.isOpen !== null && (
                   <span
@@ -221,7 +230,7 @@ export default function VendorProfilePage() {
                         : 'bg-[#FEECEB] text-[#991B1B]'
                     }`}
                   >
-                    {openInfo.label}
+                    {openLabel}
                   </span>
                 )}
                 {vendor.reviewCount > 0 && (
@@ -238,7 +247,7 @@ export default function VendorProfilePage() {
               </h1>
               <p className="text-sm font-semibold text-[#52695F] mt-1 flex items-center gap-2">
                 <User className="w-4 h-4" />
-                Proprietor: {vendor.fullName} •{' '}
+                {t.directory.proprietor}: {vendor.fullName} •{' '}
                 <span className="font-mono text-xs bg-[#F3EDE0] px-2 py-0.5 rounded">
                   {vendor.vendorId}
                 </span>

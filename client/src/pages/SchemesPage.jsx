@@ -14,11 +14,13 @@ import {
 } from 'lucide-react';
 import { api } from '../services/api';
 import { useLanguage } from '../context/LanguageContext';
+import { translateSchemeBadge } from '../i18n/translations';
 
 export default function SchemesPage() {
   const { lang, t } = useLanguage();
   const [schemes, setSchemes] = useState([]);
   const [disclaimer, setDisclaimer] = useState('');
+  const [disclaimerKn, setDisclaimerKn] = useState('');
   const [announcements, setAnnouncements] = useState([]);
   const [selectedBadge, setSelectedBadge] = useState('All');
   const [query, setQuery] = useState('');
@@ -29,6 +31,7 @@ export default function SchemesPage() {
       .then((res) => {
         setSchemes(res.schemes || []);
         setDisclaimer(res.disclaimer || '');
+        setDisclaimerKn(res.disclaimerKn || '');
       })
       .catch(() => {});
     api
@@ -79,7 +82,7 @@ export default function SchemesPage() {
           <AlertTriangle className="w-6 h-6 shrink-0 mt-0.5 text-[#B47B1B]" />
           <div className="text-sm leading-relaxed">
             <strong className="block font-bold mb-0.5">{t.schemesPage.noticeTitle}</strong>
-            {disclaimer ||
+            {(lang === 'kn' && disclaimerKn ? disclaimerKn : disclaimer) ||
               'Reference Information Only: Registering on VendorConnect does not determine government eligibility or submit an application to any government department. Use the Official Portal links below to apply.'}
           </div>
         </div>
@@ -98,7 +101,7 @@ export default function SchemesPage() {
                     : 'bg-[#FAF7F0] text-[#0F3D2E] border-[#E6DCC7] hover:bg-white'
                 }`}
               >
-                {b === 'All' && lang === 'kn' ? 'ಎಲ್ಲಾ' : b}
+                {b === 'All' ? (lang === 'kn' ? 'ಎಲ್ಲಾ' : 'All') : translateSchemeBadge(b, lang)}
               </button>
             ))}
           </div>
@@ -117,17 +120,26 @@ export default function SchemesPage() {
 
         {/* Schemes Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {filteredSchemes.map((s) => (
+          {filteredSchemes.map((s) => {
+            const highlights =
+              lang === 'kn' && Array.isArray(s.highlightsKn) && s.highlightsKn.length > 0
+                ? s.highlightsKn
+                : s.highlights || [];
+            const docs =
+              lang === 'kn' && Array.isArray(s.documentsRequiredKn) && s.documentsRequiredKn.length > 0
+                ? s.documentsRequiredKn
+                : s.documentsRequired || [];
+            return (
             <div key={s.id} className="vc-card p-6 flex flex-col justify-between">
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                   <div className="flex items-center gap-2">
                     <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#E7F5EE] text-[#0F5132]">
-                      {s.badge}
+                      {translateSchemeBadge(s.badge, lang)}
                     </span>
                     {s.lastUpdated && (
                       <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-[#F3EDE0] text-[#0F3D2E]">
-                        {s.lastUpdated}
+                        {lang === 'kn' && s.lastUpdatedKn ? s.lastUpdatedKn : s.lastUpdated}
                       </span>
                     )}
                   </div>
@@ -141,9 +153,9 @@ export default function SchemesPage() {
                   {lang === 'kn' && s.summaryKn ? s.summaryKn : s.summary}
                 </p>
 
-                {Array.isArray(s.highlights) && s.highlights.length > 0 && (
+                {highlights.length > 0 && (
                   <div className="mt-3.5 flex flex-wrap gap-1.5">
-                    {s.highlights.map((h) => (
+                    {highlights.map((h) => (
                       <span
                         key={h}
                         className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#0F3D2E]/5 border border-[#E6DCC7] text-[11px] font-bold text-[#0F3D2E]"
@@ -158,12 +170,14 @@ export default function SchemesPage() {
                 <div className="mt-4 p-3.5 rounded-xl bg-[#FAF7F0] border border-[#E6DCC7] text-xs space-y-2">
                   <p>
                     <strong className="text-[#0F3D2E]">{t.schemesPage.eligibilityLabel}</strong>{' '}
-                    <span className="text-slate-600">{s.eligibilityInfo}</span>
+                    <span className="text-slate-600">
+                      {lang === 'kn' && s.eligibilityInfoKn ? s.eligibilityInfoKn : s.eligibilityInfo}
+                    </span>
                   </p>
                   <div>
                     <strong className="text-[#0F3D2E] block mb-1">{t.schemesPage.docsLabel}</strong>
                     <ul className="space-y-1">
-                      {(s.documentsRequired || []).map((doc) => (
+                      {docs.map((doc) => (
                         <li key={doc} className="flex items-center gap-1.5 text-slate-700">
                           <CheckCircle2 className="w-3.5 h-3.5 text-[#14533C] shrink-0" />
                           <span>{doc}</span>
@@ -175,7 +189,9 @@ export default function SchemesPage() {
               </div>
 
               <div className="mt-4 pt-3 border-t border-[#F3EDE0] flex flex-wrap items-center justify-between gap-3">
-                <p className="text-[11px] font-semibold text-[#854D0E] flex-1">{s.officialNote}</p>
+                <p className="text-[11px] font-semibold text-[#854D0E] flex-1">
+                  {lang === 'kn' && s.officialNoteKn ? s.officialNoteKn : s.officialNote}
+                </p>
                 {s.officialUrl && (
                   <a
                     href={s.officialUrl}
@@ -189,7 +205,8 @@ export default function SchemesPage() {
                 )}
               </div>
             </div>
-          ))}
+            );
+          })}
         </div>
 
         {/* Registration Procedure & Municipal Guidelines */}

@@ -27,6 +27,8 @@ import {
   makeFallbackVendorPhoto,
   parseOperatingStatus,
 } from '../utils/geo';
+import { useLanguage } from '../context/LanguageContext';
+import { translateCategory } from '../i18n/translations';
 
 const TILE_LAYERS = {
   streets: {
@@ -100,11 +102,14 @@ export default function LocationMap({
   onUserLocationChange = null,
   radiusKm = null,
   showStatusColors = false,
-  actionLabel = 'Open Full Profile',
+  actionLabel = null,
   onVendorAction = null,
-  title = 'Interactive Municipal Vending Zone Map',
+  title = null,
   heightClass = 'h-[400px] sm:h-[470px]',
 }) {
+  const { lang, t } = useLanguage();
+  const displayTitle = title || t.map.title;
+  const displayActionLabel = actionLabel || t.map.openProfile;
   const mapContainerRef = useRef(null);
   const mapInstanceRef = useRef(null);
   const tileLayerRef = useRef(null);
@@ -384,6 +389,13 @@ export default function LocationMap({
   };
 
   const openStatus = current ? parseOperatingStatus(current.operatingHours) : null;
+  const openStatusLabel = openStatus
+    ? openStatus.isOpen === true
+      ? t.directory.openNow
+      : openStatus.isOpen === false
+      ? t.directory.closedNow
+      : openStatus.label
+    : '';
 
   return (
     <div
@@ -395,9 +407,9 @@ export default function LocationMap({
       <div className="px-4 sm:px-5 py-3 bg-[#0F3D2E] text-white flex flex-wrap items-center justify-between gap-2.5">
         <div className="flex items-center gap-2">
           <Navigation className="w-4 h-4 text-[#A7F3D0]" />
-          <h3 className="text-sm font-bold">{title}</h3>
+          <h3 className="text-sm font-bold">{displayTitle}</h3>
           <span className="hidden sm:inline-block px-2 py-0.5 rounded-full bg-white/15 text-[11px] font-semibold text-[#D9F99D]">
-            {vendors.length} {vendors.length === 1 ? 'stall' : 'stalls'} plotted
+            {vendors.length} {vendors.length === 1 ? t.map.stallSingle : t.map.stallsPlural}
           </span>
         </div>
 
@@ -410,7 +422,7 @@ export default function LocationMap({
             title="Center map on your GPS location and calculate distances"
           >
             <LocateFixed className="w-3.5 h-3.5 text-[#A7F3D0]" />
-            <span>{locating ? 'Locating...' : effectiveUserLoc ? 'Update GPS' : 'Near Me'}</span>
+            <span>{locating ? t.map.locating : effectiveUserLoc ? t.map.updateGps : t.map.nearMe}</span>
           </button>
 
           {vendors.length > 1 && (
@@ -421,7 +433,7 @@ export default function LocationMap({
               title="Fit all stalls in view"
             >
               <Crosshair className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">Fit All</span>
+              <span className="hidden sm:inline">{t.map.fitAll}</span>
             </button>
           )}
 
@@ -436,7 +448,7 @@ export default function LocationMap({
                   tileMode === key ? 'bg-white text-[#0F3D2E]' : 'text-[#D5E5DD] hover:text-white'
                 }`}
               >
-                {cfg.label}
+                {key === 'streets' ? t.map.streets : key === 'satellite' ? t.map.satellite : cfg.label}
               </button>
             ))}
           </div>
@@ -513,7 +525,7 @@ export default function LocationMap({
 
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="inline-block px-2.5 py-1 rounded-md text-xs font-semibold bg-[#F3EDE0] text-[#0F3D2E]">
-                  {current.category}
+                  {translateCategory(current.category, lang)}
                 </span>
                 {openStatus && (
                   <span
@@ -525,7 +537,7 @@ export default function LocationMap({
                         : 'bg-[#F3EDE0] text-[#0F3D2E]'
                     }`}
                   >
-                    {openStatus.label}
+                    {openStatusLabel}
                   </span>
                 )}
               </div>
@@ -568,7 +580,7 @@ export default function LocationMap({
                     {current.address}, {current.locality}, {current.city}
                     {currentDistanceKm != null && (
                       <strong className="ml-1.5 text-blue-700">
-                        ({formatDistance(currentDistanceKm)} away)
+                        ({formatDistance(currentDistanceKm)} {t.map.away})
                       </strong>
                     )}
                   </span>
@@ -595,11 +607,11 @@ export default function LocationMap({
                     >
                       {copiedCoords ? (
                         <>
-                          <Check className="w-3 h-3 text-[#0F5132]" /> Copied
+                          <Check className="w-3 h-3 text-[#0F5132]" /> {t.map.copied}
                         </>
                       ) : (
                         <>
-                          <Copy className="w-3 h-3" /> Copy GPS
+                          <Copy className="w-3 h-3" /> {t.map.copyGps}
                         </>
                       )}
                     </button>
@@ -622,7 +634,7 @@ export default function LocationMap({
                     className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold vc-btn-cream"
                   >
                     <Navigation className="w-3.5 h-3.5" />
-                    Directions
+                    {t.map.directions}
                   </a>
                   <a
                     href={getOsmPlaceUrl(current.coordinates.lat, current.coordinates.lng)}
@@ -631,7 +643,7 @@ export default function LocationMap({
                     className="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold vc-btn-cream"
                   >
                     <ExternalLink className="w-3.5 h-3.5" />
-                    OpenStreetMap
+                    {t.map.osm}
                   </a>
                 </div>
               )}
@@ -642,7 +654,7 @@ export default function LocationMap({
                   onClick={() => onVendorAction(current)}
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold vc-btn-primary"
                 >
-                  {actionLabel}
+                  {displayActionLabel}
                   <ArrowRight className="w-4 h-4" />
                 </button>
               ) : (
@@ -650,7 +662,7 @@ export default function LocationMap({
                   to={`/vendors/${current.vendorId}`}
                   className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold vc-btn-primary"
                 >
-                  {actionLabel}
+                  {displayActionLabel}
                   <ArrowRight className="w-4 h-4" />
                 </Link>
               )}

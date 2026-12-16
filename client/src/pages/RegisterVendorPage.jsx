@@ -13,7 +13,7 @@ import { api } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
 import { useToast } from '../context/ToastContext';
-import { VENDOR_CATEGORIES } from '../i18n/translations';
+import { VENDOR_CATEGORIES, translateCategory } from '../i18n/translations';
 import StatusBadge from '../components/StatusBadge';
 import MapLocationPicker from '../components/MapLocationPicker';
 import { DEFAULT_CENTER } from '../utils/geo';
@@ -39,7 +39,7 @@ function makeSampleDemoDocSvg(name) {
 }
 
 export default function RegisterVendorPage() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const { saveSession } = useAuth();
   const { addToast } = useToast();
   const navigate = useNavigate();
@@ -212,7 +212,7 @@ export default function RegisterVendorPage() {
         <div className="mb-8">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F3EDE0] border border-[#E6DCC7] text-xs font-bold text-[#0F3D2E] mb-3">
             <ShieldCheck className="w-4 h-4" />
-            Municipal Street Vendor Onboarding
+            {t.registerForm.badge}
           </span>
           <h1 className="text-3xl font-extrabold text-[#0F3D2E]">{t.registerForm.title}</h1>
           <p className="text-sm sm:text-base text-slate-600 mt-1.5">{t.registerForm.subtitle}</p>
@@ -235,7 +235,7 @@ export default function RegisterVendorPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                  Full Name *
+                  {t.registerForm.fullNameLabel}
                 </label>
                 <input
                   type="text"
@@ -243,14 +243,14 @@ export default function RegisterVendorPage() {
                   required
                   value={form.fullName}
                   onChange={handleChange}
-                  placeholder="e.g., Basavaraj Patil"
+                  placeholder={t.registerForm.fullNamePh}
                   className="vc-input"
                 />
               </div>
 
               <div>
                 <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                  Mobile Number (10-digit) *
+                  {t.registerForm.mobileLabel}
                 </label>
                 <input
                   type="tel"
@@ -258,14 +258,14 @@ export default function RegisterVendorPage() {
                   required
                   value={form.mobile}
                   onChange={handleChange}
-                  placeholder="e.g., 9845012345"
+                  placeholder={t.registerForm.mobilePh}
                   className="vc-input"
                 />
               </div>
 
               <div>
                 <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                  Email Address *
+                  {t.registerForm.emailLabel}
                 </label>
                 <input
                   type="email"
@@ -280,7 +280,7 @@ export default function RegisterVendorPage() {
 
               <div>
                 <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                  Create Dashboard Password *
+                  {t.registerForm.passwordLabel}
                 </label>
                 <input
                   type="password"
@@ -289,7 +289,7 @@ export default function RegisterVendorPage() {
                   minLength={6}
                   value={form.password}
                   onChange={handleChange}
-                  placeholder="Minimum 6 characters"
+                  placeholder={t.registerForm.passwordPh}
                   className="vc-input"
                 />
               </div>
@@ -305,7 +305,7 @@ export default function RegisterVendorPage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                  Business / Shop Name *
+                  {t.registerForm.businessNameLabel}
                 </label>
                 <input
                   type="text"
@@ -313,14 +313,14 @@ export default function RegisterVendorPage() {
                   required
                   value={form.businessName}
                   onChange={handleChange}
-                  placeholder="e.g., Sri Siddhi Fresh Fruits"
+                  placeholder={t.registerForm.businessNamePh}
                   className="vc-input"
                 />
               </div>
 
               <div>
                 <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                  Business Category *
+                  {t.registerForm.categoryLabel}
                 </label>
                 <select
                   name="category"
@@ -330,7 +330,7 @@ export default function RegisterVendorPage() {
                 >
                   {VENDOR_CATEGORIES.map((c) => (
                     <option key={c} value={c}>
-                      {c}
+                      {translateCategory(c, lang)}
                     </option>
                   ))}
                 </select>
@@ -338,7 +338,7 @@ export default function RegisterVendorPage() {
 
               <div className="sm:col-span-2">
                 <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                  Complete Vending Address / Landmark *
+                  {t.registerForm.addressLabel}
                 </label>
                 <input
                   type="text"
@@ -346,27 +346,29 @@ export default function RegisterVendorPage() {
                   required
                   value={form.address}
                   onChange={handleChange}
-                  placeholder="e.g., 11th Cross Corner, Near Bus Shelter"
-                  className="vc-input"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-bold text-[#14231D] mb-1.5">City *</label>
-                <input
-                  type="text"
-                  name="city"
-                  required
-                  value={form.city}
-                  onChange={handleChange}
-                  placeholder="e.g., Bengaluru"
+                  placeholder={t.registerForm.addressPh}
                   className="vc-input"
                 />
               </div>
 
               <div>
                 <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                  Area or Locality *
+                  {t.registerForm.cityLabel}
+                </label>
+                <input
+                  type="text"
+                  name="city"
+                  required
+                  value={form.city}
+                  onChange={handleChange}
+                  placeholder={t.registerForm.cityPh}
+                  className="vc-input"
+                />
+              </div>
+
+              <div>
+                <label className="block text-xs font-bold text-[#14231D] mb-1.5">
+                  {t.registerForm.localityLabel}
                 </label>
                 <input
                   type="text"
@@ -374,14 +376,14 @@ export default function RegisterVendorPage() {
                   required
                   value={form.locality}
                   onChange={handleChange}
-                  placeholder="e.g., Malleshwaram"
+                  placeholder={t.registerForm.localityPh}
                   className="vc-input"
                 />
               </div>
 
               <div className="sm:col-span-2">
                 <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                  Operating Hours *
+                  {t.registerForm.hoursLabel}
                 </label>
                 <input
                   type="text"
@@ -389,14 +391,14 @@ export default function RegisterVendorPage() {
                   required
                   value={form.operatingHours}
                   onChange={handleChange}
-                  placeholder="e.g., 6:30 AM - 1:00 PM, 4:00 PM - 8:30 PM"
+                  placeholder={t.registerForm.hoursPh}
                   className="vc-input"
                 />
               </div>
 
               <div className="sm:col-span-2">
                 <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                  Business Description *
+                  {t.registerForm.descLabel}
                 </label>
                 <textarea
                   name="description"
@@ -404,7 +406,7 @@ export default function RegisterVendorPage() {
                   required
                   value={form.description}
                   onChange={handleChange}
-                  placeholder="Describe the products or services you offer to local customers..."
+                  placeholder={t.registerForm.descPh}
                   className="vc-input"
                 />
               </div>
@@ -437,11 +439,11 @@ export default function RegisterVendorPage() {
               {/* Photo Upload */}
               <div className="p-4 rounded-xl bg-[#FAF7F0] border border-dashed border-[#C7B99D]">
                 <label className="block text-xs font-bold text-[#0F3D2E] mb-2">
-                  Upload Vendor / Stall Photograph (JPG, PNG, WebP)
+                  {t.registerForm.photoLabel}
                 </label>
                 <label className="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-[#D5CAB2] text-xs font-bold text-[#0F3D2E] hover:bg-[#F3EDE0]">
                   <ImagePlus className="w-4 h-4" />
-                  <span>{photoName ? 'Change Photograph' : 'Select Photo'}</span>
+                  <span>{photoName ? t.registerForm.changePhoto : t.registerForm.selectPhoto}</span>
                   <input
                     type="file"
                     accept="image/jpeg,image/png,image/webp"
@@ -459,7 +461,7 @@ export default function RegisterVendorPage() {
                 )}
                 {!photoUrl && (
                   <p className="text-[11px] text-slate-500 mt-2">
-                    Optional: If skipped, a verified registry badge card will be generated automatically.
+                    {t.registerForm.photoHint}
                   </p>
                 )}
               </div>
@@ -468,7 +470,7 @@ export default function RegisterVendorPage() {
               <div className="p-4 rounded-xl bg-[#FAF7F0] border border-dashed border-[#C7B99D] space-y-3">
                 <div>
                   <label className="block text-xs font-bold text-[#0F3D2E] mb-1.5">
-                    Identity / Supporting Document Type *
+                    {t.registerForm.docTypeLabel}
                   </label>
                   <select
                     value={docType}
@@ -485,7 +487,7 @@ export default function RegisterVendorPage() {
                 <div className="flex flex-wrap gap-2">
                   <label className="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white border border-[#D5CAB2] text-xs font-bold text-[#0F3D2E] hover:bg-[#F3EDE0]">
                     <FileUp className="w-4 h-4" />
-                    <span>{docName ? 'Replace Document' : 'Upload ID / Doc *'}</span>
+                    <span>{docName ? t.registerForm.replaceDoc : t.registerForm.uploadDoc}</span>
                     <input
                       type="file"
                       accept="image/jpeg,image/png,image/webp,application/pdf"
@@ -500,7 +502,7 @@ export default function RegisterVendorPage() {
                     className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-[#E7F5EE] text-[#0F5132] text-xs font-bold hover:bg-[#D4EDE0]"
                   >
                     <Sparkles className="w-3.5 h-3.5" />
-                    Attach Demo Doc
+                    {t.registerForm.attachDemoDoc}
                   </button>
                 </div>
 
@@ -508,7 +510,7 @@ export default function RegisterVendorPage() {
                   <p className="text-xs text-[#0F5132] font-bold">Attached: {docName}</p>
                 ) : (
                   <p className="text-[11px] text-slate-500">
-                    Supports JPG, PNG, WebP, or PDF up to 2.5 MB. Protected from public access.
+                    {t.registerForm.docHint}
                   </p>
                 )}
               </div>
@@ -517,9 +519,9 @@ export default function RegisterVendorPage() {
 
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <p className="text-xs text-slate-500">
-              Already registered?{' '}
+              {t.registerForm.alreadyReg}{' '}
               <Link to="/login" className="font-bold text-[#14533C] hover:underline">
-                Sign in to Vendor Dashboard
+                {t.registerForm.signInDash}
               </Link>
             </p>
             <button

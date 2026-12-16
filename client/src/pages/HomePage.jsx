@@ -23,7 +23,7 @@ import {
 import { api } from '../services/api';
 import { useLanguage } from '../context/LanguageContext';
 import VendorCard from '../components/VendorCard';
-import { VENDOR_CATEGORIES } from '../i18n/translations';
+import { VENDOR_CATEGORIES, translateCategory } from '../i18n/translations';
 
 const CATEGORY_ICONS = {
   'Fresh Produce & Vegetables': Sprout,
@@ -298,9 +298,11 @@ export default function HomePage() {
                       <Icon className="w-6 h-6" />
                     </div>
                     <div>
-                      <h3 className="text-sm sm:text-base font-bold text-[#0F3D2E]">{cat}</h3>
+                      <h3 className="text-sm sm:text-base font-bold text-[#0F3D2E]">
+                        {translateCategory(cat, lang)}
+                      </h3>
                       <p className="text-xs text-slate-600 mt-0.5">
-                        {count} {count === 1 ? 'verified stall' : 'verified stalls'}
+                        {count} {count === 1 ? t.categoriesSection.stallSingular : t.categoriesSection.stallPlural}
                       </p>
                     </div>
                   </div>

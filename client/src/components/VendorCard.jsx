@@ -11,6 +11,7 @@ import {
   LocateFixed,
 } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
+import { translateCategory } from '../i18n/translations';
 import {
   formatDistance,
   getDirectionsUrl,
@@ -20,8 +21,14 @@ import {
 } from '../utils/geo';
 
 export default function VendorCard({ vendor, distanceKm = null, onLocateOnMap = null }) {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const openInfo = parseOperatingStatus(vendor.operatingHours);
+  const openLabel =
+    openInfo.isOpen === true
+      ? t.directory.openNow
+      : openInfo.isOpen === false
+      ? t.directory.closedNow
+      : openInfo.label;
 
   return (
     <article className="vc-card vc-card-hover overflow-hidden flex flex-col h-full">
@@ -49,13 +56,13 @@ export default function VendorCard({ vendor, distanceKm = null, onLocateOnMap = 
                   : 'bg-[#FEECEB]/95 text-[#991B1B]'
               }`}
             >
-              {openInfo.label}
+              {openLabel}
             </span>
           )}
         </div>
         <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2">
           <span className="px-2.5 py-1 rounded-md text-[11px] font-semibold bg-[#0B2E23]/85 text-[#FAF7F0] backdrop-blur-sm">
-            {vendor.category}
+            {translateCategory(vendor.category, lang)}
           </span>
           {distanceKm != null && (
             <span className="inline-flex items-center gap-1 px-2 py-1 rounded-md text-[11px] font-bold bg-blue-600/90 text-white backdrop-blur-sm">
@@ -78,7 +85,7 @@ export default function VendorCard({ vendor, distanceKm = null, onLocateOnMap = 
             )}
           </div>
           <p className="text-xs font-medium text-[#52695F] mt-0.5">
-            Proprietor: {vendor.fullName} • <span className="font-mono">{vendor.vendorId}</span>
+            {t.directory.proprietor}: {vendor.fullName} • <span className="font-mono">{vendor.vendorId}</span>
           </p>
         </div>
 

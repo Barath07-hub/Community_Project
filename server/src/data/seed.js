@@ -813,11 +813,18 @@ export function createSeedData() {
       titleKn: 'ಪಿಎಂ ಸ್ವನಿಧಿ ಯೋಜನೆ (2030ರ ಮಾರ್ಚ್ 31ರವರೆಗೆ ವಿಸ್ತರಣೆ)',
       badge: 'Financial Assistance',
       lastUpdated: 'Updated 2026',
+      lastUpdatedKn: '2026 ರಂದು ನವೀಕರಿಸಲಾಗಿದೆ',
       highlights: [
         'Extended till Mar 31, 2030',
         'Tranches: ₹15,000 → ₹25,000 → ₹50,000',
         '7% p.a. Interest Subsidy',
         'UPI-Linked RuPay Credit Card (up to ₹30,000)',
+      ],
+      highlightsKn: [
+        'ಮಾರ್ಚ್ 31, 2030 ರವರೆಗೆ ವಿಸ್ತರಿಸಲಾಗಿದೆ',
+        'ಕಂತುಗಳು: ₹15,000 → ₹25,000 → ₹50,000',
+        'ವಾರ್ಷಿಕ 7% ಬಡ್ಡಿ ಸಹಾಯಧನ',
+        'ಯುಪಿಐ ಲಿಂಕ್ಡ್ ರೂಪೇ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (₹30,000 ವರೆಗೆ)',
       ],
       summary:
         'Restructured central sector micro-credit scheme extended through March 31, 2030 across statutory towns, census towns, and peri-urban areas. Offers enhanced collateral-free working capital loans of up to ₹15,000 (1st tranche, 12 months), ₹25,000 (2nd tranche, 18 months), and ₹50,000 (3rd tranche, 36 months) with 7% annual interest subsidy, plus a UPI-linked RuPay Credit Card (limit up to ₹30,000) after repaying the 2nd tranche.',
@@ -825,14 +832,23 @@ export function createSeedData() {
         'ಮಾರ್ಚ್ 31, 2030ರವರೆಗೆ ವಿಸ್ತರಿಸಲಾದ ಕೇಂದ್ರ ಸರ್ಕಾರದ ಕಿರು ಸಾಲ ಯೋಜನೆ. ಭದ್ರತೆ ರಹಿತ ದುಡಿಯುವ ಬಂಡವಾಳ ಸಾಲವನ್ನು ₹15,000 (ಮೊದಲ ಹಂತ), ₹25,000 (ಎರಡನೇ ಹಂತ) ಮತ್ತು ₹50,000 (ಮೂರನೇ ಹಂತ) ವರೆಗೆ 7% ಬಡ್ಡಿ ಸಹಾಯಧನದೊಂದಿಗೆ ನೀಡಲಾಗುತ್ತದೆ. 2ನೇ ಹಂತ ಮರುಪಾವತಿಯ ನಂತರ ₹30,000 ವರೆಗಿನ ಯುಪಿಐ ರೂಪೇ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ ಸೌಲಭ್ಯವೂ ಲಭ್ಯವಿದೆ.',
       eligibilityInfo:
         'Available via official PM SVANidhi / JanSamarth portals to street vendors holding a Certificate of Vending (CoV), Identity Card, or Letter of Recommendation (LoR) from Urban Local Bodies.',
+      eligibilityInfoKn:
+        'ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಗಳಿಂದ (ULB) ವ್ಯಾಪಾರ ಪ್ರಮಾಣಪತ್ರ (CoV), ಗುರುತಿನ ಚೀಟಿ ಅಥವಾ ಶಿಫಾರಸು ಪತ್ರ (LoR) ಹೊಂದಿರುವ ಬೀದಿ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಅಧಿಕೃತ ಪಿಎಂ ಸ್ವನಿಧಿ / ಜನಸಮರ್ಥ್ ಪೋರ್ಟಲ್‌ಗಳ ಮೂಲಕ ಲಭ್ಯವಿದೆ.',
       documentsRequired: [
         'Aadhaar Card linked with active mobile number',
         'Certificate of Vending (CoV) / ULB Letter of Recommendation',
         'Active Savings Bank Account & UPI QR',
       ],
+      documentsRequiredKn: [
+        'ಸಕ್ರಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಗೆ ಲಿಂಕ್ ಆದ ಆಧಾರ್ ಕಾರ್ಡ್',
+        'ವ್ಯಾಪಾರ ಪ್ರಮಾಣಪತ್ರ (CoV) / ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಯ ಶಿಫಾರಸು ಪತ್ರ',
+        'ಸಕ್ರಿಯ ಉಳಿತಾಯ ಬ್ಯಾಂಕ್ ಖಾತೆ ಮತ್ತು ಯುಪಿಐ ಕ್ಯೂಆರ್',
+      ],
       officialUrl: 'https://pmsvanidhi.mohua.gov.in/',
       officialNote:
         'Reference Info Only: Apply directly on the official PM SVANidhi portal or via participating banks/CSCs. VendorConnect does not submit loan applications.',
+      officialNoteKn:
+        'ಮಾಹಿತಿಗಾಗಿ ಮಾತ್ರ: ಅಧಿಕೃತ ಪಿಎಂ ಸ್ವನಿಧಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅಥವಾ ಭಾಗವಹಿಸುವ ಬ್ಯಾಂಕ್‌ಗಳು/ಸಿಎಸ್‌ಸಿ ಕೇಂದ್ರಗಳ ಮೂಲಕ ನೇರವಾಗಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ. ವೆಂಡರ್‌ಕನೆಕ್ಟ್ ಸಾಲದ ಅರ್ಜಿಗಳನ್ನು ಸಲ್ಲಿಸುವುದಿಲ್ಲ.',
     },
     {
       id: 'SCH-02',
@@ -840,10 +856,16 @@ export function createSeedData() {
       titleKn: 'ಸ್ವನಿಧಿ ಸೇ ಸಮೃದ್ಧಿ ಮತ್ತು ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಯೋಜನೆಗಳು',
       badge: 'Social Security',
       lastUpdated: 'Updated 2026',
+      lastUpdatedKn: '2026 ರಂದು ನವೀಕರಿಸಲಾಗಿದೆ',
       highlights: [
         'Ayushman Bharat PM-JAY Health Cover',
         'PMJJBY & PMSBY Insurance',
         'PM-SYM Pension & NFSA Ration Linkage',
+      ],
+      highlightsKn: [
+        'ಆಯುಷ್ಮಾನ್ ಭಾರತ್ PM-JAY ಆರೋಗ್ಯ ವಿಮೆ',
+        'PMJJBY ಮತ್ತು PMSBY ವಿಮಾ ಸೌಲಭ್ಯ',
+        'PM-SYM ಪಿಂಚಣಿ ಮತ್ತು NFSA ಪಡಿತರ ಜೋಡಣೆ',
       ],
       summary:
         'Socio-economic profiling initiative linking PM SVANidhi vendor families to 8+ central welfare safety nets: Pradhan Mantri Jeevan Jyoti Bima Yojana (life cover), Pradhan Mantri Suraksha Bima Yojana (accident cover), Ayushman Bharat PM-JAY (health coverage), One Nation One Ration Card (NFSA), PM Shram Yogi Maandhan (pension), and Janani Suraksha / PMMVY.',
@@ -851,14 +873,23 @@ export function createSeedData() {
         'ಪಿಎಂ ಸ್ವನಿಧಿ ವ್ಯಾಪಾರಿ ಕುಟುಂಬಗಳನ್ನು ಆಯುಷ್ಮಾನ್ ಭಾರತ್ ಆರೋಗ್ಯ ವಿಮೆ, ಪ್ರಧಾನ ಮಂತ್ರಿ ಜೀವನ ಜ್ಯೋತಿ ಮತ್ತು ಸುರಕ್ಷಾ ವಿಮಾ ಯೋಜನೆ, ಪಿಂಚಣಿ ಮತ್ತು ಪಡಿತರ ಸೌಲಭ್ಯಗಳೊಂದಿಗೆ ಜೋಡಿಸುವ ಸಮಗ್ರ ಕಲ್ಯಾಣ ಅಭಿಯಾನ.',
       eligibilityInfo:
         'Covers PM SVANidhi beneficiaries and their family members profiled through Urban Local Body camps and Common Service Centres (CSCs).',
+      eligibilityInfoKn:
+        'ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಯ ಶಿಬಿರಗಳು ಮತ್ತು ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರಗಳ (CSC) ಮೂಲಕ ಪ್ರೊಫೈಲ್ ಮಾಡಲಾದ ಪಿಎಂ ಸ್ವನಿಧಿ ಫಲಾನುಭವಿಗಳು ಮತ್ತು ಅವರ ಕುಟುಂಬ ಸದಸ್ಯರಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ.',
       documentsRequired: [
         'PM SVANidhi Application / CoV Reference',
         'Aadhaar & Ration Card / Family ID',
         'Bank Account details for DBT / Insurance auto-debit',
       ],
+      documentsRequiredKn: [
+        'ಪಿಎಂ ಸ್ವನಿಧಿ ಅರ್ಜಿ / CoV ಉಲ್ಲೇಖ ಸಂಖ್ಯೆ',
+        'ಆಧಾರ್ ಮತ್ತು ಪಡಿತರ ಚೀಟಿ / ಕುಟುಂಬ ಗುರುತಿನ ಚೀಟಿ',
+        'DBT / ವಿಮಾ ಆಟೋ-ಡೆಬಿಟ್‌ಗಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರಗಳು',
+      ],
       officialUrl: 'https://pmsvanidhi.mohua.gov.in/',
       officialNote:
         'Contact your Municipal Urban Vending Cell (DAY-NULM) or nearest CSC for socio-economic profiling camps.',
+      officialNoteKn:
+        'ಸಾಮಾಜಿಕ-ಆರ್ಥಿಕ ಪ್ರೊಫೈಲಿಂಗ್ ಶಿಬಿರಗಳಿಗಾಗಿ ನಿಮ್ಮ ನಗರಸಭೆ ವ್ಯಾಪಾರ ಘಟಕ (DAY-NULM) ಅಥವಾ ಹತ್ತಿರದ ಸಿಎಸ್‌ಸಿ ಕೇಂದ್ರವನ್ನು ಸಂಪರ್ಕಿಸಿ.',
     },
     {
       id: 'SCH-03',
@@ -866,10 +897,16 @@ export function createSeedData() {
       titleKn: 'ಪಿಎಂ ವಿಶ್ವಕರ್ಮ ಯೋಜನೆ (ಕುಶಲಕರ್ಮಿಗಳು, ಚಮ್ಮಾರರು, ದರ್ಜಿಗಳು)',
       badge: 'Artisans & Micro-Enterprises',
       lastUpdated: 'Updated 2026',
+      lastUpdatedKn: '2026 ರಂದು ನವೀಕರಿಸಲಾಗಿದೆ',
       highlights: [
         '₹15,000 Toolkit E-Voucher Grant',
         '₹500/day Skill Training Stipend',
         'Loans up to ₹3 Lakh at 5% Interest',
+      ],
+      highlightsKn: [
+        '₹15,000 ಉಪಕರಣಗಳ ಇ-ವೋಚರ್ ಅನುದಾನ',
+        'ದಿನಕ್ಕೆ ₹500 ಕೌಶಲ್ಯ ತರಬೇತಿ ಭತ್ಯೆ',
+        '5% ಬಡ್ಡಿದರದಲ್ಲಿ ₹3 ಲಕ್ಷದವರೆಗೆ ಸಾಲ',
       ],
       summary:
         'Central welfare scheme supporting traditional artisans and service vendors—including cobblers, tailors, basket/mat weavers, pottery artisans, and garland makers—with formal PM Vishwakarma ID & Certificate, ₹500/day training stipend, up to ₹15,000 toolkit e-voucher, and collateral-free enterprise credit (₹1 lakh 1st tranche + ₹2 lakh 2nd tranche at 5% capped interest).',
@@ -877,14 +914,23 @@ export function createSeedData() {
         'ಚಮ್ಮಾರರು, ದರ್ಜಿಗಳು, ಕುಂಬಾರರು, ಬುಟ್ಟಿ ಹೆಣೆಯುವವರು ಮತ್ತು ಹೂವಿನ ಮಾಲೆ ತಯಾರಕರಿಗೆ ಪಿಎಂ ವಿಶ್ವಕರ್ಮ ಗುರುತಿನ ಚೀಟಿ, ದಿನಕ್ಕೆ ₹500 ತರಬೇತಿ ಭತ್ಯೆ, ₹15,000 ವರೆಗಿನ ಉಪಕರಣ ಸಹಾಯಧನ ಮತ್ತು 5% ಬಡ್ಡಿದರದಲ್ಲಿ ₹3 ಲಕ್ಷದವರೆಗೆ ಸಾಲ ಸೌಲಭ್ಯ.',
       eligibilityInfo:
         'Open to self-employed artisans across 18 traditional trades verified via Gram Panchayat / Urban Local Body (ULB) and District Implementation Committee.',
+      eligibilityInfoKn:
+        'ಗ್ರಾಮ ಪಂಚಾಯಿತಿ / ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆ (ULB) ಮತ್ತು ಜಿಲ್ಲಾ ಅನುಷ್ಠಾನ ಸಮಿತಿಯಿಂದ ಪರಿಶೀಲಿಸಲ್ಪಟ್ಟ 18 ಸಾಂಪ್ರದಾಯಿಕ ವೃತ್ತಿಗಳ ಸ್ವಯಂ ಉದ್ಯೋಗಿ ಕುಶಲಕರ್ಮಿಗಳಿಗೆ ಲಭ್ಯವಿದೆ.',
       documentsRequired: [
         'Aadhaar Card & Mobile Number',
         'Bank Account Passbook',
         'Ration Card / Family Member Aadhaar',
       ],
+      documentsRequiredKn: [
+        'ಆಧಾರ್ ಕಾರ್ಡ್ ಮತ್ತು ಮೊಬೈಲ್ ಸಂಖ್ಯೆ',
+        'ಬ್ಯಾಂಕ್ ಖಾತೆ ಪಾಸ್‌ಬುಕ್',
+        'ಪಡಿತರ ಚೀಟಿ / ಕುಟುಂಬ ಸದಸ್ಯರ ಆಧಾರ್',
+      ],
       officialUrl: 'https://pmvishwakarma.gov.in/',
       officialNote:
         'Register free of cost at authorized Common Service Centres (CSCs) on the PM Vishwakarma portal.',
+      officialNoteKn:
+        'ಪಿಎಂ ವಿಶ್ವಕರ್ಮ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅಧಿಕೃತ ಸಾಮಾನ್ಯ ಸೇವಾ ಕೇಂದ್ರಗಳಲ್ಲಿ (CSC) ಉಚಿತವಾಗಿ ನೋಂದಾಯಿಸಿಕೊಳ್ಳಿ.',
     },
     {
       id: 'SCH-04',
@@ -892,10 +938,16 @@ export function createSeedData() {
       titleKn: 'ಡಿಜಿಟಲ್ ಪಾವತಿ ಮತ್ತು ಯುಪಿಐ ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಪ್ರೋತ್ಸಾಹಕ (₹1,600 ವರೆಗೆ)',
       badge: 'Digital Empowerment',
       lastUpdated: 'Updated 2026',
+      lastUpdatedKn: '2026 ರಂದು ನವೀಕರಿಸಲಾಗಿದೆ',
       highlights: [
         'Up to ₹1,600 Total Cashback',
         'Retail + Wholesale UPI Incentives',
         'Builds Formal Credit Score',
+      ],
+      highlightsKn: [
+        '₹1,600 ವರೆಗೆ ಒಟ್ಟು ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್',
+        'ಚಿಲ್ಲರೆ ಮತ್ತು ಸಗಟು ಯುಪಿಐ ಪ್ರೋತ್ಸಾಹಧನ',
+        'ಅಧಿಕೃತ ಕ್ರೆಡಿಟ್ ಸ್ಕೋರ್ ನಿರ್ಮಾಣ',
       ],
       summary:
         'Under the restructured PM SVANidhi digital adoption drive, vendors using verified merchant UPI QR codes for retail customer sales and wholesale stock purchases can earn up to ₹1,600 in cashback incentives while building verifiable digital transaction history for higher credit tranches and RuPay credit cards.',
@@ -903,14 +955,23 @@ export function createSeedData() {
         'ಪರಿಷ್ಕೃತ ಪಿಎಂ ಸ್ವನಿಧಿ ಡಿಜಿಟಲ್ ಅಭಿಯಾನದಡಿ ಯುಪಿಐ ಕ್ಯೂಆರ್ ಮೂಲಕ ವ್ಯಾಪಾರ ಮಾಡುವ ಬೀದಿ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಚಿಲ್ಲರೆ ಮತ್ತು ಸಗಟು ಪಾವತಿಗಳ ಮೇಲೆ ₹1,600 ವರೆಗೆ ಕ್ಯಾಶ್‌ಬ್ಯಾಕ್ ಹಾಗೂ ಉತ್ತಮ ಕ್ರೆಡಿಟ್ ಇತಿಹಾಸ ನಿರ್ಮಾಣ ಸೌಲಭ್ಯ.',
       eligibilityInfo:
         'Available to verified street vendors onboarding onto approved UPI QR payment aggregators and participating banks.',
+      eligibilityInfoKn:
+        'ಅನುಮೋದಿತ ಯುಪಿಐ ಕ್ಯೂಆರ್ ಪಾವತಿ ಸೇವೆಗಳು ಮತ್ತು ಭಾಗವಹಿಸುವ ಬ್ಯಾಂಕ್‌ಗಳಲ್ಲಿ ನೋಂದಾಯಿಸುವ ಪರಿಶೀಲಿತ ಬೀದಿ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಲಭ್ಯವಿದೆ.',
       documentsRequired: [
         'Bank-linked mobile number',
         'PAN or Aadhaar KYC with bank',
         'Merchant UPI QR Handle & CoV / SVANidhi ID',
       ],
+      documentsRequiredKn: [
+        'ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಲಿಂಕ್ ಆದ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ',
+        'ಬ್ಯಾಂಕ್‌ನೊಂದಿಗೆ ಪ್ಯಾನ್ ಅಥವಾ ಆಧಾರ್ KYC',
+        'ವ್ಯಾಪಾರಿ ಯುಪಿಐ ಕ್ಯೂಆರ್ ಹ್ಯಾಂಡಲ್ ಮತ್ತು CoV / ಸ್ವನಿಧಿ ಐಡಿ',
+      ],
       officialUrl: 'https://pmsvanidhi.mohua.gov.in/',
       officialNote:
         'Ensure your merchant UPI handle is linked to the same bank account registered on the official portal.',
+      officialNoteKn:
+        'ನಿಮ್ಮ ವ್ಯಾಪಾರಿ ಯುಪಿಐ ಹ್ಯಾಂಡಲ್ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಾಯಿಸಿದ ಅದೇ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಲಿಂಕ್ ಆಗಿರುವುದನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.',
     },
     {
       id: 'SCH-05',
@@ -918,10 +979,16 @@ export function createSeedData() {
       titleKn: 'ಬೀದಿ ವ್ಯಾಪಾರಿಗಳ ಕಾಯ್ದೆ ಮತ್ತು DAY-NULM ವ್ಯಾಪಾರ ವಲಯ ಹಕ್ಕುಗಳು',
       badge: 'Municipal Guidelines',
       lastUpdated: 'Updated 2026',
+      lastUpdatedKn: '2026 ರಂದು ನವೀಕರಿಸಲಾಗಿದೆ',
       highlights: [
         'Certificate of Vending (CoV)',
         'Town Vending Committee (TVC)',
         'Designated Civic Vending Zones',
+      ],
+      highlightsKn: [
+        'ವ್ಯಾಪಾರ ಪ್ರಮಾಣಪತ್ರ (CoV)',
+        'ನಗರ ವ್ಯಾಪಾರ ಸಮಿತಿ (TVC)',
+        'ನಿಗದಿತ ನಾಗರಿಕ ವ್ಯಾಪಾರ ವಲಯಗಳು',
       ],
       summary:
         'Implemented through Urban Local Bodies (such as BBMP in Bengaluru and city corporations across Karnataka) under DAY-NULM, guaranteeing Town Vending Committee surveys, formal Certificates of Vending (CoV), demarcated pedestrian vending bays, and legal protection against arbitrary eviction.',
@@ -929,14 +996,23 @@ export function createSeedData() {
         'ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಗಳು (ಬಿಬಿಎಂಪಿ ಮತ್ತು ನಗರ ಪಾಲಿಕೆಗಳು) ಮತ್ತು DAY-NULM ಮೂಲಕ ಜಾರಿಗೊಳಿಸಲಾದ ಕಾಯ್ದೆ: ವ್ಯಾಪಾರಿಗಳ ಸಮೀಕ್ಷೆ, ವ್ಯಾಪಾರ ಪ್ರಮಾಣಪತ್ರ (CoV), ನಿಗದಿತ ವ್ಯಾಪಾರ ವಲಯಗಳು ಮತ್ತು ಅನಾವಶ್ಯಕ ತೆರವಿನಿಂದ ರಕ್ಷಣೆ.',
       eligibilityInfo:
         'Applies to stationary, mobile, and weekly market street vendors surveyed by municipal Town Vending Committees.',
+      eligibilityInfoKn:
+        'ನಗರಸಭೆಯ ಟೌನ್ ವೆಂಡಿಂಗ್ ಸಮಿತಿಗಳಿಂದ ಸಮೀಕ್ಷೆ ಮಾಡಲ್ಪಟ್ಟ ಸ್ಥಿರ, ಸಂಚಾರಿ ಮತ್ತು ವಾರದ ಸಂತೆ ಬೀದಿ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತದೆ.',
       documentsRequired: [
         'Recent passport-size photograph',
         'Proof of identity & residence',
         'Ward vending survey receipt / locality proof',
       ],
+      documentsRequiredKn: [
+        'ಇತ್ತೀಚಿನ ಪಾಸ್‌ಪೋರ್ಟ್ ಅಳತೆಯ ಭಾವಚಿತ್ರ',
+        'ಗುರುತು ಮತ್ತು ವಾಸಸ್ಥಳದ ಪುರಾವೆ',
+        'ವಾರ್ಡ್ ವ್ಯಾಪಾರ ಸಮೀಕ್ಷೆ ರಶೀದಿ / ಸ್ಥಳದ ಪುರಾವೆ',
+      ],
       officialUrl: 'https://nulm.gov.in/',
       officialNote:
         'Municipal reference guide. Contact your Ward Office / Town Vending Committee for official CoV issuance.',
+      officialNoteKn:
+        'ನಗರಸಭೆಯ ಮಾರ್ಗದರ್ಶಿ ಮಾಹಿತಿ. ಅಧಿಕೃತ ವ್ಯಾಪಾರ ಪ್ರಮಾಣಪತ್ರಕ್ಕಾಗಿ (CoV) ನಿಮ್ಮ ವಾರ್ಡ್ ಕಚೇರಿ / ಟೌನ್ ವೆಂಡಿಂಗ್ ಸಮಿತಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ.',
     },
     {
       id: 'SCH-06',
@@ -944,10 +1020,16 @@ export function createSeedData() {
       titleKn: 'FSSAI ಬೀದಿ ಆಹಾರ ನೋಂದಣಿ ಮತ್ತು ಸ್ವಚ್ಛ ಆಹಾರ ಮಾರ್ಗಸೂಚಿ',
       badge: 'Health & Hygiene',
       lastUpdated: 'Updated 2026',
+      lastUpdatedKn: '2026 ರಂದು ನವೀಕರಿಸಲಾಗಿದೆ',
       highlights: [
         'Basic FSSAI Registration (₹100/yr)',
         'FoSTaC Hygiene Training',
         'Clean Street Food Hub Standards',
+      ],
+      highlightsKn: [
+        'ಮೂಲಭೂತ FSSAI ನೋಂದಣಿ (ವರ್ಷಕ್ಕೆ ₹100)',
+        'FoSTaC ನೈರ್ಮಲ್ಯ ತರಬೇತಿ',
+        'ಸ್ವಚ್ಛ ಬೀದಿ ಆಹಾರ ಕೇಂದ್ರ ಮಾನದಂಡಗಳು',
       ],
       summary:
         'Food safety and hygiene compliance initiative for street food carts, tea/coffee stalls, and fresh-cut fruit vendors—guiding Basic FSSAI Registration via FoSCoS, FoSTaC street food hygiene certification, potable water storage, food-grade containers, and wet/dry waste segregation.',
@@ -955,14 +1037,23 @@ export function createSeedData() {
         'ಬೀದಿ ಆಹಾರ ಬಂಡಿಗಳು, ಕಾಫಿ/ಟೀ ಮತ್ತು ಹಣ್ಣು ವ್ಯಾಪಾರಿಗಳಿಗೆ FoSCoS ಮೂಲಕ ಮೂಲಭೂತ FSSAI ನೋಂದಣಿ, ಆಹಾರ ಸುರಕ್ಷತಾ ತರಬೇತಿ, ಶುದ್ಧ ನೀರು ಮತ್ತು ತ್ಯಾಜ್ಯ ವಿಂಗಡಣೆ ಮಾರ್ಗದರ್ಶಿ.',
       eligibilityInfo:
         'Mandatory basic registration for small food businesses and street food vendors with annual turnover up to ₹12 lakh.',
+      eligibilityInfoKn:
+        'ವಾರ್ಷಿಕ ₹12 ಲಕ್ಷದವರೆಗೆ ವಹಿವಾಟು ಹೊಂದಿರುವ ಸಣ್ಣ ಆಹಾರ ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಬೀದಿ ಆಹಾರ ವ್ಯಾಪಾರಿಗಳಿಗೆ ಕಡ್ಡಾಯ ಮೂಲಭೂತ ನೋಂದಣಿ.',
       documentsRequired: [
         'Aadhaar / Photo Identity Proof',
         'Passport-size photograph & stall photo',
         'Vending location address proof',
       ],
+      documentsRequiredKn: [
+        'ಆಧಾರ್ / ಭಾವಚಿತ್ರ ಗುರುತಿನ ಚೀಟಿ',
+        'ಪಾಸ್‌ಪೋರ್ಟ್ ಅಳತೆಯ ಭಾವಚಿತ್ರ ಮತ್ತು ಅಂಗಡಿ ಫೋಟೋ',
+        'ವ್ಯಾಪಾರ ಸ್ಥಳದ ವಿಳಾಸ ಪುರಾವೆ',
+      ],
       officialUrl: 'https://foscos.fssai.gov.in/',
       officialNote:
         'Apply directly on the official FSSAI FoSCoS portal or attend municipal Food Safety training camps.',
+      officialNoteKn:
+        'ಅಧಿಕೃತ FSSAI FoSCoS ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೇರವಾಗಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ ಅಥವಾ ನಗರಸಭೆಯ ಆಹಾರ ಸುರಕ್ಷತಾ ತರಬೇತಿ ಶಿಬಿರಗಳಲ್ಲಿ ಭಾಗವಹಿಸಿ.',
     },
   ];
 

@@ -7,6 +7,7 @@ import {
   hasValidCoords,
   reverseGeocode,
 } from '../utils/geo';
+import { useLanguage } from '../context/LanguageContext';
 
 function createDraggablePinIcon() {
   return L.divIcon({
@@ -31,6 +32,7 @@ export default function MapLocationPicker({
   onReverseGeocode = null,
   heightClass = 'h-[280px]',
 }) {
+  const { t } = useLanguage();
   const containerRef = useRef(null);
   const mapRef = useRef(null);
   const markerRef = useRef(null);
@@ -183,7 +185,7 @@ export default function MapLocationPicker({
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2 text-xs font-bold text-[#0F3D2E]">
           <MapPin className="w-4 h-4 text-[#14533C]" />
-          <span>Pin Your Exact Stall Location on Map</span>
+          <span>{t.map.pickerTitle}</span>
         </div>
         <div className="flex flex-wrap gap-2">
           {addressQuery.trim() && (
@@ -194,7 +196,7 @@ export default function MapLocationPicker({
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#E7F5EE] text-[#0F5132] text-xs font-bold hover:bg-[#D4EDE0] disabled:opacity-60"
             >
               <Sparkles className="w-3.5 h-3.5" />
-              Locate Entered Address
+              {t.map.locateAddress}
             </button>
           )}
           <button
@@ -204,7 +206,7 @@ export default function MapLocationPicker({
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0F3D2E] text-white text-xs font-bold hover:bg-[#14533C] disabled:opacity-60"
           >
             <LocateFixed className="w-3.5 h-3.5 text-[#A7F3D0]" />
-            {locating ? 'Detecting GPS...' : 'Use My GPS'}
+            {locating ? t.map.detectingGps : t.map.useGps}
           </button>
         </div>
       </div>
@@ -223,7 +225,7 @@ export default function MapLocationPicker({
                 runSearch();
               }
             }}
-            placeholder="Search street, landmark, or area (e.g., Malleshwaram, Bengaluru)"
+            placeholder={t.map.searchPlaceholder}
             className="vc-input pl-9 py-2 text-xs"
           />
         </div>
@@ -233,7 +235,7 @@ export default function MapLocationPicker({
           disabled={searching}
           className="px-4 py-2 rounded-xl text-xs font-bold vc-btn-cream shrink-0"
         >
-          {searching ? 'Searching...' : 'Find'}
+          {searching ? t.map.searching : t.map.findBtn}
         </button>
       </div>
 
@@ -261,7 +263,7 @@ export default function MapLocationPicker({
       {/* Status & Coordinate Readout */}
       <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-600">
         <span className="truncate max-w-md">
-          {statusMsg || 'Click anywhere on the map or drag the pin to adjust stall coordinates.'}
+          {statusMsg || t.map.pickerHint}
         </span>
         <span className="font-mono font-bold text-[#0F3D2E] bg-white px-2.5 py-1 rounded-md border border-[#E6DCC7]">
           Lat: {Number(currentLat).toFixed(5)} • Lng: {Number(currentLng).toFixed(5)}

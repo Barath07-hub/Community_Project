@@ -14,13 +14,13 @@ import {
 import { api } from '../services/api';
 import { useLanguage } from '../context/LanguageContext';
 import { useToast } from '../context/ToastContext';
-import { VENDOR_CATEGORIES } from '../i18n/translations';
+import { VENDOR_CATEGORIES, translateCategory } from '../i18n/translations';
 import VendorCard from '../components/VendorCard';
 import LocationMap from '../components/LocationMap';
 import { hasValidCoords, haversineKm, parseOperatingStatus } from '../utils/geo';
 
 export default function FindVendorsPage() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const { addToast } = useToast();
   const [searchParams, setSearchParams] = useSearchParams();
   const mapSectionRef = useRef(null);
@@ -250,7 +250,7 @@ export default function FindVendorsPage() {
                 <option value="All">{t.directory.allCategories}</option>
                 {VENDOR_CATEGORIES.map((c) => (
                   <option key={c} value={c}>
-                    {c}
+                    {translateCategory(c, lang)}
                   </option>
                 ))}
               </select>

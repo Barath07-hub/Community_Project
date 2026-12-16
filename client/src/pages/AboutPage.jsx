@@ -1,40 +1,15 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ShieldCheck, Users, Store, Landmark, CheckCircle2, ArrowRight } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 
 export default function AboutPage() {
-  const portals = [
-    {
-      icon: Store,
-      title: '1. Street Vendors',
-      points: [
-        'Submit digital business registration with photo and identity documents.',
-        'Receive a unique VendorConnect ID immediately upon submission.',
-        'Track application status (Pending, Approved, Rejected) in real time.',
-        'Manage public directory visibility, view notifications, and submit support requests.',
-      ],
-    },
-    {
-      icon: Users,
-      title: '2. Citizens & Customers',
-      points: [
-        'Discover municipal-verified local street vendors in your neighborhood.',
-        'Search by shop name, vendor name, trade category, or city/locality.',
-        'Inspect operating hours, contact numbers, and interactive vending zone maps.',
-        'Support local livelihoods with confidence and transparency.',
-      ],
-    },
-    {
-      icon: Landmark,
-      title: '3. Municipal Administrators',
-      points: [
-        'Review pending applications and inspect private identity documents securely.',
-        'Approve applications or reject with actionable, clear feedback reasons.',
-        'Publish bilingual municipal announcements and respond to vendor support tickets.',
-        'Monitor live registry analytics and category breakdowns.',
-      ],
-    },
-  ];
+  const { t } = useLanguage();
+  const icons = [Store, Users, Landmark];
+  const portals = t.about.portals.map((p, idx) => ({
+    ...p,
+    icon: icons[idx] || ShieldCheck,
+  }));
 
   return (
     <div className="py-12 sm:py-16">
@@ -43,13 +18,13 @@ export default function AboutPage() {
         <div className="max-w-3xl">
           <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F3EDE0] border border-[#E6DCC7] text-xs font-bold text-[#0F3D2E] mb-4">
             <ShieldCheck className="w-4 h-4" />
-            About VendorConnect
+            {t.about.badge}
           </span>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-[#0F3D2E] leading-tight">
-            Building a Dignified, Transparent Digital Identity for Urban Street Vendors
+            {t.about.title}
           </h1>
           <p className="text-base text-slate-600 mt-4 leading-relaxed">
-            Street vendors form the backbone of neighborhood food security and daily urban convenience, yet often lack formal digital visibility and streamlined municipal communication. VendorConnect bridges that gap with a unified community registry portal.
+            {t.about.subtitle}
           </p>
         </div>
 
@@ -81,43 +56,44 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <div>
               <h2 className="text-2xl font-extrabold text-[#0F3D2E] mb-3">
-                Privacy, Role Separation & Verification Integrity
+                {t.about.privacyTitle}
               </h2>
               <p className="text-sm text-slate-600 leading-relaxed mb-4">
-                VendorConnect strictly separates public directory data from private municipal verification records. Only applications reviewed and marked <strong>Approved</strong> by a Municipal Administrator appear in the public customer directory. Uploaded identity documents remain accessible solely to the applicant and authorized municipal officers.
+                {t.about.privacyBody1} <strong>{t.about.privacyApproved}</strong>{' '}
+                {t.about.privacyBody2}
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link
                   to="/register"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold vc-btn-primary"
                 >
-                  Register as a Vendor
+                  {t.about.registerCta}
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
                   to="/find-vendors"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold vc-btn-cream"
                 >
-                  Browse Verified Directory
+                  {t.about.browseCta}
                 </Link>
               </div>
             </div>
             <div className="rounded-2xl bg-[#FAF7F0] border border-[#E6DCC7] p-6 space-y-3 text-sm">
               <div className="flex justify-between py-2 border-b border-[#E6DCC7]">
-                <span className="font-semibold text-[#0F3D2E]">Frontend Stack</span>
+                <span className="font-semibold text-[#0F3D2E]">{t.about.stackFrontend}</span>
                 <span className="text-slate-600">React.js + Tailwind CSS</span>
               </div>
               <div className="flex justify-between py-2 border-b border-[#E6DCC7]">
-                <span className="font-semibold text-[#0F3D2E]">Backend REST API</span>
+                <span className="font-semibold text-[#0F3D2E]">{t.about.stackBackend}</span>
                 <span className="text-slate-600">Node.js + Express.js</span>
               </div>
               <div className="flex justify-between py-2 border-b border-[#E6DCC7]">
-                <span className="font-semibold text-[#0F3D2E]">Data Persistence</span>
-                <span className="text-slate-600">MongoDB-Ready + Local JSON Store</span>
+                <span className="font-semibold text-[#0F3D2E]">{t.about.stackDb}</span>
+                <span className="text-slate-600">{t.about.stackDbVal}</span>
               </div>
               <div className="flex justify-between py-2">
-                <span className="font-semibold text-[#0F3D2E]">Language Support</span>
-                <span className="text-slate-600">English & ಕನ್ನಡ (Kannada)</span>
+                <span className="font-semibold text-[#0F3D2E]">{t.about.stackLang}</span>
+                <span className="text-slate-600">{t.about.stackLangVal}</span>
               </div>
             </div>
           </div>

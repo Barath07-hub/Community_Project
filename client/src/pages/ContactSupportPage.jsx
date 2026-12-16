@@ -3,11 +3,13 @@ import { useSearchParams } from 'react-router-dom';
 import { Phone, Mail, MapPin, Send, Search, LifeBuoy, CheckCircle2 } from 'lucide-react';
 import { api } from '../services/api';
 import { useAuth } from '../context/AuthContext';
+import { useLanguage } from '../context/LanguageContext';
 import { useToast } from '../context/ToastContext';
 import StatusBadge from '../components/StatusBadge';
 
 export default function ContactSupportPage() {
   const { user } = useAuth();
+  const { t } = useLanguage();
   const { addToast } = useToast();
   const [searchParams] = useSearchParams();
 
@@ -62,27 +64,27 @@ export default function ContactSupportPage() {
         <div>
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F3EDE0] border border-[#E6DCC7] text-xs font-bold text-[#0F3D2E] mb-3">
             <LifeBuoy className="w-4 h-4" />
-            Help & Grievance Redressal Desk
+            {t.contactPage.badge}
           </span>
-          <h1 className="text-3xl font-extrabold text-[#0F3D2E]">Contact & Support Center</h1>
+          <h1 className="text-3xl font-extrabold text-[#0F3D2E]">{t.contactPage.title}</h1>
           <p className="text-sm sm:text-base text-slate-600 mt-1.5 max-w-2xl">
-            Submit complaints, ask registration questions, report technical problems, or track your existing municipal support request.
+            {t.contactPage.subtitle}
           </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* Submit Support Ticket Form */}
           <div className="lg:col-span-7 vc-card p-6 sm:p-8">
-            <h2 className="text-xl font-bold text-[#0F3D2E] mb-5">Submit a Support Request</h2>
+            <h2 className="text-xl font-bold text-[#0F3D2E] mb-5">{t.contactPage.formTitle}</h2>
 
             {submittedTicket && (
               <div className="mb-5 p-4 rounded-xl bg-[#E7F5EE] border border-[#B7DFCB] text-[#0F5132] text-sm flex items-start gap-3">
                 <CheckCircle2 className="w-5 h-5 shrink-0 mt-0.5" />
                 <div>
-                  <p className="font-bold">Ticket Logged: {submittedTicket.ticketId}</p>
-                  <p className="text-xs mt-0.5">
-                    Save this Ticket ID to track municipal officer responses below.
+                  <p className="font-bold">
+                    {t.contactPage.ticketLogged} {submittedTicket.ticketId}
                   </p>
+                  <p className="text-xs mt-0.5">{t.contactPage.ticketLoggedNote}</p>
                 </div>
               </div>
             )}
@@ -90,26 +92,28 @@ export default function ContactSupportPage() {
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-bold text-[#14231D] mb-1.5">Your Name *</label>
+                  <label className="block text-xs font-bold text-[#14231D] mb-1.5">
+                    {t.contactPage.nameLabel}
+                  </label>
                   <input
                     type="text"
                     required
                     value={form.requesterName}
                     onChange={(e) => setForm({ ...form, requesterName: e.target.value })}
-                    placeholder="Full Name"
+                    placeholder={t.contactPage.namePlaceholder}
                     className="vc-input"
                   />
                 </div>
                 <div>
                   <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                    Email or Mobile Number *
+                    {t.contactPage.contactLabel}
                   </label>
                   <input
                     type="text"
                     required
                     value={form.requesterContact}
                     onChange={(e) => setForm({ ...form, requesterContact: e.target.value })}
-                    placeholder="Mobile or email"
+                    placeholder={t.contactPage.contactPlaceholder}
                     className="vc-input"
                   />
                 </div>
@@ -118,7 +122,7 @@ export default function ContactSupportPage() {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                    Request Category *
+                    {t.contactPage.categoryLabel}
                   </label>
                   <select
                     value={form.category}
@@ -134,7 +138,7 @@ export default function ContactSupportPage() {
                 </div>
                 <div>
                   <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                    Vendor ID (Optional)
+                    {t.contactPage.vendorIdLabel}
                   </label>
                   <input
                     type="text"
@@ -147,27 +151,29 @@ export default function ContactSupportPage() {
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-[#14231D] mb-1.5">Subject *</label>
+                <label className="block text-xs font-bold text-[#14231D] mb-1.5">
+                  {t.contactPage.subjectLabel}
+                </label>
                 <input
                   type="text"
                   required
                   value={form.subject}
                   onChange={(e) => setForm({ ...form, subject: e.target.value })}
-                  placeholder="Brief summary of your question or issue"
+                  placeholder={t.contactPage.subjectPlaceholder}
                   className="vc-input"
                 />
               </div>
 
               <div>
                 <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                  Detailed Description *
+                  {t.contactPage.messageLabel}
                 </label>
                 <textarea
                   rows={4}
                   required
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
-                  placeholder="Describe your request clearly so the Municipal Support Officer can assist..."
+                  placeholder={t.contactPage.messagePlaceholder}
                   className="vc-input"
                 />
               </div>
@@ -178,7 +184,7 @@ export default function ContactSupportPage() {
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-bold vc-btn-primary disabled:opacity-60"
               >
                 <Send className="w-4 h-4" />
-                {submitting ? 'Submitting...' : 'Submit Support Request'}
+                {submitting ? t.contactPage.submittingBtn : t.contactPage.submitBtn}
               </button>
             </form>
           </div>
@@ -186,18 +192,15 @@ export default function ContactSupportPage() {
           {/* Track Ticket + Contact Details */}
           <div className="lg:col-span-5 space-y-6">
             <div className="vc-card p-6">
-              <h2 className="text-lg font-bold text-[#0F3D2E] mb-2">Track Support Ticket Status</h2>
-              <p className="text-xs text-slate-600 mb-4">
-                Enter your Ticket ID (try sample <span className="font-mono font-bold">SUP-2026-401</span> or{' '}
-                <span className="font-mono font-bold">SUP-2026-402</span>) to check status and admin replies.
-              </p>
+              <h2 className="text-lg font-bold text-[#0F3D2E] mb-2">{t.contactPage.trackTitle}</h2>
+              <p className="text-xs text-slate-600 mb-4">{t.contactPage.trackHint}</p>
 
               <form onSubmit={handleTrack} className="flex gap-2">
                 <input
                   type="text"
                   value={lookupId}
                   onChange={(e) => setLookupId(e.target.value)}
-                  placeholder="Enter Ticket ID (e.g. SUP-2026-401)"
+                  placeholder={t.contactPage.trackPlaceholder}
                   className="vc-input text-sm"
                 />
                 <button
@@ -222,7 +225,7 @@ export default function ContactSupportPage() {
                     {tk.adminResponse && (
                       <div className="p-3 rounded-lg bg-white border border-[#B7DFCB] text-xs">
                         <span className="font-bold text-[#0F5132] block mb-0.5">
-                          Municipal Response ({tk.respondedBy}):
+                          {t.contactPage.officerReply} ({tk.respondedBy}):
                         </span>
                         <span className="text-slate-700">{tk.adminResponse}</span>
                       </div>
@@ -233,15 +236,15 @@ export default function ContactSupportPage() {
             </div>
 
             <div className="vc-card p-6 bg-[#0F3D2E] text-white space-y-4">
-              <h2 className="text-lg font-bold">Municipal Support Helpline</h2>
+              <h2 className="text-lg font-bold">{t.contactPage.helplineTitle}</h2>
               <div className="space-y-3 text-sm text-[#D5E5DD]">
                 <div className="flex items-start gap-3">
                   <MapPin className="w-5 h-5 text-[#86EFAC] shrink-0 mt-0.5" />
-                  <span>Urban Street Vending Cell, Civic Center Annexe, Bengaluru - 560001</span>
+                  <span>{t.contactPage.helplineAddress}</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <Phone className="w-5 h-5 text-[#86EFAC] shrink-0" />
-                  <span>1800-425-0199 (Mon - Sat, 9:00 AM - 6:00 PM)</span>
+                  <span>{t.contactPage.helplineHours}</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <Mail className="w-5 h-5 text-[#86EFAC] shrink-0" />

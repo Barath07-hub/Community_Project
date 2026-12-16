@@ -112,7 +112,7 @@ export default function HomePage() {
                   className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-white/10 text-white border border-white/25 font-bold text-sm sm:text-base hover:bg-white/20 transition-all"
                 >
                   <LocateFixed className="w-5 h-5 text-[#A7F3D0]" />
-                  Vendors Near Me
+                  {t.hero.nearMeBtn}
                 </Link>
               </div>
 
@@ -127,7 +127,7 @@ export default function HomePage() {
                     type="text"
                     value={quickSearch}
                     onChange={(e) => setQuickSearch(e.target.value)}
-                    placeholder="Search fruits, coffee, Malleshwaram, repairs..."
+                    placeholder={t.hero.searchPlaceholder}
                     className="w-full pl-9 pr-3 py-2.5 rounded-xl text-sm text-[#14231D] bg-transparent focus:outline-none"
                   />
                 </div>
@@ -137,7 +137,7 @@ export default function HomePage() {
                   className="px-3 py-2.5 rounded-xl text-xs font-semibold text-[#0F3D2E] bg-[#F3EDE0] border border-[#E6DCC7] focus:outline-none"
                   aria-label="Quick search category"
                 >
-                  <option value="All">All Categories</option>
+                  <option value="All">{t.directory.allCategories}</option>
                   {VENDOR_CATEGORIES.map((c) => (
                     <option key={c} value={c}>
                       {c}
@@ -148,18 +148,18 @@ export default function HomePage() {
                   type="submit"
                   className="px-5 py-2.5 rounded-xl text-sm font-bold vc-btn-primary shrink-0"
                 >
-                  Search
+                  {t.hero.searchBtn}
                 </button>
               </form>
 
               <div className="pt-2 flex flex-wrap items-center gap-5 text-xs text-[#BCE0CE]">
                 <span className="inline-flex items-center gap-1.5">
                   <BadgeCheck className="w-4 h-4 text-[#86EFAC]" />
-                  Instant Unique Vendor ID
+                  {t.hero.instantId}
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <BadgeCheck className="w-4 h-4 text-[#86EFAC]" />
-                  Real-Time Application Tracking
+                  {t.hero.realtimeTrack}
                 </span>
                 <Link to="/login" className="underline hover:text-white font-semibold">
                   {t.hero.trackBtn} →
@@ -173,10 +173,10 @@ export default function HomePage() {
                 <div className="flex items-center justify-between pb-4 mb-5 border-b border-[#E6DCC7]">
                   <div>
                     <p className="text-xs font-bold uppercase tracking-wider text-[#14533C]">
-                      Live Registry Snapshot
+                      {t.hero.snapshot}
                     </p>
                     <h2 className="text-lg font-extrabold text-[#0F3D2E]">
-                      Municipal Portal Statistics
+                      {t.hero.portalStats}
                     </h2>
                   </div>
                   <div className="w-10 h-10 rounded-xl bg-[#0F3D2E] text-white flex items-center justify-center">
@@ -215,7 +215,7 @@ export default function HomePage() {
                   <div className="mt-5 pt-4 border-t border-[#E6DCC7]">
                     <div className="flex items-center gap-2 text-xs font-bold text-[#0F3D2E] mb-2">
                       <Megaphone className="w-4 h-4 text-[#B47B1B]" />
-                      <span>Latest Municipal Bulletin</span>
+                      <span>{t.hero.latestBulletin}</span>
                     </div>
                     <p className="text-xs font-semibold text-[#14231D]">
                       {lang === 'kn' && announcements[0].titleKn

@@ -3,9 +3,11 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { ShieldCheck, Store, Landmark, AlertCircle, KeyRound, ArrowRight } from 'lucide-react';
 import { api } from '../services/api';
 import { useAuth } from '../context/AuthContext';
+import { useLanguage } from '../context/LanguageContext';
 import { useToast } from '../context/ToastContext';
 
 export default function LoginPage() {
+  const { t } = useLanguage();
   const [searchParams] = useSearchParams();
   const initialTab = searchParams.get('tab') === 'admin' ? 'admin' : 'vendor';
 
@@ -59,8 +61,8 @@ export default function LoginPage() {
               <ShieldCheck className="w-6 h-6" />
             </div>
             <div>
-              <h1 className="text-2xl font-extrabold text-[#0F3D2E]">Portal Sign In</h1>
-              <p className="text-xs text-slate-500">Access your Vendor or Municipal Administrator dashboard</p>
+              <h1 className="text-2xl font-extrabold text-[#0F3D2E]">{t.loginPage.title}</h1>
+              <p className="text-xs text-slate-500">{t.loginPage.subtitle}</p>
             </div>
           </div>
 
@@ -77,7 +79,7 @@ export default function LoginPage() {
               }`}
             >
               <Store className="w-4 h-4" />
-              Street Vendor
+              {t.loginPage.vendorTab}
             </button>
             <button
               type="button"
@@ -90,7 +92,7 @@ export default function LoginPage() {
               }`}
             >
               <Landmark className="w-4 h-4" />
-              Municipal Admin
+              {t.loginPage.adminTab}
             </button>
           </div>
 
@@ -104,9 +106,7 @@ export default function LoginPage() {
           <form onSubmit={handleLogin} className="space-y-4">
             <div>
               <label className="block text-xs font-bold text-[#14231D] mb-1.5">
-                {tab === 'vendor'
-                  ? 'Email Address, Mobile Number, or Vendor ID'
-                  : 'Municipal Administrator Email'}
+                {tab === 'vendor' ? t.loginPage.vendorIdLabel : t.loginPage.adminEmailLabel}
               </label>
               <input
                 type="text"
@@ -123,13 +123,15 @@ export default function LoginPage() {
             </div>
 
             <div>
-              <label className="block text-xs font-bold text-[#14231D] mb-1.5">Password</label>
+              <label className="block text-xs font-bold text-[#14231D] mb-1.5">
+                {t.loginPage.passwordLabel}
+              </label>
               <input
                 type="password"
                 required
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                placeholder="Enter your password"
+                placeholder={t.loginPage.passwordPlaceholder}
                 className="vc-input"
               />
             </div>
@@ -140,20 +142,20 @@ export default function LoginPage() {
               className="w-full py-3 rounded-xl text-sm font-bold vc-btn-primary disabled:opacity-60"
             >
               {loading
-                ? 'Signing In...'
+                ? t.loginPage.signingIn
                 : tab === 'vendor'
-                ? 'Sign In to Vendor Dashboard'
-                : 'Sign In to Admin Portal'}
+                ? t.loginPage.vendorSubmit
+                : t.loginPage.adminSubmit}
             </button>
           </form>
 
           <div className="mt-6 pt-5 border-t border-[#F3EDE0] flex flex-wrap items-center justify-between gap-2 text-xs">
-            <span className="text-slate-600">New street vendor?</span>
+            <span className="text-slate-600">{t.loginPage.newVendor}</span>
             <Link
               to="/register"
               className="inline-flex items-center gap-1 font-bold text-[#14533C] hover:underline"
             >
-              Register your business now <ArrowRight className="w-3.5 h-3.5" />
+              {t.loginPage.registerNow} <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
         </div>
@@ -163,10 +165,10 @@ export default function LoginPage() {
           <div className="vc-card p-6 bg-[#FAF7F0]">
             <div className="flex items-center gap-2 text-[#0F3D2E] font-bold text-sm mb-3">
               <KeyRound className="w-4 h-4 text-[#14533C]" />
-              <span>Demo Accounts for Project Evaluation</span>
+              <span>{t.loginPage.demoTitle}</span>
             </div>
             <p className="text-xs text-slate-600 mb-4 leading-relaxed">
-              Click any role below to auto-fill the sign-in form and test all workflows.
+              {t.loginPage.demoDesc}
             </p>
 
             <div className="space-y-3">
@@ -178,7 +180,7 @@ export default function LoginPage() {
                     onClick={() => fillDemo('vendor', 'lakshmi@vendor.demo', 'Vendor@123')}
                     className="text-xs font-bold px-2.5 py-1 rounded-lg bg-[#E7F5EE] text-[#0F5132] hover:bg-[#D4EDE0]"
                   >
-                    Fill
+                    {t.loginPage.fillBtn}
                   </button>
                 </div>
                 <p className="text-[11px] font-mono text-slate-600">
@@ -194,7 +196,7 @@ export default function LoginPage() {
                     onClick={() => fillDemo('vendor', 'prakash@vendor.demo', 'Vendor@123')}
                     className="text-xs font-bold px-2.5 py-1 rounded-lg bg-[#FEF5DC] text-[#854D0E] hover:bg-[#FDE8B4]"
                   >
-                    Fill
+                    {t.loginPage.fillBtn}
                   </button>
                 </div>
                 <p className="text-[11px] font-mono text-slate-600">
@@ -210,7 +212,7 @@ export default function LoginPage() {
                     onClick={() => fillDemo('vendor', 'suresh@vendor.demo', 'Vendor@123')}
                     className="text-xs font-bold px-2.5 py-1 rounded-lg bg-[#FEECEB] text-[#991B1B] hover:bg-[#FAD6D3]"
                   >
-                    Fill
+                    {t.loginPage.fillBtn}
                   </button>
                 </div>
                 <p className="text-[11px] font-mono text-slate-600">
@@ -226,7 +228,7 @@ export default function LoginPage() {
                     onClick={() => fillDemo('admin', 'admin@vendorconnect.gov.in', 'Admin@123')}
                     className="text-xs font-bold px-2.5 py-1 rounded-lg bg-white text-[#0F3D2E] hover:bg-[#FAF7F0]"
                   >
-                    Fill
+                    {t.loginPage.fillBtn}
                   </button>
                 </div>
                 <p className="text-[11px] font-mono text-[#D5E5DD]">
@@ -237,15 +239,15 @@ export default function LoginPage() {
           </div>
 
           <div className="vc-card p-5 bg-white">
-            <h3 className="text-sm font-bold text-[#0F3D2E] mb-1">Customer Access</h3>
+            <h3 className="text-sm font-bold text-[#0F3D2E] mb-1">{t.loginPage.customerTitle}</h3>
             <p className="text-xs text-slate-600 leading-relaxed mb-3">
-              Citizens and customers do not need an account to browse verified street vendors, filter by locality, or view stall locations.
+              {t.loginPage.customerDesc}
             </p>
             <Link
               to="/find-vendors"
               className="inline-flex items-center gap-1.5 text-xs font-bold text-[#14533C] hover:underline"
             >
-              Open Public Vendor Directory <ArrowRight className="w-3.5 h-3.5" />
+              {t.loginPage.openDirectory} <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
         </div>

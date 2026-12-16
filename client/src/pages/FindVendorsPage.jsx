@@ -186,7 +186,7 @@ export default function FindVendorsPage() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <span className="inline-block px-3 py-1 rounded-full bg-[#E7F5EE] text-[#0F5132] text-xs font-bold mb-2">
-              Approved Public Registry
+              {t.directory.badge}
             </span>
             <h1 className="text-3xl font-extrabold text-[#0F3D2E]">{t.directory.title}</h1>
             <p className="text-sm sm:text-base text-slate-600 mt-1.5 max-w-2xl">
@@ -211,7 +211,7 @@ export default function FindVendorsPage() {
               }`}
             >
               <Columns2 className="w-4 h-4" />
-              Split View
+              {t.directory.splitView}
             </button>
             <button
               onClick={() => setViewMode('map')}
@@ -297,7 +297,7 @@ export default function FindVendorsPage() {
                 }`}
               >
                 <LocateFixed className="w-3.5 h-3.5" />
-                {locating ? 'Locating...' : userLocation ? 'Near Me Active' : 'Find Near Me (GPS)'}
+                {locating ? 'Locating...' : userLocation ? t.directory.nearMeActive : t.directory.nearMe}
               </button>
 
               {userLocation && (
@@ -325,14 +325,15 @@ export default function FindVendorsPage() {
                 }`}
               >
                 <Clock className="w-3.5 h-3.5" />
-                Open Now Only
+                {t.directory.openNowOnly}
               </button>
             </div>
 
             <div className="flex items-center gap-3 text-xs text-slate-500">
               <span>
-                Showing <strong className="text-[#0F3D2E]">{filteredVendors.length}</strong> approved{' '}
-                {filteredVendors.length === 1 ? 'vendor' : 'vendors'}
+                {t.directory.showing} <strong className="text-[#0F3D2E]">{filteredVendors.length}</strong>{' '}
+                {t.directory.approvedLabel}{' '}
+                {filteredVendors.length === 1 ? t.directory.vendorWord : t.directory.vendorsWord}
               </span>
               <div className="inline-flex items-center gap-1.5">
                 <ArrowUpDown className="w-3.5 h-3.5 text-[#14533C]" />
@@ -342,10 +343,10 @@ export default function FindVendorsPage() {
                   className="px-2.5 py-1 rounded-lg border border-[#D5CAB2] bg-white text-xs font-bold text-[#0F3D2E]"
                   aria-label="Sort vendors"
                 >
-                  <option value="featured">Sort: Featured</option>
-                  {userLocation && <option value="nearest">Sort: Nearest First</option>}
-                  <option value="rating">Sort: Highest Rated</option>
-                  <option value="name">Sort: Name (A–Z)</option>
+                  <option value="featured">{t.directory.sortFeatured}</option>
+                  {userLocation && <option value="nearest">{t.directory.sortNearest}</option>}
+                  <option value="rating">{t.directory.sortRating}</option>
+                  <option value="name">{t.directory.sortName}</option>
                 </select>
               </div>
             </div>
@@ -376,7 +377,7 @@ export default function FindVendorsPage() {
                 onClick={resetFilters}
                 className="mt-2 inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold vc-btn-primary"
               >
-                Reset Search Filters
+                {t.directory.resetFilters}
               </button>
             </div>
             {(viewMode === 'map' || viewMode === 'split') && (

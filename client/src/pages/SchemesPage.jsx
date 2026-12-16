@@ -16,7 +16,7 @@ import { api } from '../services/api';
 import { useLanguage } from '../context/LanguageContext';
 
 export default function SchemesPage() {
-  const { lang } = useLanguage();
+  const { lang, t } = useLanguage();
   const [schemes, setSchemes] = useState([]);
   const [disclaimer, setDisclaimer] = useState('');
   const [announcements, setAnnouncements] = useState([]);
@@ -54,35 +54,8 @@ export default function SchemesPage() {
     });
   }, [schemes, selectedBadge, query]);
 
-  const procedures = [
-    {
-      step: 'Step 1',
-      title: 'Prepare Identity & Locality Documents',
-      desc: 'Keep a clear scan/photo of your Aadhaar, Voter ID, or Ward Vending Survey slip along with a recent photo of your stall.',
-    },
-    {
-      step: 'Step 2',
-      title: 'Submit Digital Registry Application',
-      desc: 'Fill out the VendorConnect registration form to generate your unique Vendor ID (e.g., VC-BLR-2026-XXXX).',
-    },
-    {
-      step: 'Step 3',
-      title: 'Municipal Field & Document Verification',
-      desc: 'Town Vending Officers review your zone compliance and documents, updating your status to Approved or requesting clarifications.',
-    },
-    {
-      step: 'Step 4',
-      title: 'Apply on Official Government Portals',
-      desc: 'With your Certificate of Vending (CoV) or ULB Letter of Recommendation ready, apply directly via official portals (PM SVANidhi, PM Vishwakarma, FoSCoS) or nearby CSCs.',
-    },
-  ];
-
-  const guidelines = [
-    'Maintain a 1.5-meter clear pedestrian walkway beside your vending cart or stall.',
-    'Keep separate covered bins for wet and dry waste at all food and produce stalls.',
-    'Display your VendorConnect ID card visibly during operating hours.',
-    'Avoid blocking fire hydrants, hospital gates, school entrances, or traffic junctions.',
-  ];
+  const procedures = t.schemesPage.procedures;
+  const guidelines = t.schemesPage.guidelines;
 
   return (
     <div className="py-10 sm:py-14">
@@ -92,17 +65,11 @@ export default function SchemesPage() {
           <div>
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F3EDE0] border border-[#E6DCC7] text-xs font-bold text-[#0F3D2E] mb-3">
               <Landmark className="w-4 h-4" />
-              {lang === 'kn'
-                ? 'ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು ಮತ್ತು ನಗರಸಭೆ ಮಾರ್ಗದರ್ಶಿ (2026)'
-                : 'Government Schemes & Municipal Information (2026)'}
+              {t.schemesPage.badge}
             </span>
-            <h1 className="text-3xl font-extrabold text-[#0F3D2E]">
-              {lang === 'kn'
-                ? 'ಬೀದಿ ವ್ಯಾಪಾರಿಗಳ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳು ಮತ್ತು ಮಾರ್ಗಸೂಚಿಗಳು'
-                : 'Street Vendor Welfare Schemes, Requirements & Guidelines'}
-            </h1>
+            <h1 className="text-3xl font-extrabold text-[#0F3D2E]">{t.schemesPage.title}</h1>
             <p className="text-sm sm:text-base text-slate-600 mt-2 max-w-3xl">
-              Updated 2025–2026 reference on restructured PM SVANidhi micro-credit (extended till March 2030), UPI RuPay Credit Card, SVANidhi se Samriddhi, PM Vishwakarma, DAY-NULM, and FSSAI registration.
+              {t.schemesPage.subtitle}
             </p>
           </div>
         </div>
@@ -111,7 +78,7 @@ export default function SchemesPage() {
         <div className="rounded-2xl bg-[#FEF5DC] border border-[#F3D88B] p-5 flex items-start gap-3.5 text-[#713F12]">
           <AlertTriangle className="w-6 h-6 shrink-0 mt-0.5 text-[#B47B1B]" />
           <div className="text-sm leading-relaxed">
-            <strong className="block font-bold mb-0.5">Important Reference Notice</strong>
+            <strong className="block font-bold mb-0.5">{t.schemesPage.noticeTitle}</strong>
             {disclaimer ||
               'Reference Information Only: Registering on VendorConnect does not determine government eligibility or submit an application to any government department. Use the Official Portal links below to apply.'}
           </div>
@@ -131,7 +98,7 @@ export default function SchemesPage() {
                     : 'bg-[#FAF7F0] text-[#0F3D2E] border-[#E6DCC7] hover:bg-white'
                 }`}
               >
-                {b}
+                {b === 'All' && lang === 'kn' ? 'ಎಲ್ಲಾ' : b}
               </button>
             ))}
           </div>
@@ -142,7 +109,7 @@ export default function SchemesPage() {
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Filter schemes (e.g. RuPay, FSSAI)..."
+              placeholder={t.schemesPage.filterPlaceholder}
               className="vc-input pl-9 py-2 text-xs"
             />
           </div>
@@ -190,11 +157,11 @@ export default function SchemesPage() {
 
                 <div className="mt-4 p-3.5 rounded-xl bg-[#FAF7F0] border border-[#E6DCC7] text-xs space-y-2">
                   <p>
-                    <strong className="text-[#0F3D2E]">Eligibility & Context:</strong>{' '}
+                    <strong className="text-[#0F3D2E]">{t.schemesPage.eligibilityLabel}</strong>{' '}
                     <span className="text-slate-600">{s.eligibilityInfo}</span>
                   </p>
                   <div>
-                    <strong className="text-[#0F3D2E] block mb-1">Typical Documents Needed:</strong>
+                    <strong className="text-[#0F3D2E] block mb-1">{t.schemesPage.docsLabel}</strong>
                     <ul className="space-y-1">
                       {(s.documentsRequired || []).map((doc) => (
                         <li key={doc} className="flex items-center gap-1.5 text-slate-700">
@@ -208,9 +175,7 @@ export default function SchemesPage() {
               </div>
 
               <div className="mt-4 pt-3 border-t border-[#F3EDE0] flex flex-wrap items-center justify-between gap-3">
-                <p className="text-[11px] font-semibold text-[#854D0E] flex-1">
-                  {s.officialNote}
-                </p>
+                <p className="text-[11px] font-semibold text-[#854D0E] flex-1">{s.officialNote}</p>
                 {s.officialUrl && (
                   <a
                     href={s.officialUrl}
@@ -218,7 +183,7 @@ export default function SchemesPage() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold vc-btn-primary shrink-0"
                   >
-                    Official Portal
+                    {t.schemesPage.officialPortal}
                     <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 )}
@@ -232,7 +197,7 @@ export default function SchemesPage() {
           <div className="lg:col-span-7 vc-card p-6 sm:p-7">
             <div className="flex items-center gap-2 mb-5">
               <ClipboardList className="w-5 h-5 text-[#14533C]" />
-              <h2 className="text-xl font-bold text-[#0F3D2E]">Registration Procedure</h2>
+              <h2 className="text-xl font-bold text-[#0F3D2E]">{t.schemesPage.procedureTitle}</h2>
             </div>
             <div className="space-y-4">
               {procedures.map((p) => (
@@ -252,7 +217,7 @@ export default function SchemesPage() {
                 to="/register"
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-bold vc-btn-primary"
               >
-                Start Vendor Registration <ArrowRight className="w-4 h-4" />
+                {t.schemesPage.startRegBtn} <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
           </div>
@@ -261,7 +226,7 @@ export default function SchemesPage() {
             <div className="vc-card p-6">
               <div className="flex items-center gap-2 mb-4">
                 <FileText className="w-5 h-5 text-[#14533C]" />
-                <h2 className="text-lg font-bold text-[#0F3D2E]">Municipal Vending Guidelines</h2>
+                <h2 className="text-lg font-bold text-[#0F3D2E]">{t.schemesPage.guidelinesTitle}</h2>
               </div>
               <ul className="space-y-3 text-sm text-slate-700">
                 {guidelines.map((g) => (
@@ -276,7 +241,7 @@ export default function SchemesPage() {
             <div className="vc-card p-6 bg-[#FAF7F0]">
               <div className="flex items-center gap-2 mb-4">
                 <Megaphone className="w-5 h-5 text-[#B47B1B]" />
-                <h2 className="text-lg font-bold text-[#0F3D2E]">Important Municipal Notices</h2>
+                <h2 className="text-lg font-bold text-[#0F3D2E]">{t.schemesPage.noticesTitle}</h2>
               </div>
               <div className="space-y-3">
                 {announcements.map((a) => (

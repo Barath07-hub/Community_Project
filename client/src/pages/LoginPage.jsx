@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { ShieldCheck, Store, Landmark, AlertCircle, KeyRound, ArrowRight } from 'lucide-react';
+import { ShieldCheck, Store, Landmark, AlertCircle, ArrowRight } from 'lucide-react';
 import { api } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import { useLanguage } from '../context/LanguageContext';
@@ -42,13 +42,6 @@ export default function LoginPage() {
     } finally {
       setLoading(false);
     }
-  };
-
-  const fillDemo = (roleTab, demoId, demoPass) => {
-    setTab(roleTab);
-    setIdentifier(demoId);
-    setPassword(demoPass);
-    setError('');
   };
 
   return (
@@ -160,87 +153,11 @@ export default function LoginPage() {
           </div>
         </div>
 
-        {/* Demo Credentials Box for Evaluation */}
+        {/* Customer Access Info */}
         <div className="lg:col-span-5 space-y-4">
-          <div className="vc-card p-6 bg-[#FAF7F0]">
-            <div className="flex items-center gap-2 text-[#0F3D2E] font-bold text-sm mb-3">
-              <KeyRound className="w-4 h-4 text-[#14533C]" />
-              <span>{t.loginPage.demoTitle}</span>
-            </div>
-            <p className="text-xs text-slate-600 mb-4 leading-relaxed">
-              {t.loginPage.demoDesc}
-            </p>
-
-            <div className="space-y-3">
-              <div className="p-3.5 rounded-xl bg-white border border-[#E6DCC7]">
-                <div className="flex items-center justify-between mb-1">
-                  <span className="text-xs font-bold text-[#0F5132]">Approved Vendor (Lakshmi Devi)</span>
-                  <button
-                    type="button"
-                    onClick={() => fillDemo('vendor', 'lakshmi@vendor.demo', 'Vendor@123')}
-                    className="text-xs font-bold px-2.5 py-1 rounded-lg bg-[#E7F5EE] text-[#0F5132] hover:bg-[#D4EDE0]"
-                  >
-                    {t.loginPage.fillBtn}
-                  </button>
-                </div>
-                <p className="text-[11px] font-mono text-slate-600">
-                  lakshmi@vendor.demo / Vendor@123
-                </p>
-              </div>
-
-              <div className="p-3.5 rounded-xl bg-white border border-[#E6DCC7]">
-                <div className="flex items-center justify-between mb-1">
-                  <span className="text-xs font-bold text-[#854D0E]">Pending Vendor (Prakash Shetty)</span>
-                  <button
-                    type="button"
-                    onClick={() => fillDemo('vendor', 'prakash@vendor.demo', 'Vendor@123')}
-                    className="text-xs font-bold px-2.5 py-1 rounded-lg bg-[#FEF5DC] text-[#854D0E] hover:bg-[#FDE8B4]"
-                  >
-                    {t.loginPage.fillBtn}
-                  </button>
-                </div>
-                <p className="text-[11px] font-mono text-slate-600">
-                  prakash@vendor.demo / Vendor@123
-                </p>
-              </div>
-
-              <div className="p-3.5 rounded-xl bg-white border border-[#E6DCC7]">
-                <div className="flex items-center justify-between mb-1">
-                  <span className="text-xs font-bold text-[#991B1B]">Rejected Vendor (Suresh Babu)</span>
-                  <button
-                    type="button"
-                    onClick={() => fillDemo('vendor', 'suresh@vendor.demo', 'Vendor@123')}
-                    className="text-xs font-bold px-2.5 py-1 rounded-lg bg-[#FEECEB] text-[#991B1B] hover:bg-[#FAD6D3]"
-                  >
-                    {t.loginPage.fillBtn}
-                  </button>
-                </div>
-                <p className="text-[11px] font-mono text-slate-600">
-                  suresh@vendor.demo / Vendor@123
-                </p>
-              </div>
-
-              <div className="p-3.5 rounded-xl bg-[#0F3D2E] text-white">
-                <div className="flex items-center justify-between mb-1">
-                  <span className="text-xs font-bold text-[#D9F99D]">Municipal Administrator</span>
-                  <button
-                    type="button"
-                    onClick={() => fillDemo('admin', 'admin@vendorconnect.gov.in', 'Admin@123')}
-                    className="text-xs font-bold px-2.5 py-1 rounded-lg bg-white text-[#0F3D2E] hover:bg-[#FAF7F0]"
-                  >
-                    {t.loginPage.fillBtn}
-                  </button>
-                </div>
-                <p className="text-[11px] font-mono text-[#D5E5DD]">
-                  admin@vendorconnect.gov.in / Admin@123
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="vc-card p-5 bg-white">
-            <h3 className="text-sm font-bold text-[#0F3D2E] mb-1">{t.loginPage.customerTitle}</h3>
-            <p className="text-xs text-slate-600 leading-relaxed mb-3">
+          <div className="vc-card p-6 bg-white">
+            <h3 className="text-sm font-bold text-[#0F3D2E] mb-1.5">{t.loginPage.customerTitle}</h3>
+            <p className="text-xs text-slate-600 leading-relaxed mb-4">
               {t.loginPage.customerDesc}
             </p>
             <Link

@@ -8,9 +8,9 @@
       "passwordHash": "a1625a2c27d4938da677507ec8afec80:e28a43ce31d9caf877aae866ceb4cdcf75a6280d988b18564e7394abbe92ca831e9274d2b1777ae4d87d17f7e28e4e66a111d11a760088982ea9d6f85cab1439",
       "businessName": "Malleshwaram Fresh Greens",
       "category": "Fresh Produce & Vegetables",
-      "address": "8th Cross, Sampige Road, Near Bus Stop",
-      "city": "Bengaluru",
-      "locality": "Malleshwaram",
+      "address": "Sasiveghatta,  Kuduregere",
+      "city": "Kuduregere",
+      "locality": "Sasiveghatta",
       "description": "Farm-fresh leafy greens, organic country vegetables, curry leaves, and seasonal gourds sourced daily from Doddaballapur farmers.",
       "operatingHours": "6:30 AM - 1:30 PM, 4:30 PM - 8:30 PM",
       "photoUrl": "/images/vendors/fresh-greens.jpg",
@@ -37,15 +37,15 @@
       "isActive": true,
       "featured": true,
       "coordinates": {
-        "lat": 13.0068,
-        "lng": 77.5699,
+        "lat": 13.083031,
+        "lng": 77.481004,
         "mapX": 34,
         "mapY": 28
       },
       "reviewedBy": "Officer Kavitha Rao",
       "reviewedAt": "2026-11-26T15:34:42.866Z",
       "createdAt": "2026-11-23T15:34:42.866Z",
-      "updatedAt": "2026-11-26T15:34:42.866Z"
+      "updatedAt": "2026-12-17T18:03:29.242Z"
     },
     {
       "vendorId": "VC-BLR-2026-1002",
@@ -705,10 +705,10 @@
       "category": "Document Update",
       "subject": "hvfvueysgf8ysbfvijbiugb",
       "message": "yyrgfibeggf8reiiqgigiur",
-      "status": "Open",
-      "adminResponse": "",
-      "respondedBy": "",
-      "respondedAt": null,
+      "status": "In Progress",
+      "adminResponse": "We are very sorrry for the time",
+      "respondedBy": "Kavitha Rao",
+      "respondedAt": "2026-12-17T17:58:58.877Z",
       "createdAt": "2026-12-15T15:28:37.583Z"
     },
     {
@@ -755,6 +755,26 @@
     }
   ],
   "notifications": [
+    {
+      "notificationId": "NOTIF-1797530338879",
+      "recipientRole": "vendor",
+      "recipientId": "gfhbjniubgs4u9586",
+      "type": "support_update",
+      "title": "Support Ticket SUP-2026-930 Updated (In Progress)",
+      "message": "Kavitha Rao: We are very sorrry for the time",
+      "createdAt": "2026-12-17T17:58:58.879Z",
+      "isRead": false
+    },
+    {
+      "notificationId": "NOTIF-1797530333633",
+      "recipientRole": "vendor",
+      "recipientId": "gfhbjniubgs4u9586",
+      "type": "support_update",
+      "title": "Support Ticket SUP-2026-930 Updated (In Progress)",
+      "message": "Kavitha Rao: We are very sorrry for the time",
+      "createdAt": "2026-12-17T17:58:53.633Z",
+      "isRead": false
+    },
     {
       "notificationId": "NOTIF-1797348517585",
       "recipientRole": "vendor",
